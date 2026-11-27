@@ -1,0 +1,43 @@
+name: Verify portfolio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+
+      - name: Check JavaScript syntax
+        run: node --check scripts/classify-repository.mjs
+
+      - name: Run tests
+        run: node --test tests/*.test.mjs
+
+      - name: Regenerate catalog
+        run: node scripts/generate-catalog.mjs
+
+      - name: Ensure generated catalog is committed
+        run: git diff --exit-code -- docs/starred-catalog.md
+
+      - name: Run classifier review export
+        run: node scripts/classify-repository.mjs --all > "$RUNNER_TEMP/starred-classifications.json"
+
+      - name: Check README files
+        run: node scripts/check-readme.mjs
+
+      - name: Check whitespace
+        run: git diff --check

@@ -80,7 +80,7 @@ bash scripts/update-starred.sh
 node scripts/generate-catalog.mjs
 ```
 
-The generator reads the snapshot and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--all` for a review export. Verify the local tooling without installing packages:
+The generator reads the snapshot and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--all` for a review export. GitHub Actions runs these checks on `main` and deploys the static browser app to Pages. Verify the local tooling without installing packages:
 
 ```bash
 node scripts/check-readme.mjs
@@ -106,4 +106,5 @@ bash scripts/init-tooling.sh --check
 - [List classification](docs/list-classification.md) — principles, acceptance requirements, and TODOs.
 - [Online alternatives](docs/online-alternatives.md) — open-source organizers checked with Data Search.
 - [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
+- [Publishing](docs/publishing.md) — GitHub Actions, Pages setup, and required commands.
 - [Open-source alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
