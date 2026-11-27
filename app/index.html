@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A calm, local-first browser for curating starred GitHub repositories.">
+    <title>Starred portfolio</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Portfolio navigation">
+        <a class="brand" href="./" aria-label="Starred portfolio home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>starred<span class="brand-dot">.</span>portfolio</span>
+        </a>
+        <div class="sidebar-heading">
+          <span>Library</span>
+          <span class="eyebrow">local</span>
+        </div>
+        <nav id="library-nav" class="library-nav" aria-label="Repository views"></nav>
+        <div class="sidebar-heading lists-heading">
+          <span>My lists</span>
+          <button id="sidebar-add-list" class="icon-button" type="button" aria-label="Create a new list" title="Create a new list">+</button>
+        </div>
+        <nav id="lists-nav" class="lists-nav" aria-label="Custom lists"></nav>
+        <div class="sidebar-note">
+          <span class="pulse" aria-hidden="true"></span>
+          <span>Saved in this browser</span>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button id="mobile-menu" class="icon-button mobile-menu" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <div class="breadcrumbs"><span>Library</span><span aria-hidden="true">/</span><strong id="breadcrumb-current">All starred</strong></div>
+          <button id="header-add-list" class="primary-button" type="button"><span aria-hidden="true">+</span> New list</button>
+        </header>
+
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow accent">Curated collection</p>
+            <h1 id="page-title">All starred repositories</h1>
+            <p id="page-description" class="page-description">Your complete GitHub star history, ready to organize into useful paths.</p>
+          </div>
+          <div id="page-actions" class="page-actions"></div>
+        </section>
+
+        <section class="toolbar" aria-label="Repository controls">
+          <label class="search-field">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Search repositories</span>
+            <input id="search-input" type="search" placeholder="Search repositories, topics, languages..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <label class="sort-field">
+            <span class="sr-only">Sort repositories</span>
+            <select id="sort-select">
+              <option value="updated">Recently updated</option>
+              <option value="stars">Most stars</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+        </section>
+
+        <div class="results-bar">
+          <p id="results-count" aria-live="polite">Loading repositories…</p>
+          <p id="storage-status" class="storage-status" role="status"></p>
+        </div>
+        <section id="content" class="content" aria-live="polite">
+          <div class="loading-state"><span class="spinner" aria-hidden="true"></span><p>Loading your starred repositories…</p></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="list-dialog" aria-labelledby="dialog-title">
+      <form id="list-form" method="dialog" class="list-form">
+        <div class="dialog-header">
+          <div>
+            <p class="eyebrow accent">Portfolio list</p>
+            <h2 id="dialog-title">Create a list</h2>
+          </div>
+          <button id="dialog-close" class="icon-button" type="button" aria-label="Close dialog">×</button>
+        </div>
+        <p id="dialog-error" class="form-error" role="alert" hidden></p>
+        <input id="list-id" type="hidden">
+        <div class="form-grid">
+          <label class="field field-wide">Name <span aria-hidden="true">*</span>
+            <input id="list-name" name="name" type="text" maxlength="80" required autocomplete="off" placeholder="e.g. Tools to explore">
+          </label>
+          <label class="field field-wide">Description
+            <textarea id="list-description" name="description" rows="2" maxlength="240" placeholder="What belongs in this collection?"></textarea>
+          </label>
+          <label class="field">Category
+            <input id="list-category" name="category" type="text" maxlength="60" placeholder="e.g. Work">
+          </label>
+          <label class="field">Type
+            <input id="list-type" name="type" type="text" maxlength="60" placeholder="e.g. Toolkit">
+          </label>
+          <label class="field field-wide">Macro topic
+            <input id="list-macro-topic" name="macroTopic" type="text" maxlength="80" placeholder="e.g. Developer experience">
+          </label>
+        </div>
+        <div class="dialog-actions">
+          <button id="dialog-cancel" class="secondary-button" type="button">Cancel</button>
+          <button class="primary-button" type="submit">Save list</button>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
