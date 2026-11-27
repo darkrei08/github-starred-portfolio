@@ -1,70 +1,54 @@
-# Publishing
+# Publishing and local app usage
 
-The repository publishes two things through GitHub Actions:
+This repository is public on GitHub. It does **not** use GitHub Pages. The browser app is intentionally local-first because custom list assignments belong to the browser profile that created them.
 
-- `quality.yml` verifies the catalog, classifier, READMEs, tests, and whitespace.
-- `pages.yml` copies the static browser app and the generated starred snapshot into a Pages artifact and deploys it.
-- `refresh-starred.yml` checks GitHub every hour, updates the snapshot and catalog, and pushes only when starred repositories changed.
+## Open the app locally
 
-Pages and quality use the short-lived `GITHUB_TOKEN`. The hourly refresh additionally needs one repository secret because the default Actions token cannot read the personal `/user/starred` endpoint. The secret is never written to the repository or logs.
-
-## First publication
-
-The local repository has no remote yet. From the repository root, after reviewing `git status`:
+From the repository root:
 
 ```bash
-git branch -M main
-gh repo create darkrei08/github-starred-portfolio \
-  --public \
-  --source=. \
-  --remote=origin \
-  --push
-gh repo edit darkrei08/github-starred-portfolio \
-  --description 'Evidence-led portfolio and local organizer for my GitHub starred repositories.'
+python3 -m http.server 4173 -d .
 ```
 
-The `gh repo create` command creates the public repository and pushes the current `main` branch. It does not publish the private local `.gga` symlink, ignored runtime state, or credentials.
+Open <http://127.0.0.1:4173/app/>. The app reads `data/starred-repositories.json` and stores custom lists in `localStorage` under `github-starred-portfolio.lists.v1`.
 
-## Enable Pages
+The app supports:
 
-The Pages workflow requires GitHub Pages to use **GitHub Actions** as its source. With the repository created, this can be configured through the API:
+- creating, editing, and deleting custom lists;
+- assigning and unassigning starred repositories through **Manage lists**;
+- searching by repository name, description, language, owner, or topic;
+- sorting by recent activity, stars, or name;
+- removing stale list references when a repository is no longer in the refreshed starred snapshot.
 
-```bash
-gh api --method POST \
-  repos/darkrei08/github-starred-portfolio/pages \
-  -f build_type=workflow
-```
+These local lists are separate from GitHub's native public-preview lists. They are not uploaded to GitHub and do not sync between browsers.
 
-If Pages is already configured, the API may return a conflict; verify the existing setting in **Settings → Pages → Build and deployment → Source → GitHub Actions** instead of changing another source.
+## GitHub-native lists
 
-The first push to `main` runs both workflows. The deployed app is then available at:
+GitHub documents native lists as a public-preview feature. Use **Your stars → Create list**, then add a starred repository through its **Starred** dropdown. A list can be opened at:
 
 ```text
-https://darkrei08.github.io/github-starred-portfolio/
+https://github.com/USERNAME/lists/LIST_SLUG
 ```
 
-The browser app keeps lists in `localStorage`; publishing the app does not upload personal list assignments. The Pages root redirects to `/app/` so the app can keep its existing `../data` catalog path.
+GitHub's documented UI supports adding, removing, editing, and deleting list entries. The current REST probe for `/user/starred/lists` returns `404`, so this repository does not silently pretend that native list synchronization is available through the API.
 
 ## Hourly starred refresh
 
-Create a repository secret named `STARRED_REPOS_TOKEN` containing a token that can successfully call `GET /user/starred` for `darkrei08`. Verify the token before saving it:
+`refresh-starred.yml` checks GitHub every hour, updates the snapshot and catalog, and pushes only when starred repositories changed. It requires a repository secret named `STARRED_REPOS_TOKEN` containing a token that can call `GET /user/starred` for `darkrei08`.
+
+Verify the token before saving it:
 
 ```bash
-GH_TOKEN='...token value...' gh api user/starred --paginate >/dev/null
-```
-
-Set it in the repository without putting it in a file committed to Git:
-
-```bash
+read -rsp 'GitHub token: ' STARRED_REPOS_TOKEN; echo
+GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user/starred --paginate >/dev/null
+unset STARRED_REPOS_TOKEN
 gh secret set STARRED_REPOS_TOKEN --repo darkrei08/github-starred-portfolio
 ```
 
-The workflow runs at minute 0 of every hour and can also be started manually from **Actions → Refresh starred catalog → Run workflow**. It reports added and removed starred repositories in the Actions summary, regenerates `docs/starred-catalog.md`, and commits only the snapshot/catalog change. When the published app is reloaded, `reconcileState` removes stale repository references from browser-local lists and shows a notice.
+The workflow reports added and removed repositories in its Actions summary. When the local app is reopened after a refresh, `reconcileState` removes stale repository references from browser-local lists and shows a notice.
 
-## Subsequent releases
+## Verification workflow
 
-A normal push to `main` runs verification and publication. Manual runs are available from the Actions tab through `workflow_dispatch`. No tag or release convention existed before this workflow, so publication is intentionally tied to the protected default branch rather than inventing a release process.
+`quality.yml` runs tests, regenerates the catalog, validates the classifier, checks README structure, and checks whitespace on pushes to `main`, pull requests, and manual dispatch.
 
-## Before publishing a profile README
-
-`profile/README.md` is still a draft for `darkrei08/darkrei08`. Publishing this project does not overwrite that profile repository. Review and copy the draft only after confirming that the profile repository exists and its links are correct.
+No repository secrets are committed. GitHub Actions uses its short-lived `GITHUB_TOKEN` for repository writes; only the hourly personal-star refresh needs `STARRED_REPOS_TOKEN`.
