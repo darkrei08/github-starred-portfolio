@@ -1,0 +1,11 @@
+# Machine-local review profile; the symlink is intentional and never committed.
+.gga
+
+# Generated indexes and local runtime state.
+.codegraph/
+.engram/sync/
+.engram/exports/
+
+# JavaScript tooling and OS noise.
+node_modules/
+.DS_Store
