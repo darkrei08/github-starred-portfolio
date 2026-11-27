@@ -24,7 +24,11 @@ fi
 
 if command -v engram >/dev/null 2>&1; then
   if [[ "$CHECK_ONLY" == false ]]; then
-    (cd "$ROOT" && engram init github-starred-portfolio)
+    if [[ -f "$ROOT/.engram/config.json" ]]; then
+      printf 'engram: .engram/config.json already initialized\n'
+    else
+      (cd "$ROOT" && engram init github-starred-portfolio)
+    fi
   else
     printf 'engram: available\n'
   fi
@@ -42,7 +46,8 @@ fi
 
 if [[ "$CHECK_ONLY" == true ]]; then
   [[ -L "$ROOT/.gga" ]] || { printf '.gga symlink: missing\n' >&2; exit 1; }
-  [[ "$(readlink "$ROOT/.gga")" == "/root/git/personale/dotenv/.gga" ]] || { printf '.gga symlink: unexpected target\n' >&2; exit 1; }
+  gga_target=$(readlink "$ROOT/.gga")
+  [[ -n "$gga_target" && "$(basename "$gga_target")" == '.gga' ]] || { printf '.gga symlink: invalid target name\n' >&2; exit 1; }
   [[ -f "$ROOT/.engram/config.json" ]] || { printf '.engram/config.json: missing\n' >&2; exit 1; }
   printf '.gga symlink: verified\n'
   printf '.engram/config.json: verified\n'
