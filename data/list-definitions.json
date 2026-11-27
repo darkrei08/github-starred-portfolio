@@ -1,5 +1,10 @@
 {
   "version": 1,
+  "taxonomySources": [
+    {"name": "GitHub repository topics", "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics"},
+    {"name": "PyPI classifiers", "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/"},
+    {"name": "CNCF Landscape taxonomy", "url": "https://landscapeapp.cncf.io/cncf/guide"}
+  ],
   "principles": [
     "Classify by the repository's primary purpose, not by one incidental dependency.",
     "Require evidence from the repository name, description, topics, or README before suggesting membership.",
@@ -13,6 +18,8 @@
       "id": "ai-agents",
       "name": "AI agents",
       "macroTopic": "AI and automation",
+      "function": "agent-orchestration",
+      "audiences": ["AI/ML developers", "automation engineers", "agent builders"],
       "purpose": "Repositories whose primary purpose is an AI agent, agent runtime, assistant, model orchestration, or agent protocol.",
       "inclusionPrinciples": [
         "The repository directly runs, coordinates, or extends an AI agent or assistant.",
@@ -37,6 +44,8 @@
       "id": "skills-and-workflows",
       "name": "Skills and workflows",
       "macroTopic": "Developer experience",
+      "function": "workflow-automation",
+      "audiences": ["developers", "AI-tool authors", "engineering teams"],
       "purpose": "Reusable agent skills, prompts, workflows, automation recipes, and development-process tooling.",
       "inclusionPrinciples": [
         "The repository is primarily a reusable skill, workflow, prompt system, or automation recipe.",
@@ -60,6 +69,8 @@
       "id": "frameworks-and-libraries",
       "name": "Frameworks and libraries",
       "macroTopic": "Web development",
+      "function": "software-foundation",
+      "audiences": ["application developers", "library maintainers", "platform engineers"],
       "purpose": "Reusable software foundations, SDKs, frameworks, runtimes, and libraries.",
       "inclusionPrinciples": [
         "The repository is intended to be imported, extended, or used as a reusable foundation.",
@@ -84,6 +95,8 @@
       "id": "data-and-research",
       "name": "Data and research",
       "macroTopic": "Data and research",
+      "function": "data-research",
+      "audiences": ["data practitioners", "researchers", "analysts"],
       "purpose": "Search, scraping, datasets, knowledge systems, analysis, and research infrastructure.",
       "inclusionPrinciples": [
         "The repository's primary value is finding, extracting, storing, analyzing, or explaining data.",
@@ -108,6 +121,8 @@
       "id": "infrastructure-and-operations",
       "name": "Infrastructure and operations",
       "macroTopic": "Cloud and infrastructure",
+      "function": "platform-operations",
+      "audiences": ["platform engineers", "DevOps practitioners", "self-hosters"],
       "purpose": "Deployment, hosting, containers, networking, system operations, and platform infrastructure.",
       "inclusionPrinciples": [
         "The repository primarily provisions, runs, deploys, or observes a system.",
@@ -133,6 +148,8 @@
       "id": "security-and-privacy",
       "name": "Security and privacy",
       "macroTopic": "Security and privacy",
+      "function": "security-and-privacy",
+      "audiences": ["security practitioners", "system administrators", "privacy-focused users"],
       "purpose": "Security controls, identity, privacy, credentials, defensive tooling, and network protection.",
       "inclusionPrinciples": [
         "Security, privacy, identity, or defensive protection is the repository's primary purpose.",
@@ -157,6 +174,8 @@
       "id": "reference-and-curation",
       "name": "Reference and curation",
       "macroTopic": "Reference and curation",
+      "function": "knowledge-curation",
+      "audiences": ["learners", "researchers", "maintainers"],
       "purpose": "Curated lists, learning maps, roadmaps, books, papers, and reusable reference collections.",
       "inclusionPrinciples": [
         "The repository's primary deliverable is organized knowledge or a curated collection.",
@@ -181,6 +200,8 @@
       "id": "applications-and-products",
       "name": "Applications and products",
       "macroTopic": "Software and projects",
+      "function": "end-user-application",
+      "audiences": ["end users", "developers", "operators"],
       "purpose": "Complete applications, product surfaces, utilities, and user-facing systems.",
       "inclusionPrinciples": [
         "The repository delivers a complete user-facing application or product rather than a reusable foundation.",
@@ -205,6 +226,8 @@
       "id": "mobile-and-desktop",
       "name": "Mobile and desktop",
       "macroTopic": "Mobile and desktop",
+      "function": "device-software",
+      "audiences": ["mobile developers", "desktop users", "device enthusiasts"],
       "purpose": "Device-facing, native, cross-platform, and desktop software.",
       "inclusionPrinciples": [
         "The primary delivery surface is a mobile device, desktop application, or device platform.",

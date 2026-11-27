@@ -9,4 +9,4 @@ Before exploring a domain area:
 3. Use the glossary's terms in tickets, tests, and documentation.
 4. Surface contradictions with an ADR instead of silently overriding it.
 
-The main domain terms are defined in `GLOSSARY.md`. The persistence decision for custom lists is recorded in `docs/adr/0001-local-list-persistence.md`.
+The main domain terms are defined in `GLOSSARY.md`. Native-list taxonomy and synchronization decisions are recorded in `docs/list-classification.md` and `docs/publishing.md`.

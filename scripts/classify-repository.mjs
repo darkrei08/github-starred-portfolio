@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { readFile } from 'node:fs/promises';
+import { readFile, realpath } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -9,6 +9,15 @@ const snapshotPath = path.join(root, 'data', 'starred-repositories.json');
 const definitionsPath = path.join(root, 'data', 'list-definitions.json');
 const membershipPath = path.join(root, 'data', 'list-membership.json');
 const overridesPath = path.join(root, 'data', 'curation-overrides.json');
+const rootReal = await realpath(root);
+
+async function assertInsideRepository(file, label) {
+  const resolved = await realpath(file);
+  if (resolved !== rootReal && !resolved.startsWith(`${rootReal}${path.sep}`)) {
+    throw new Error(`${label} resolves outside the repository`);
+  }
+  return resolved;
+}
 
 const normalize = (value) => String(value ?? '').trim().toLocaleLowerCase('en-US');
 
@@ -46,6 +55,20 @@ function evidenceForSignal(fields, keyword) {
     .map(([field]) => field);
 }
 
+function classificationMetadata(repository, definition, matches = []) {
+  const argumentsList = [...new Set([
+    ...(Array.isArray(repository.topics) ? repository.topics.filter((topic) => typeof topic === 'string' && topic.trim()) : []),
+    ...matches.map(({ keyword }) => keyword),
+  ])];
+  return {
+    arguments: argumentsList,
+    macro_topic: definition?.macroTopic ?? null,
+    function: definition?.function ?? null,
+    purpose: definition?.purpose ?? null,
+    audience: Array.isArray(definition?.audiences) ? definition.audiences : [],
+  };
+}
+
 function confidenceFor(score, runnerUpScore) {
   if (score === 0) return 0;
   const base = Math.min(0.96, 0.5 + score * 0.1);
@@ -70,6 +93,7 @@ export function classifyRepository(repository, definitions, membership = {}, ove
       confidence: 1,
       evidence: [{ source: approvedAssignment(membership, fullName) ? 'human membership' : 'curation override', list_id: approvedDefinition.id }],
       alternatives: [],
+      ...classificationMetadata(repository, approvedDefinition),
       reason: 'A human-approved assignment takes precedence over heuristic suggestions.',
     };
   }
@@ -108,6 +132,7 @@ export function classifyRepository(repository, definitions, membership = {}, ove
     confidence,
     evidence: best?.matches ?? [],
     alternatives,
+    ...classificationMetadata(repository, best?.definition, best?.matches ?? []),
     reason: !best || score === 0
       ? 'No configured signal matched. Read the repository README before assigning a list.'
       : needsReview
@@ -150,7 +175,17 @@ export function safeDefinitions(value) {
       signal && typeof signal.keyword === 'string' && signal.keyword
       && Number.isFinite(signal.weight) && signal.weight > 0
     ));
-    return signals.length ? [{ ...definition, signals }] : [];
+    if (!signals.length) return [];
+    return [{
+      ...definition,
+      macroTopic: typeof definition.macroTopic === 'string' && definition.macroTopic ? definition.macroTopic : null,
+      function: typeof definition.function === 'string' && definition.function ? definition.function : null,
+      purpose: typeof definition.purpose === 'string' && definition.purpose ? definition.purpose : null,
+      audiences: Array.isArray(definition.audiences)
+        ? definition.audiences.filter((audience) => typeof audience === 'string' && audience)
+        : [],
+      signals,
+    }];
   });
   return { version: 1, lists };
 }
@@ -158,6 +193,7 @@ export function safeDefinitions(value) {
 function printHelp() {
   console.log('Usage: node scripts/classify-repository.mjs <owner/repository>');
   console.log('       node scripts/classify-repository.mjs --all');
+  console.log('       node scripts/classify-repository.mjs --dry-run');
   console.log('Outputs a deterministic suggestion. It never writes list membership.');
 }
 
@@ -167,11 +203,17 @@ async function main() {
     printHelp();
     return;
   }
+  const [snapshotReal, definitionsReal, membershipReal, overridesReal] = await Promise.all([
+    assertInsideRepository(snapshotPath, 'starred snapshot'),
+    assertInsideRepository(definitionsPath, 'list definitions'),
+    assertInsideRepository(membershipPath, 'list membership'),
+    assertInsideRepository(overridesPath, 'curation overrides'),
+  ]);
   const [repositories, rawDefinitions, rawMembership, overrides] = await Promise.all([
-    loadJson(snapshotPath, []),
-    loadJson(definitionsPath, { version: 1, lists: [] }),
-    loadJson(membershipPath, { version: 1, assignments: {} }),
-    loadJson(overridesPath, {}),
+    loadJson(snapshotReal, []),
+    loadJson(definitionsReal, { version: 1, lists: [] }),
+    loadJson(membershipReal, { version: 1, assignments: {} }),
+    loadJson(overridesReal, {}),
   ]);
   const definitions = safeDefinitions(rawDefinitions);
   if (!Array.isArray(repositories) || !overrides || typeof overrides !== 'object') {
@@ -180,7 +222,7 @@ async function main() {
     return;
   }
   const membership = safeMembership(rawMembership);
-  const selected = argument === '--all'
+  const selected = argument === '--all' || argument === '--dry-run'
     ? repositories
     : repositories.filter((repository) => repository.full_name === argument);
   if (!selected.length) {
@@ -194,7 +236,7 @@ async function main() {
     membership,
     overrides[repository.full_name] ?? {},
   ));
-  console.log(JSON.stringify(argument === '--all' ? result : result[0], null, 2));
+  console.log(JSON.stringify(argument === '--all' || argument === '--dry-run' ? result : result[0], null, 2));
 }
 
 const scriptPath = process.argv[1] ? path.resolve(process.argv[1]) : '';

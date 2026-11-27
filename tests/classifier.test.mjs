@@ -21,6 +21,9 @@ test('clear agent evidence produces a suggested primary list', () => {
   assert.equal(result.list_id, 'ai-agents');
   assert.equal(result.status, 'suggested');
   assert.equal(result.needs_review, undefined);
+  assert.equal(result.function, 'agent-orchestration');
+  assert.deepEqual(result.audience, ['AI/ML developers', 'automation engineers', 'agent builders']);
+  assert.ok(result.arguments.includes('mcp'));
   assert.ok(result.evidence.some(({ keyword }) => keyword === 'agent'));
 });
 
@@ -30,6 +33,26 @@ test('missing or weak evidence stays in needs_review', () => {
   assert.equal(result.list_id, null);
   assert.equal(result.status, 'needs_review');
   assert.match(result.reason, /No configured signal|Evidence is weak/);
+});
+
+test('missing descriptions and topics are safe inputs', () => {
+  const result = classifyRepository({ full_name: 'acme/工具', description: null, language: null }, definitions);
+
+  assert.equal(result.repository, 'acme/工具');
+  assert.ok(Array.isArray(result.arguments));
+  assert.equal(result.status, 'needs_review');
+});
+
+test('mixed-language metadata still uses explicit topics', () => {
+  const result = classifyRepository({
+    full_name: 'acme/automazione',
+    description: 'Herramientas para el flujo de desarrollo',
+    language: 'TypeScript',
+    topics: ['workflow'],
+  }, definitions);
+
+  assert.equal(result.list_id, 'skills-and-workflows');
+  assert.equal(result.function, 'workflow-automation');
 });
 
 test('generic substrings do not count as evidence', () => {
@@ -57,6 +80,8 @@ test('malformed definitions are filtered without crashing', () => {
     lists: [null, { id: 'valid', name: 'Valid', signals: [{ keyword: 'agent', weight: 2 }] }, { id: 'broken', name: 'Broken', signals: [null] }],
   });
   assert.deepEqual(safe.lists.map(({ id }) => id), ['valid']);
+  assert.equal(safe.lists[0].macroTopic, null);
+  assert.deepEqual(safe.lists[0].audiences, []);
 
   const unsafeKeyword = safeDefinitions({
     version: 1,
