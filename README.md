@@ -73,7 +73,7 @@ For more deliberate entry points, see the [catalog guide](docs/catalog-guide.md)
 
 ## Refresh and verify
 
-The snapshot refresh requires an authenticated GitHub CLI session and reads starred repositories without writing to GitHub:
+The snapshot refresh requires an authenticated GitHub CLI session and reads starred repositories without writing to GitHub. The published repository also runs the same refresh hourly through `refresh-starred.yml` when `STARRED_REPOS_TOKEN` is configured:
 
 ```bash
 bash scripts/update-starred.sh
@@ -106,5 +106,5 @@ bash scripts/init-tooling.sh --check
 - [List classification](docs/list-classification.md) — principles, acceptance requirements, and TODOs.
 - [Online alternatives](docs/online-alternatives.md) — open-source organizers checked with Data Search.
 - [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
-- [Publishing](docs/publishing.md) — GitHub Actions, Pages setup, and required commands.
+- [Publishing](docs/publishing.md) — GitHub Actions, Pages setup, hourly refresh, and required commands.
 - [Open-source alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.

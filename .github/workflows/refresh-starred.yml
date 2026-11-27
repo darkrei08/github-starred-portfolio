@@ -1,0 +1,71 @@
+name: Refresh starred catalog
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-starred
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    if: github.repository == 'darkrei08/github-starred-portfolio'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.STARRED_REPOS_TOKEN }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+
+      - name: Refresh the authenticated starred snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo 'Missing STARRED_REPOS_TOKEN. Add a token that can read GET /user/starred.' >&2
+            exit 1
+          fi
+          jq -r '.[].full_name' data/starred-repositories.json | sort > "$RUNNER_TEMP/starred-before.txt"
+          bash scripts/update-starred.sh
+          jq -r '.[].full_name' data/starred-repositories.json | sort > "$RUNNER_TEMP/starred-after.txt"
+          removed=$(comm -23 "$RUNNER_TEMP/starred-before.txt" "$RUNNER_TEMP/starred-after.txt" | tee "$RUNNER_TEMP/starred-removed.txt" | wc -l)
+          added=$(comm -13 "$RUNNER_TEMP/starred-before.txt" "$RUNNER_TEMP/starred-after.txt" | wc -l)
+          {
+            echo '### Starred catalog refresh'
+            echo "- Removed from stars: $removed"
+            echo "- Added to stars: $added"
+            echo "- Current snapshot: $(jq 'length' data/starred-repositories.json) repositories"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Run repository checks
+        run: |
+          node --test tests/*.test.mjs
+          node scripts/check-readme.mjs
+          node scripts/classify-repository.mjs --all > "$RUNNER_TEMP/starred-classifications.json"
+          git diff --check
+
+      - name: Commit changed snapshot and catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/starred-repositories.json docs/starred-catalog.md; then
+            echo 'No starred snapshot changes.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/starred-repositories.json docs/starred-catalog.md
+          git commit -m 'chore: refresh starred repository catalog'
+          git push origin HEAD:main

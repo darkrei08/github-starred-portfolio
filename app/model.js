@@ -38,12 +38,19 @@ export function loadState(raw, repositoryNames = []) {
   const ids = new Set();
   const names = new Set();
   const lists = [];
+  let malformed = false;
   parsed.lists.forEach((source, index) => {
-    if (!source || typeof source !== 'object') return;
+    if (!source || typeof source !== 'object') {
+      malformed = true;
+      return;
+    }
     const details = metadata(source);
     const id = text(source.id) || `imported-${index}`;
     const nameKey = details.name.toLocaleLowerCase();
-    if (!details.name || ids.has(id) || names.has(nameKey)) return;
+    if (!details.name || ids.has(id) || names.has(nameKey)) {
+      malformed = true;
+      return;
+    }
     ids.add(id);
     names.add(nameKey);
     const repositories = Array.isArray(source.repositories)
@@ -51,7 +58,27 @@ export function loadState(raw, repositoryNames = []) {
       : [];
     lists.push({ id, ...details, repositories });
   });
-  return { version: STORAGE_VERSION, lists };
+  return malformed ? emptyState() : { version: STORAGE_VERSION, lists };
+}
+
+export function reconcileState(raw, repositoryNames = []) {
+  const state = loadState(raw, repositoryNames);
+  let parsed;
+  try {
+    parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
+  } catch {
+    return { state, removedRepositoryNames: [] };
+  }
+  if (!parsed || parsed.version !== STORAGE_VERSION || !Array.isArray(parsed.lists)) {
+    return { state, removedRepositoryNames: [] };
+  }
+  const validRepositories = repositorySet(repositoryNames);
+  const removedRepositoryNames = [...new Set(parsed.lists.flatMap((source) => (
+    source && Array.isArray(source.repositories)
+      ? source.repositories.filter((name) => typeof name === 'string' && !validRepositories.has(name))
+      : []
+  )))].sort();
+  return { state, removedRepositoryNames };
 }
 
 export const serializeState = (state) => JSON.stringify({

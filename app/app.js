@@ -4,7 +4,7 @@ import {
   assignRepository,
   deleteList,
   getRepositoriesForView,
-  readFromStorage,
+  reconcileState,
   serializeState,
   unassignRepository,
   updateList,
@@ -35,6 +35,7 @@ let view = 'all';
 let searchTerm = '';
 let sort = 'updated';
 let loadError = '';
+let storageNotice = '';
 
 const make = (tag, attributes = {}, children = []) => {
   const element = document.createElement(tag);
@@ -61,7 +62,8 @@ const repositoryNames = () => repositories.map((repository) => repository.full_n
 
 function persist() {
   const saved = writeToStorage(getStorage(), state);
-  storageStatus.textContent = saved ? '' : 'Could not save changes in this browser.';
+  storageNotice = saved ? '' : 'Could not save changes in this browser.';
+  storageStatus.textContent = storageNotice;
   return saved;
 }
 
@@ -306,8 +308,17 @@ async function loadRepositories() {
       throw new Error('The catalog format is invalid.');
     }
     repositories = data;
-    state = readFromStorage(getStorage(), repositoryNames());
+    const reconciled = reconcileState(getStorage()?.getItem(STORAGE_KEY), repositoryNames());
+    state = reconciled.state;
+    const saved = reconciled.removedRepositoryNames.length ? persist() : true;
     render();
+    if (reconciled.removedRepositoryNames.length) {
+      const count = reconciled.removedRepositoryNames.length;
+      storageNotice = saved
+        ? `${count} ${count === 1 ? 'repository was' : 'repositories were'} removed from your lists because GitHub no longer stars ${count === 1 ? 'it' : 'them'}.`
+        : 'Could not save the updated lists in this browser.';
+      storageStatus.textContent = storageNotice;
+    }
   } catch (error) {
     loadError = error instanceof Error ? error.message : 'An unknown loading error occurred.';
     render();

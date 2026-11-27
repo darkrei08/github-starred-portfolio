@@ -26,10 +26,21 @@ jobs:
         run: |
           set -euo pipefail
           rm -rf _site
-          mkdir -p _site/data
-          cp -R app/. _site/
-          cp data/starred-repositories.json _site/data/
-          test -f _site/index.html
+          mkdir -p _site
+          cp -R app _site/app
+          cp -R data _site/data
+          cat > _site/index.html <<'EOF'
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8">
+              <meta http-equiv="refresh" content="0; url=./app/">
+              <title>Starred portfolio</title>
+            </head>
+            <body><a href="./app/">Open starred portfolio</a></body>
+          </html>
+          EOF
+          test -f _site/app/index.html
           test -f _site/data/starred-repositories.json
 
       - name: Configure GitHub Pages

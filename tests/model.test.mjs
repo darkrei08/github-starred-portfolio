@@ -6,6 +6,7 @@ import {
   deleteList,
   getRepositoriesForView,
   loadState,
+  reconcileState,
   serializeState,
   unassignRepository,
   updateList,
@@ -63,6 +64,17 @@ test('assigning and unassigning changes only list membership', () => {
   assert.deepEqual(getRepositoriesForView(repositories, state, 'unlisted'), repositories);
 });
 
+test('reconcileState reports stale repositories while cleaning lists', () => {
+  const raw = JSON.stringify({
+    version: 1,
+    lists: [{ id: 'reading', name: 'Reading', repositories: ['octo/one', 'removed/repo'] }],
+  });
+  const result = reconcileState(raw, names);
+
+  assert.deepEqual(result.removedRepositoryNames, ['removed/repo']);
+  assert.deepEqual(result.state.lists[0].repositories, ['octo/one']);
+});
+
 test('malformed and stale persisted data safely normalizes', () => {
   assert.deepEqual(loadState('{not json', names).lists, []);
   const raw = JSON.stringify({
@@ -75,7 +87,6 @@ test('malformed and stale persisted data safely normalizes', () => {
     ],
   });
   const state = loadState(raw, names);
-  assert.equal(state.lists.length, 1);
-  assert.deepEqual(state.lists[0].repositories, ['octo/one']);
+  assert.deepEqual(state.lists, []);
   assert.equal(JSON.parse(serializeState(state)).version, 1);
 });
