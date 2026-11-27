@@ -32,6 +32,7 @@ This is a single-context repository; read `GLOSSARY.md` when present and relevan
 
 ```bash
 node scripts/generate-catalog.mjs
+node scripts/classify-repository.mjs --all > /tmp/starred-classifications.json
 node scripts/check-readme.mjs
 node --test tests/*.test.mjs
 bash scripts/init-tooling.sh --check

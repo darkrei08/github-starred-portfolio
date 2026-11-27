@@ -10,6 +10,7 @@ This profile is intentionally evidence-led: projects, skills, and research trail
 - [Gentle-AI](https://github.com/Gentleman-Programming/gentle-ai) — deterministic engineering workflows and agent memory patterns.
 - [Engram](https://github.com/Gentleman-Programming/engram) — persistent memory for AI coding agents.
 - [Data Search](https://github.com/darkrei08/pi-data-search) — source-backed, bounded research through configured providers.
+- [Classification rules](https://github.com/darkrei08/github-starred-portfolio/blob/main/docs/list-classification.md) — evidence-first principles for organizing starred repositories.
 
 ## Working themes
 
@@ -32,6 +33,12 @@ flowchart LR
 ```
 
 The diagram describes the working loop, not a claim about every project. See the [README scaffold](https://github.com/darkrei08/github-starred-portfolio/tree/main/scaffold) for the design and accessibility rules behind this profile.
+
+## Profile publication status
+
+This file is a prepared draft for the profile repository `darkrei08/darkrei08`.
+
+<!-- TODO: the profile repository was not found or may be private during verification. Publish this draft only after confirming the target repository and reviewing every link. -->
 
 ## Contact and links
 

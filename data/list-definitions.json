@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "principles": [
+    "Classify by the repository's primary purpose, not by one incidental dependency.",
+    "Require evidence from the repository name, description, topics, or README before suggesting membership.",
+    "Prefer one primary list and record alternatives when evidence overlaps.",
+    "Separate an implementation shape (type) from a subject area (macro topic).",
+    "Use needs_review when evidence is weak, conflicting, or missing.",
+    "A human-approved assignment outranks a heuristic suggestion and is never silently overwritten."
+  ],
+  "lists": [
+    {
+      "id": "ai-agents",
+      "name": "AI agents",
+      "macroTopic": "AI and automation",
+      "purpose": "Repositories whose primary purpose is an AI agent, agent runtime, assistant, model orchestration, or agent protocol.",
+      "inclusionPrinciples": [
+        "The repository directly runs, coordinates, or extends an AI agent or assistant.",
+        "The repository exposes agent-facing orchestration or an agent protocol as a primary capability."
+      ],
+      "requiredEvidence": [
+        "At least one configured agent signal is present in the repository name, description, language, or topics.",
+        "A human or LLM review can point to a README section, package entry point, or documented feature that confirms the signal."
+      ],
+      "exclusionSignals": ["A generic library only mentions AI as an optional example."],
+      "signals": [
+        {"keyword": "agent", "weight": 3},
+        {"keyword": "assistant", "weight": 3},
+        {"keyword": "mcp", "weight": 2},
+        {"keyword": "llm", "weight": 2},
+        {"keyword": "copilot", "weight": 2},
+        {"keyword": "autonomous", "weight": 2},
+        {"keyword": "swarm", "weight": 2}
+      ]
+    },
+    {
+      "id": "skills-and-workflows",
+      "name": "Skills and workflows",
+      "macroTopic": "Developer experience",
+      "purpose": "Reusable agent skills, prompts, workflows, automation recipes, and development-process tooling.",
+      "inclusionPrinciples": [
+        "The repository is primarily a reusable skill, workflow, prompt system, or automation recipe.",
+        "The repository changes how a person or agent performs development work rather than providing the product domain itself."
+      ],
+      "requiredEvidence": [
+        "A skill, workflow, prompt, automation, or process signal is present.",
+        "The README or repository structure identifies a reusable invocation or integration boundary."
+      ],
+      "exclusionSignals": ["A framework is merely documented with a workflow example."],
+      "signals": [
+        {"keyword": "skill", "weight": 3},
+        {"keyword": "workflow", "weight": 3},
+        {"keyword": "prompt", "weight": 2},
+        {"keyword": "wayfinder", "weight": 3},
+        {"keyword": "automation", "weight": 2},
+        {"keyword": "agent instructions", "weight": 2}
+      ]
+    },
+    {
+      "id": "frameworks-and-libraries",
+      "name": "Frameworks and libraries",
+      "macroTopic": "Web development",
+      "purpose": "Reusable software foundations, SDKs, frameworks, runtimes, and libraries.",
+      "inclusionPrinciples": [
+        "The repository is intended to be imported, extended, or used as a reusable foundation.",
+        "Its README presents an API, package, framework, or runtime as the primary deliverable."
+      ],
+      "requiredEvidence": [
+        "A framework, SDK, runtime, library, package, or plugin signal is present.",
+        "The repository documents installation or integration as a primary path."
+      ],
+      "exclusionSignals": ["A complete application merely uses a framework without providing one."],
+      "signals": [
+        {"keyword": "framework", "weight": 3},
+        {"keyword": "sdk", "weight": 3},
+        {"keyword": "runtime", "weight": 2},
+        {"keyword": "library", "weight": 2},
+        {"keyword": "toolkit", "weight": 2},
+        {"keyword": "plugin", "weight": 2},
+        {"keyword": "package", "weight": 1}
+      ]
+    },
+    {
+      "id": "data-and-research",
+      "name": "Data and research",
+      "macroTopic": "Data and research",
+      "purpose": "Search, scraping, datasets, knowledge systems, analysis, and research infrastructure.",
+      "inclusionPrinciples": [
+        "The repository's primary value is finding, extracting, storing, analyzing, or explaining data.",
+        "Research provenance or a data pipeline is a first-class concern."
+      ],
+      "requiredEvidence": [
+        "At least one data, search, research, dataset, knowledge, or analytics signal is present.",
+        "A README or documented command identifies a data input, transformation, or evidence output."
+      ],
+      "exclusionSignals": ["A general application has incidental analytics only."],
+      "signals": [
+        {"keyword": "data", "weight": 2},
+        {"keyword": "research", "weight": 3},
+        {"keyword": "search", "weight": 2},
+        {"keyword": "dataset", "weight": 3},
+        {"keyword": "knowledge", "weight": 2},
+        {"keyword": "scrap", "weight": 2},
+        {"keyword": "analytics", "weight": 2}
+      ]
+    },
+    {
+      "id": "infrastructure-and-operations",
+      "name": "Infrastructure and operations",
+      "macroTopic": "Cloud and infrastructure",
+      "purpose": "Deployment, hosting, containers, networking, system operations, and platform infrastructure.",
+      "inclusionPrinciples": [
+        "The repository primarily provisions, runs, deploys, or observes a system.",
+        "Operational configuration is the product rather than incidental development support."
+      ],
+      "requiredEvidence": [
+        "At least one infrastructure, deployment, container, network, or hosting signal is present.",
+        "The repository documents an operational command, service, or deployment boundary."
+      ],
+      "exclusionSignals": ["A library only has a Docker development helper."],
+      "signals": [
+        {"keyword": "docker", "weight": 2},
+        {"keyword": "kubernetes", "weight": 3},
+        {"keyword": "cloudflare", "weight": 2},
+        {"keyword": "terraform", "weight": 3},
+        {"keyword": "deploy", "weight": 2},
+        {"keyword": "infrastructure", "weight": 3},
+        {"keyword": "server", "weight": 1},
+        {"keyword": "proxy", "weight": 2}
+      ]
+    },
+    {
+      "id": "security-and-privacy",
+      "name": "Security and privacy",
+      "macroTopic": "Security and privacy",
+      "purpose": "Security controls, identity, privacy, credentials, defensive tooling, and network protection.",
+      "inclusionPrinciples": [
+        "Security, privacy, identity, or defensive protection is the repository's primary purpose.",
+        "The repository changes a trust boundary or provides a security operation."
+      ],
+      "requiredEvidence": [
+        "At least one security, privacy, authentication, credential, firewall, VPN, or defensive signal is present.",
+        "The README identifies the protected asset or trust boundary."
+      ],
+      "exclusionSignals": ["A project mentions security only in a generic checklist."],
+      "signals": [
+        {"keyword": "security", "weight": 3},
+        {"keyword": "privacy", "weight": 3},
+        {"keyword": "authentication", "weight": 2},
+        {"keyword": "credential", "weight": 2},
+        {"keyword": "firewall", "weight": 3},
+        {"keyword": "vpn", "weight": 2},
+        {"keyword": "crowdsec", "weight": 3}
+      ]
+    },
+    {
+      "id": "reference-and-curation",
+      "name": "Reference and curation",
+      "macroTopic": "Reference and curation",
+      "purpose": "Curated lists, learning maps, roadmaps, books, papers, and reusable reference collections.",
+      "inclusionPrinciples": [
+        "The repository's primary deliverable is organized knowledge or a curated collection.",
+        "The repository is useful as a map or reference without requiring its code to run."
+      ],
+      "requiredEvidence": [
+        "A list, catalog, collection, roadmap, resources, papers, or books signal is present.",
+        "The repository contains or describes a curated set of entries."
+      ],
+      "exclusionSignals": ["A normal source repository has a short dependency list only."],
+      "signals": [
+        {"keyword": "awesome", "weight": 3},
+        {"keyword": "list", "weight": 2},
+        {"keyword": "catalog", "weight": 3},
+        {"keyword": "collection", "weight": 3},
+        {"keyword": "roadmap", "weight": 2},
+        {"keyword": "resources", "weight": 2},
+        {"keyword": "papers", "weight": 2}
+      ]
+    },
+    {
+      "id": "applications-and-products",
+      "name": "Applications and products",
+      "macroTopic": "Software and projects",
+      "purpose": "Complete applications, product surfaces, utilities, and user-facing systems.",
+      "inclusionPrinciples": [
+        "The repository delivers a complete user-facing application or product rather than a reusable foundation.",
+        "A person can evaluate it through a workflow, interface, service, or runnable command."
+      ],
+      "requiredEvidence": [
+        "An application, product, app, dashboard, service, or utility signal is present.",
+        "A README identifies a user-facing workflow or runnable surface."
+      ],
+      "exclusionSignals": ["The repository is primarily a framework, skill, or reference collection."],
+      "signals": [
+        {"keyword": "application", "weight": 2},
+        {"keyword": "app", "weight": 2},
+        {"keyword": "dashboard", "weight": 2},
+        {"keyword": "product", "weight": 2},
+        {"keyword": "desktop", "weight": 2},
+        {"keyword": "utility", "weight": 2},
+        {"keyword": "cli", "weight": 1}
+      ]
+    },
+    {
+      "id": "mobile-and-desktop",
+      "name": "Mobile and desktop",
+      "macroTopic": "Mobile and desktop",
+      "purpose": "Device-facing, native, cross-platform, and desktop software.",
+      "inclusionPrinciples": [
+        "The primary delivery surface is a mobile device, desktop application, or device platform.",
+        "The repository's platform constraints are part of its identity."
+      ],
+      "requiredEvidence": [
+        "At least one Android, iOS, mobile, desktop, Swift, Flutter, or device signal is present.",
+        "The README identifies the target platform or device workflow."
+      ],
+      "exclusionSignals": ["A web project only mentions responsive design."],
+      "signals": [
+        {"keyword": "android", "weight": 3},
+        {"keyword": "ios", "weight": 3},
+        {"keyword": "mobile", "weight": 3},
+        {"keyword": "desktop", "weight": 2},
+        {"keyword": "swift", "weight": 2},
+        {"keyword": "flutter", "weight": 2},
+        {"keyword": "chromecast", "weight": 3}
+      ]
+    }
+  ]
+}

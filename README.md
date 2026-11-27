@@ -69,6 +69,7 @@ For more deliberate entry points, see the [catalog guide](docs/catalog-guide.md)
 - [Profile README draft](profile/README.md) — adapt for `darkrei08/darkrei08` after verifying the target repository exists.
 - [README scaffold](scaffold/README.md) — reusable templates for future repositories.
 - [README style rules](scaffold/README_STYLE.md) — hierarchy, icons, badges, diagrams, and accessibility.
+- [Profile classification draft](profile/README.md) — evidence-led content for `darkrei08/darkrei08`.
 
 ## Refresh and verify
 
@@ -79,7 +80,7 @@ bash scripts/update-starred.sh
 node scripts/generate-catalog.mjs
 ```
 
-The generator reads the snapshot and curation overrides, then rewrites `docs/starred-catalog.md`. Verify the local tooling without installing packages:
+The generator reads the snapshot and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--all` for a review export. Verify the local tooling without installing packages:
 
 ```bash
 node scripts/check-readme.mjs
@@ -90,7 +91,8 @@ bash scripts/init-tooling.sh --check
 ## Boundaries
 
 - `data/starred-repositories.json` is a generated snapshot; do not hand-edit it.
-- `data/curation-overrides.json` is the small, reviewable layer for classification corrections.
+- `data/curation-overrides.json` is the small, reviewable layer for catalog classification corrections.
+- `data/list-definitions.json` defines canonical list principles and signals; `data/list-membership.json` contains only accepted assignments and starts empty.
 - The catalog is local and descriptive. It does not contain GitHub credentials, tokens, or dotenv contents.
 - `.gga` is an ignored symlink to the shared local profile; runtime CodeGraph and Engram data are not portfolio content.
 
@@ -101,3 +103,7 @@ bash scripts/init-tooling.sh --check
 - [Organization principles](docs/portfolio-principles.md) — the information architecture and rationale.
 - [Local tooling](docs/TOOLING.md) — setup and security boundaries.
 - [Persistence decision](docs/adr/0001-local-list-persistence.md) — the accepted local-list model.
+- [List classification](docs/list-classification.md) — principles, acceptance requirements, and TODOs.
+- [Online alternatives](docs/online-alternatives.md) — open-source organizers checked with Data Search.
+- [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
+- [Open-source alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
