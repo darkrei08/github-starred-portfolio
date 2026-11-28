@@ -9,3 +9,8 @@
 # JavaScript tooling and OS noise.
 node_modules/
 .DS_Store
+
+# Pi Herdr Orchestration runtime state
+.worktrees/
+.atl/
+.pi/

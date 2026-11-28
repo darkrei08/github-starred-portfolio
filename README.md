@@ -1,6 +1,6 @@
 # GitHub Starred Portfolio
 
-A portfolio map of **497 starred repositories**: a large personal research trail organized into practical routes instead of an undifferentiated bookmark pile.
+A portfolio map of starred repositories: a large personal research trail organized into practical routes instead of an undifferentiated bookmark pile.
 
 The durable presentation is the generated [starred repository catalog](docs/starred-catalog.md). It keeps the source snapshot intact while making patterns visible through three explicit dimensions:
 
@@ -13,26 +13,25 @@ This is a GitHub README portfolio and maintenance scaffold, not a separate publi
 ## Portfolio at a glance
 
 | Signal | Value |
-| --- | ---: |
-| Starred repositories | 497 |
-| Macro topics | 9 |
-| Most common language | TypeScript (132 repositories) |
-| Classification | 262 suggested, 235 needing review |
+| --- | --- |
+| Starred repositories | See the generated catalog |
+| Macro topics and languages | See the generated catalog |
+| Classification | See the classifier review export |
 | Source of truth | `data/starred-repositories.json` |
 
 ## Start with a route
 
-| Route | Repositories | What it surfaces |
-| --- | ---: | --- |
-| [AI and automation](docs/starred-catalog.md#ai-and-automation) | 238 | Agents, model tooling, MCP, and automation systems |
-| [Software and projects](docs/starred-catalog.md#software-and-projects) | 57 | Product-shaped repositories and experiments |
-| [Cloud and infrastructure](docs/starred-catalog.md#cloud-and-infrastructure) | 42 | Deployment, self-hosting, platforms, and operations |
-| [Mobile and desktop](docs/starred-catalog.md#mobile-and-desktop) | 61 | Device-facing tools and cross-platform work |
-| [Web development](docs/starred-catalog.md#web-development) | 29 | Frameworks, frontends, and web tooling |
-| [Security and privacy](docs/starred-catalog.md#security-and-privacy) | 19 | Defensive engineering, identity, and privacy |
-| [Developer experience](docs/starred-catalog.md#developer-experience) | 19 | Skills, workflows, and engineering practice |
-| [Reference and curation](docs/starred-catalog.md#reference-and-curation) | 21 | Lists, learning material, and resource maps |
-| [Data and research](docs/starred-catalog.md#data-and-research) | 11 | Search, scraping, knowledge, and analysis |
+| Route | What it surfaces |
+| --- | --- |
+| [AI and automation](docs/starred-catalog.md#ai-and-automation) | Agents, model tooling, MCP, and automation systems |
+| [Software and projects](docs/starred-catalog.md#software-and-projects) | Product-shaped repositories and experiments |
+| [Cloud and infrastructure](docs/starred-catalog.md#cloud-and-infrastructure) | Deployment, self-hosting, platforms, and operations |
+| [Mobile and desktop](docs/starred-catalog.md#mobile-and-desktop) | Device-facing tools and cross-platform work |
+| [Web development](docs/starred-catalog.md#web-development) | Frameworks, frontends, and web tooling |
+| [Security and privacy](docs/starred-catalog.md#security-and-privacy) | Defensive engineering, identity, and privacy |
+| [Developer experience](docs/starred-catalog.md#developer-experience) | Skills, workflows, and engineering practice |
+| [Reference and curation](docs/starred-catalog.md#reference-and-curation) | Lists, learning material, and resource maps |
+| [Data and research](docs/starred-catalog.md#data-and-research) | Search, scraping, knowledge, and analysis |
 
 ## How the portfolio is shaped
 
@@ -40,12 +39,14 @@ This is a GitHub README portfolio and maintenance scaffold, not a separate publi
 flowchart LR
     snapshot["Starred snapshot<br/>data/starred-repositories.json"]
     overrides["Human corrections<br/>data/curation-overrides.json"]
+    memberships["Approved memberships<br/>data/list-membership.json"]
     classifier["Deterministic classifier<br/>arguments · function · audience"]
     catalog["Generated catalog<br/>docs/starred-catalog.md"]
     routes["Readable portfolio routes<br/>topics · roles · shapes"]
 
     snapshot --> classifier
     overrides --> classifier
+    memberships --> classifier
     classifier --> catalog --> routes
 ```
 
@@ -80,7 +81,7 @@ bash scripts/update-starred.sh
 node scripts/generate-catalog.mjs
 ```
 
-The generator reads the snapshot, taxonomy, and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--dry-run` for the complete review export. GitHub Actions runs these checks on `main`. Preview native-list assignments without mutations with `node scripts/sync-github-lists.mjs --dry-run`; apply them with `--apply` only after reviewing the JSON output. See [publishing and native-list synchronization](docs/publishing.md). Verify the tooling without installing packages:
+The generator reads the snapshot, taxonomy, approved memberships, and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--dry-run` for the complete review export. A repository can be assigned to several native lists when independent signals support each list. `node scripts/generate-review-backlog.mjs` writes the excluded-repository queue and the deterministic evidence report. GitHub Actions runs these checks on `main`. Preview native-list assignments without mutations with `node scripts/sync-github-lists.mjs --dry-run`; apply them with `--apply` only after reviewing the JSON output. The public workspace list is [Personal](https://github.com/stars/darkrei08/lists/personal), driven by the canonical origins in `data/personal-manifest.json`. See [publishing and native-list synchronization](docs/publishing.md). Verify the tooling without installing packages:
 
 ```bash
 node scripts/check-readme.mjs
@@ -93,8 +94,8 @@ bash scripts/init-tooling.sh --check
 - `data/starred-repositories.json` is a generated snapshot; do not hand-edit it.
 - `data/curation-overrides.json` is the small, reviewable layer for catalog classification corrections.
 - `data/list-definitions.json` defines canonical native-list principles, signals, functions, and audiences; `data/list-membership.json` contains only accepted local assignments and starts empty.
-- Native-list synchronization uses authenticated GraphQL mutations and preserves the existing `Hhh` list.
-- The catalog is descriptive. It does not contain GitHub credentials, tokens, or dotenv contents.
+- Native-list synchronization uses authenticated GraphQL mutations and preserves existing list memberships. The public `Personal` list is a separate workspace-repository collection.
+- The catalog is descriptive. It does not contain GitHub credentials, tokens, or dotenv contents. Private repository evidence is published only in aggregate in [private repository evidence](docs/private-repository-evidence.md).
 - `.gga` is an ignored symlink to the shared local profile; runtime CodeGraph and Engram data are not portfolio content.
 
 ## Repository map
