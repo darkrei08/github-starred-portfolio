@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 507. Assigned to at least one list: 505. Needs review: 2.
+Snapshot repositories: 510. Assigned to at least one list: 506. Needs review: 4.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -12,10 +12,12 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | --- | --- | --- | --- |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 162.
+Repositories assigned to more than one list: 163.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -78,6 +80,7 @@ Repositories assigned to more than one list: 162.
 | freelensapp/freelens | Infrastructure and operations, Applications and products | Infrastructure and operations=3(kubernetes); Applications and products=2(dashboard) |
 | Gathin23/cleanyourtv | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(toolkit) |
+| gitroomhq/postiz-app | Applications and products, AI agents | Applications and products=3(app,cli); AI agents=2(mcp) |
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security); Frameworks and libraries=2(library) |
 | google-labs-code/stitch-skills | AI agents, Skills and workflows | AI agents=5(agent,mcp); Skills and workflows=3(skill) |
 | Graphify-Labs/graphify | AI agents, Data and research, Skills and workflows | AI agents=4(mcp,llm); Data and research=4(search,knowledge); Skills and workflows=3(skill) |

@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 507 repositories; assigned: 505; needs review: 2.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 510 repositories; assigned: 506; needs review: 4.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 150 | 552 | agent (306), llm (106), mcp (74), assistant (27), copilot (22), autonomous (6), swarm (2) |
+| AI agents (ai-agents) | 151 | 554 | agent (306), llm (106), mcp (76), assistant (27), copilot (22), autonomous (6), swarm (2) |
 | Skills and workflows (skills-and-workflows) | 71 | 192 | skill (102), automation (46), workflow (18), prompt (14) |
 | Frameworks and libraries (frameworks-and-libraries) | 60 | 132 | framework (45), plugin (26), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
 | Data and research (data-and-research) | 40 | 90 | search (24), data (22), research (15), knowledge (14), analytics (8), dataset (3) |
@@ -16,8 +16,8 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 42 | 136 | security (54), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 122 | 253 | app (90), desktop (46), dashboard (36), application (24), cli (6), utility (6), product (2) |
-| Mobile and desktop (mobile-and-desktop) | 102 | 369 | android (114), ios (111), desktop (50), swift (38), mobile (30), flutter (14) |
+| Applications and products (applications-and-products) | 122 | 254 | app (90), desktop (46), dashboard (36), application (24), cli (7), utility (6), product (2) |
+| Mobile and desktop (mobile-and-desktop) | 103 | 372 | android (117), ios (111), desktop (50), swift (38), mobile (30), flutter (14) |
 
 ## List order
 
@@ -225,7 +225,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Genymobile/scrcpy | Mobile and desktop | Mobile and desktop=3(android:3) |
 | ggml-org/llama.cpp | AI agents | AI agents=2(llm:2) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot:2); Frameworks and libraries=2(toolkit:2) |
-| gitroomhq/postiz-app | Applications and products | Applications and products=2(app:2) |
+| gitroomhq/postiz-app | Applications and products, AI agents | Applications and products=3(app:2,cli:1); AI agents=2(mcp:2) |
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security:3); Frameworks and libraries=2(library:2) |
 | go-vikunja/vikunja | Applications and products | Applications and products=1() |
 | goldbergyoni/nodebestpractices | Reference and curation | Reference and curation=2(list:2) |
@@ -365,6 +365,7 @@ This is deterministic evidence from repository name, description, language, and 
 | myat-kyaw-thu/laravel-api-visibility | Frameworks and libraries | Frameworks and libraries=1() |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow:3,automation:2); Frameworks and libraries=3(framework:3) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application:2,desktop:2); AI agents=2(llm:2); Data and research=2(knowledge:2); Mobile and desktop=2(desktop:2) |
+| NdoleStudio/httpsms | Mobile and desktop | Mobile and desktop=3(android:3) |
 | neosubhamoy/neodlp | Applications and products, Mobile and desktop | Applications and products=4(app:2,desktop:2); Mobile and desktop=2(desktop:2) |
 | nesszer/Win-CodexBar | Mobile and desktop | Mobile and desktop=1() |
 | net-merge/net-merge | Mobile and desktop | Mobile and desktop=6(android:3,mobile:3) |
