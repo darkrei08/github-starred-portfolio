@@ -1,5 +1,722 @@
 {
+  "$schema_note": "Human-reviewed curation overrides. Each entry records the evidence used for the assignment.",
   "lucasapolinarioo/zapfast-plus": {
-    "list_id": "messaging-and-communication"
+    "list_ids": [
+      "messaging-and-communication"
+    ],
+    "reason": "README/metadata: personal fork of the ZapFast WhatsApp client; privacy is an incidental feature, not the primary purpose."
+  },
+  "4lwayz/portwatch-vi": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing website that tracks GTA VI PC port/emulation progress daily."
+  },
+  "Alex4SSB/ADB-Explorer": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Native Windows desktop UI for ADB device access."
+  },
+  "AnInsomniacy/rayburst": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Complete open-source download manager application."
+  },
+  "Ayan4k/Ram-Checker": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Native iOS device utility that checks iPhone RAM."
+  },
+  "Bruce-Hopkins/Leafi": {
+    "list_ids": [
+      "ai-agents",
+      "skills-and-workflows"
+    ],
+    "reason": "README: multi-step automations made of linked LLM agents and saved flows for coding agents."
+  },
+  "ChrisTitusTech/titstack": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Collection of Codex and AI skills."
+  },
+  "ChristianLempa/dotfiles": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Personal Linux and macOS system configuration files."
+  },
+  "ChristianLempa/obsidian-pi": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "README: Obsidian plugin that chats with the Pi coding agent using note context."
+  },
+  "ChristianLempa/voicebox": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing AI voice studio app for cloning, dictation, and creation."
+  },
+  "Coffey-Labs/hotdog-cms": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing website builder app using Markdown and git publishing."
+  },
+  "Coffey-Labs/stalwart-migrator": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "In-place upgrade and migration tooling for Stalwart mail servers."
+  },
+  "Comfy-Org/ComfyUI": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing node-graph GUI and local inference app for diffusion models."
+  },
+  "DhruvParikh1/MarkSnip": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Firefox/Chrome extension that clips websites into readable Markdown, a user-facing tool."
+  },
+  "Dubcodes/Kairix-Opsbook": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Operations book for home labs tracking credentials, services, ports, and devices."
+  },
+  "Federicokalik/calicchia-design-platform": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Portfolio and business platform with public site, client portal, payments, and back office."
+  },
+  "Fission-AI/OpenSpec": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Spec-driven development workflow for AI coding assistants, with context-engineering and planning topics."
+  },
+  "Gentleman-Programming/gentleman-guardian-angel": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Provider-agnostic AI code review workflow to enforce coding standards."
+  },
+  "GoogleChrome/lighthouse": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing automated web auditing and performance-metrics developer tool."
+  },
+  "GoogleChrome/lighthouse-ci": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Automates Lighthouse on every commit to prevent regressions in CI pipelines."
+  },
+  "IgorWarzocha/howaboua-pi-stuff": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Monorepo of extensions and skills, i.e. agent instruction/workflow bundles."
+  },
+  "Intervention/image": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable PHP image-processing library."
+  },
+  "JamesTurland/JimsGarage": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Homelab goodies, i.e. self-hosted lab operations tooling."
+  },
+  "KnifeLemon/Filee": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Offline native desktop file converter for Windows, Linux, and macOS (Avalonia/C#)."
+  },
+  "LadybirdBrowser/ladybird": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Independent web browser, a user-facing application."
+  },
+  "MatTe-1101/Photopanic": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Photo organizer application"
+  },
+  "Matszwe02/ytdlp_web_player": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Web-based YT-DLP video player product"
+  },
+  "MizuchiLabs/mantraed": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "README: Docker daemon that watches containers and syncs Traefik labels to Mantrae."
+  },
+  "Musixal/HAProxy": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "HAProxy script for port forwarding and load balancing"
+  },
+  "Optiscaler-Client/Optiscaler-Client": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing manager application for OptiScaler"
+  },
+  "QL-Win/QuickLook": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Windows utility bringing macOS Quick Look to Windows."
+  },
+  "RazgrizHsu/immich-deduper": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Finds and removes duplicate or similar photos for Immich."
+  },
+  "Syllo/nvtop": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "GPU and accelerator process monitoring command-line tool."
+  },
+  "Technoculture/personal-graph": {
+    "list_ids": [
+      "data-and-research",
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable graph and vector database memory store for AI applications."
+  },
+  "Tencent/teamai-cli": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "README: CLI that manages and synchronizes team skills, rules, agents and MCP resources."
+  },
+  "Tonwalter888/YouMod": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Objective-C YouTube tweak modeled on YTLite."
+  },
+  "VERT-sh/VERT": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Local file converter using ffmpeg, ImageMagick, and Pandoc."
+  },
+  "Vortrix5/sifty": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Windows system-cleaner CLI/TUI with dry-run, Recycle Bin, and undo."
+  },
+  "abi/screenshot-to-code": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing app that converts a screenshot into HTML/Tailwind/React/Vue code."
+  },
+  "alexkouzel/cinerr": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing media file manager app for self-hosters."
+  },
+  "alexta69/metube": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Self-hosted video downloader with a web UI for yt-dlp."
+  },
+  "anacrolix/possum": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable Rust disk-backed cache library with transactions and snapshots."
+  },
+  "andrewyng/aisuite": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable Python library providing a unified interface to multiple GenAI providers."
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Complete cross-platform download manager application for Windows, Mac, and Linux."
+  },
+  "anthropics/claude-code": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "Agentic terminal coding assistant that executes tasks from natural language."
+  },
+  "aria2/aria2.github.io": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Product website surface for aria2."
+  },
+  "bigskysoftware/htmx": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable JavaScript/HTML library for HATEOAS-style web pages."
+  },
+  "brianshea2/addr.tools": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "DNS-tagged internet network tools site."
+  },
+  "cavi-au/Consent-O-Matic": {
+    "list_ids": [
+      "security-and-privacy"
+    ],
+    "reason": "Browser extension for GDPR cookie consent management and privacy."
+  },
+  "civilblur/youlag": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "User-facing FreshRSS extension for browsing YouTube and article feeds."
+  },
+  "cloudreve/cloudreve": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Self-hosted file management and sharing system over multiple storage providers."
+  },
+  "codifryed/coolercontrol": {
+    "list_ids": [
+      "applications-and-products",
+      "infrastructure-and-operations"
+    ],
+    "reason": "README: Linux cooling control application with daemon, web UI, REST API and hardware monitoring."
+  },
+  "congzhangzh/zfs-on-debian": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Script that installs Debian with a ZFS root for servers/VPS."
+  },
+  "damiant/vscode-webnative": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable tooling for creating and maintaining web and native projects."
+  },
+  "dbachelder/pi-btw": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "README: Pi extension adding a /btw side-conversation workflow."
+  },
+  "degoog-org/official-extensions": {
+    "list_ids": [
+      "reference-and-curation"
+    ],
+    "reason": "Curated bundle of themes, plugins, and engines for degoog."
+  },
+  "deuxfleurs-org/garage": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "S3-compatible object store for self-hosted geo-distributed deployments; topics s3 and object-storage."
+  },
+  "dev-ir/isatap-tunnel": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "One-click private local network/tunnel, a network operation."
+  },
+  "docusealco/docuseal": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Open-source DocuSign alternative for creating, filling, and signing documents."
+  },
+  "dubinc/dub.link": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Link attribution platform delivered as a user-facing product."
+  },
+  "eddified/Immich-UI-Tweak": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "README: Chromium/Firefox extension that improves the Immich web UI."
+  },
+  "elidickinson/pi-claude-bridge": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "Claude Code inference provider for Pi, bridging coding-agent subscriptions into another agent tool."
+  },
+  "ex-machina-co/opencode-anthropic-auth": {
+    "list_ids": [
+      "security-and-privacy"
+    ],
+    "reason": "README: OpenCode plugin providing Anthropic OAuth authentication."
+  },
+  "firecrawl/anydoc": {
+    "list_ids": [
+      "data-and-research"
+    ],
+    "reason": "Converts many document formats to clean Markdown, a knowledge/data preparation tool."
+  },
+  "fiveangle/proxmox-dns-ha-autodeploy": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Automated highly available DNS pair on Proxmox with keepalived VIP and failover."
+  },
+  "fmhy/FMHY": {
+    "list_ids": [
+      "reference-and-curation"
+    ],
+    "reason": "fmhy.net / freemediaheckyeah resource hub, a curated resource collection."
+  },
+  "go-vikunja/vikunja": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Self-hosted task manager product (todo, project-management topics)."
+  },
+  "google-labs-code/design.md": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "DESIGN.md format gives coding agents persistent structured design-system instructions/context."
+  },
+  "gorhill/uBlock": {
+    "list_ids": [
+      "security-and-privacy"
+    ],
+    "reason": "Efficient ad/privacy blocker browser extension for Chromium and Firefox."
+  },
+  "haroune-dev/NoEffect": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Inactive CSS Inspector extension for VS Code, a user-facing developer tool."
+  },
+  "hritwikjohri/Void-for-jellyfin": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "README: native Android client for Jellyfin built with Kotlin and Jetpack Compose."
+  },
+  "junhoyeo/tokscale": {
+    "list_ids": [
+      "data-and-research"
+    ],
+    "reason": "Tracks token usage across AI coding agents and publishes a usage leaderboard."
+  },
+  "kalilovers/LightKnightBBR": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Configures TCP congestion algorithms and queueing disciplines with SpeedTest, network operations tuning."
+  },
+  "lajarre/pi-vim": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "npm package providing Vim mode for Pi"
+  },
+  "leonardo-mais/Spark": {
+    "list_ids": [
+      "frameworks-and-libraries",
+      "skills-and-workflows"
+    ],
+    "reason": "README: AI-first Android/Wear OS template and framework with structured .agents rules and skills."
+  },
+  "linkwarden/linkwarden": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Self-hosted collaborative bookmark manager and read-it-later product"
+  },
+  "lz4/lz4": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Extremely fast compression algorithm supplied as a reusable library"
+  },
+  "mattpocock/skills": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Reusable engineering skills from a .agents directory"
+  },
+  "maxgreco/extract-p7m": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Windows utility for bulk p7m extraction"
+  },
+  "maximilionus/lucidglyph": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable improvements to the Linux FreeType/fontconfig rendering stack"
+  },
+  "micio86dev/Open-Video-Craft": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Local-first screen recorder and timeline video editor for macOS and Windows"
+  },
+  "micio86dev/emdash": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Full-stack Astro-based CMS product"
+  },
+  "micio86dev/voxtranslate": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Real-time multilingual voice translation rooms with WebRTC videocalls"
+  },
+  "mickael-kerjean/filestash": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Universal file management platform spanning FTP/SFTP/S3/WebDAV/NFS/SMB storage"
+  },
+  "microsoft/coreutils": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Windows-native coreutils command-line tools and packaging"
+  },
+  "microsoft/markitdown": {
+    "list_ids": [
+      "data-and-research"
+    ],
+    "reason": "Converts files and office documents to Markdown for knowledge workflows"
+  },
+  "miskiewiczm/ccsessions": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "TUI for browsing, previewing, resuming, and managing Claude Code sessions"
+  },
+  "mornyeapp/Mornye-Extension": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Registry for browsing, submitting, and downloading community-built extensions"
+  },
+  "myat-kyaw-thu/laravel-api-visibility": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Composer package for Laravel API route documentation and response previews"
+  },
+  "nesszer/Win-CodexBar": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Windows-native app showing OpenAI Codex and Claude Code usage stats"
+  },
+  "nicolargo/glances": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Cross-platform system monitoring tool and top/htop alternative"
+  },
+  "oblien/openship": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Self-hosted deployment platform"
+  },
+  "odysseus-dev/odysseus": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Self-hosted AI workspace product"
+  },
+  "openai/plugins": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "OpenAI plugin collection for extending model-powered assistants"
+  },
+  "openshiporg/openship": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Open-source e-commerce order router and order management system"
+  },
+  "opiran-club/VPS-Optimizer": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "One-click VPS/Linux optimization script for swap, BBR, and kernel tuning"
+  },
+  "optiscaler/OptiScaler": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Reusable GPU upscaling and frame-generation bridge across DLSS/XeSS/FSR"
+  },
+  "petergyang/no-ai-slop": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Skill that removes 20+ AI writing patterns from text"
+  },
+  "pgbackrest/pgbackrest": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "PostgreSQL backup/restore, archiving, WAL, and S3/Azure/GCS storage support."
+  },
+  "rclone/rclone-ui": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Cross-platform GUI for rclone and S3 built with Tauri and tray support."
+  },
+  "rishikanthc/Scriberr": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Self-hosted AI audio transcription service."
+  },
+  "router-for-me/CLIProxyAPI": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "Proxies coding agents and models through compatible APIs including Codex, Claude, Gemini, and OpenAI."
+  },
+  "router-for-me/pi-cliproxyapi-provider": {
+    "list_ids": [
+      "ai-agents"
+    ],
+    "reason": "README: Pi provider extension registering CLIProxyAPI models for agent inference."
+  },
+  "sabre-io/Baikal": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Calendar and contacts server."
+  },
+  "sam1am/anyapk": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Kotlin utility to install APKs on a device."
+  },
+  "shishir0x/GoogleUnlimited": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Windows native, portable Google Photos auto-sync utility."
+  },
+  "sowahq/compress.lol": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Browser-based video compression web app."
+  },
+  "sudosubin/gh-attach": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "GitHub CLI extension for uploading files to GitHub attachments."
+  },
+  "thoughtfulllc/careerbot": {
+    "list_ids": [
+      "ai-agents",
+      "applications-and-products"
+    ],
+    "reason": "README: AI career assistant with CLI skills and web dashboard for applications."
+  },
+  "traefik/mesh": {
+    "list_ids": [
+      "infrastructure-and-operations"
+    ],
+    "reason": "Traefik service mesh for networking and routing."
+  },
+  "trycompai/crm": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Open-source agentic-first CRM product."
+  },
+  "vekexasia/dotenv": {
+    "list_ids": [
+      "frameworks-and-libraries"
+    ],
+    "reason": "Lua dotenv package."
+  },
+  "vekexasia/pi-ext-roles": {
+    "list_ids": [
+      "skills-and-workflows"
+    ],
+    "reason": "Pi role resolution and native pi-role launcher for agent roles."
+  },
+  "webadderallorg/Recordly": {
+    "list_ids": [
+      "mobile-and-desktop"
+    ],
+    "reason": "Electron screen recorder for Mac, Windows, and Linux."
+  },
+  "xxxily/h5player": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Browser/userscript media player with playback, capture, and download features."
+  },
+  "yt-dlp/yt-dlp": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Feature-rich command-line audio/video downloader."
+  },
+  "ytdl-org/youtube-dl": {
+    "list_ids": [
+      "applications-and-products"
+    ],
+    "reason": "Command-line downloader for YouTube and other video sites."
+  },
+  "zackb/tether": {
+    "list_ids": [
+      "messaging-and-communication"
+    ],
+    "reason": "Bridges iPhone Continuity, iMessage, and SMS to Linux."
+  },
+  "zazencodes/zazencodes-season-3": {
+    "list_ids": [
+      "reference-and-curation"
+    ],
+    "reason": "Source code collection for a YouTube video series."
   }
 }

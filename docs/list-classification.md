@@ -78,6 +78,10 @@ The scripts handle missing descriptions, missing topics, and mixed-language meta
 
 Each dry-run assignment contains `list_ids`, `list_names`, and `list_evidence`. `list_evidence` records the matched keyword, its configured weight, and the metadata field that produced the match. `docs/curation-backlog.md` records every multi-list assignment with its scores and signals, plus every excluded repository with its closest candidates. Review that file before changing a definition or adding a curation override.
 
+## Native list order
+
+Each definition has an explicit `order` field. The number is documentation metadata and does not rename native GitHub lists or change their server-generated slugs. `docs/classification-evidence.md` publishes the ordered list table, so navigation can follow AI agents, skills, messaging, applications, mobile/desktop, foundations, data, infrastructure, security, then reference curation.
+
 ## Native list naming and emoji
 
 GitHub documents a required list `name`, an optional `description`, and UI editing of both. GraphQL exposes them as strings, but `slug` is a server-returned field: create and update inputs do not accept it, and GitHub does not document its slugification algorithm or guarantee redirects after a rename. Native Unicode emoji may appear in list names in community observations, while `:shortcode:` rendering is unreliable; that behavior is not an official GitHub contract.

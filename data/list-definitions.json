@@ -16,6 +16,7 @@
   "lists": [
     {
       "id": "ai-agents",
+      "order": 1,
       "name": "AI agents",
       "macroTopic": "AI and automation",
       "function": "agent-orchestration",
@@ -42,6 +43,7 @@
     },
     {
       "id": "skills-and-workflows",
+      "order": 2,
       "name": "Skills and workflows",
       "macroTopic": "Developer experience",
       "function": "workflow-automation",
@@ -67,6 +69,7 @@
     },
     {
       "id": "frameworks-and-libraries",
+      "order": 6,
       "name": "Frameworks and libraries",
       "macroTopic": "Web development",
       "function": "software-foundation",
@@ -93,6 +96,7 @@
     },
     {
       "id": "data-and-research",
+      "order": 7,
       "name": "Data and research",
       "macroTopic": "Data and research",
       "function": "data-research",
@@ -119,6 +123,7 @@
     },
     {
       "id": "infrastructure-and-operations",
+      "order": 8,
       "name": "Infrastructure and operations",
       "macroTopic": "Cloud and infrastructure",
       "function": "platform-operations",
@@ -146,6 +151,7 @@
     },
     {
       "id": "security-and-privacy",
+      "order": 9,
       "name": "Security and privacy",
       "macroTopic": "Security and privacy",
       "function": "security-and-privacy",
@@ -172,6 +178,7 @@
     },
     {
       "id": "reference-and-curation",
+      "order": 10,
       "name": "Reference and curation",
       "macroTopic": "Reference and curation",
       "function": "knowledge-curation",
@@ -198,6 +205,7 @@
     },
     {
       "id": "messaging-and-communication",
+      "order": 3,
       "name": "Messaging and communication",
       "macroTopic": "Communication",
       "function": "messaging-client",
@@ -224,6 +232,7 @@
     },
     {
       "id": "applications-and-products",
+      "order": 4,
       "name": "Applications and products",
       "macroTopic": "Software and projects",
       "function": "end-user-application",
@@ -250,6 +259,7 @@
     },
     {
       "id": "mobile-and-desktop",
+      "order": 5,
       "name": "Mobile and desktop",
       "macroTopic": "Mobile and desktop",
       "function": "device-software",

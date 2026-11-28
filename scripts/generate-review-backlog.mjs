@@ -110,6 +110,17 @@ for (const [id, aggregate] of evidenceCounts) {
 }
 evidenceLines.push(
   '',
+  '## List order',
+  '',
+  '| # | List | ID | Purpose |',
+  '| ---: | --- | --- | --- |',
+);
+const orderedDefinitions = [...definitions.lists].sort((left, right) => (left.order ?? 99) - (right.order ?? 99) || left.id.localeCompare(right.id));
+for (const definition of orderedDefinitions) {
+  evidenceLines.push(`| ${definition.order ?? 99} | ${cell(definition.name)} | ${cell(definition.id)} | ${cell(definition.purpose)} |`);
+}
+evidenceLines.push(
+  '',
   '## Assignment evidence',
   '',
   '| Repository | Lists | Score and matched signals |',

@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 505. Assigned to at least one list: 386. Needs review: 119.
+Snapshot repositories: 505. Assigned to at least one list: 504. Needs review: 1.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -10,129 +10,11 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 | Repository | Reason | Candidate lists | Evidence |
 | --- | --- | --- | --- |
-| 4lwayz/portwatch-vi | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| abi/screenshot-to-code | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Alex4SSB/ADB-Explorer | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| alexkouzel/cinerr | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| alexta69/metube | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| anacrolix/possum | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| andrewyng/aisuite | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| anefzaoui/misterdownloadmanager | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| AnInsomniacy/rayburst | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| anthropics/claude-code | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| aria2/aria2.github.io | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Ayan4k/Ram-Checker | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| bigskysoftware/htmx | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| brianshea2/addr.tools | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Bruce-Hopkins/Leafi | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| cavi-au/Consent-O-Matic | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| ChristianLempa/dotfiles | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| ChristianLempa/obsidian-pi | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| ChristianLempa/voicebox | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| ChrisTitusTech/titstack | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| civilblur/youlag | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| cloudreve/cloudreve | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| codifryed/coolercontrol | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Coffey-Labs/hotdog-cms | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Coffey-Labs/stalwart-migrator | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Comfy-Org/ComfyUI | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| congzhangzh/zfs-on-debian | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| damiant/vscode-webnative | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| dbachelder/pi-btw | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| degoog-org/official-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| deuxfleurs-org/garage | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| dev-ir/isatap-tunnel | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| DhruvParikh1/MarkSnip | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| docusealco/docuseal | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Dubcodes/Kairix-Opsbook | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| dubinc/dub.link | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| eddified/Immich-UI-Tweak | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| elidickinson/pi-claude-bridge | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| ex-machina-co/opencode-anthropic-auth | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Federicokalik/calicchia-design-platform | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| firecrawl/anydoc | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Fission-AI/OpenSpec | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| fiveangle/proxmox-dns-ha-autodeploy | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| fmhy/FMHY | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Gentleman-Programming/gentleman-guardian-angel | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| go-vikunja/vikunja | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| google-labs-code/design.md | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| GoogleChrome/lighthouse | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| GoogleChrome/lighthouse-ci | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| gorhill/uBlock | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| haroune-dev/NoEffect | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| hritwikjohri/Void-for-jellyfin | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| IgorWarzocha/howaboua-pi-stuff | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Intervention/image | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| JamesTurland/JimsGarage | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| junhoyeo/tokscale | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@topics |
-| kalilovers/LightKnightBBR | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| KnifeLemon/Filee | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| LadybirdBrowser/ladybird | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| lajarre/pi-vim | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| leonardo-mais/Spark | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| linkwarden/linkwarden | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| lz4/lz4 | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Matszwe02/ytdlp_web_player | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| MatTe-1101/Photopanic | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| mattpocock/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| maxgreco/extract-p7m | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| maximilionus/lucidglyph | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| micio86dev/emdash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| micio86dev/Open-Video-Craft | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| micio86dev/voxtranslate | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| mickael-kerjean/filestash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| microsoft/coreutils | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| microsoft/markitdown | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| miskiewiczm/ccsessions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| MizuchiLabs/mantraed | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| mornyeapp/Mornye-Extension | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Musixal/HAProxy | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| myat-kyaw-thu/laravel-api-visibility | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Frameworks and libraries (1: package) | package@description/topics |
-| nesszer/Win-CodexBar | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| nicolargo/glances | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| oblien/openship | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| odysseus-dev/odysseus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| openai/plugins | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| openshiporg/openship | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| opiran-club/VPS-Optimizer | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Infrastructure and operations (1: server) | server@topics |
-| Optiscaler-Client/Optiscaler-Client | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| optiscaler/OptiScaler | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| petergyang/no-ai-slop | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| pgbackrest/pgbackrest | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| QL-Win/QuickLook | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| RazgrizHsu/immich-deduper | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| rclone/rclone-ui | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| rishikanthc/Scriberr | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| router-for-me/CLIProxyAPI | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| router-for-me/pi-cliproxyapi-provider | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| sabre-io/Baikal | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Infrastructure and operations (1: server) | server@description |
-| sam1am/anyapk | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| shishir0x/GoogleUnlimited | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| sowahq/compress.lol | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| sudosubin/gh-attach | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@description/topics |
-| Syllo/nvtop | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Technoculture/personal-graph | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Tencent/teamai-cli | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@name |
-| thoughtfulllc/careerbot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Tonwalter888/YouMod | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| traefik/mesh | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| trycompai/crm | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| vekexasia/dotenv | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| vekexasia/pi-ext-roles | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| VERT-sh/VERT | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| Vortrix5/sifty | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@description |
-| webadderallorg/Recordly | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| xxxily/h5player | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| yt-dlp/yt-dlp | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@topics |
-| ytdl-org/youtube-dl | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| zackb/tether | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| zazencodes/zazencodes-season-3 | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 156.
+Repositories assigned to more than one list: 161.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -161,11 +43,13 @@ Repositories assigned to more than one list: 156.
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | BRF-Tech/filex | Applications and products, Infrastructure and operations, AI agents, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=3(docker,server); AI agents=2(mcp); Mobile and desktop=2(desktop) |
 | brightbeanxyz/brightbean-studio | Applications and products, Infrastructure and operations | Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
+| Bruce-Hopkins/Leafi | AI agents, Skills and workflows | AI agents=1(); Skills and workflows=1() |
 | byGarcia/technitium-console | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
 | capcom6/android-sms-gateway | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
 | chatwoot/chatwoot | Messaging and communication, Applications and products, Infrastructure and operations | Messaging and communication=3(whatsapp); Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
 | cloudflare/computer | AI agents, Infrastructure and operations | AI agents=3(agent); Infrastructure and operations=2(cloudflare) |
 | cloudflare/security-audit-skill | AI agents, Security and privacy, Skills and workflows, Infrastructure and operations | AI agents=3(agent); Security and privacy=3(security); Skills and workflows=3(skill); Infrastructure and operations=2(cloudflare) |
+| codifryed/coolercontrol | Applications and products, Infrastructure and operations | Applications and products=1(); Infrastructure and operations=1() |
 | Coffey-Labs/ihasmail | Infrastructure and operations, Security and privacy, Applications and products | Infrastructure and operations=3(docker,server); Security and privacy=3(privacy); Applications and products=2(app) |
 | community-scripts/ProxmoxVE | AI agents, Security and privacy, Infrastructure and operations, Skills and workflows | AI agents=3(assistant); Security and privacy=3(security); Infrastructure and operations=2(docker); Skills and workflows=2(automation) |
 | ComposioHQ/awesome-claude-skills | Skills and workflows, Reference and curation | Skills and workflows=8(skill,workflow,automation); Reference and curation=7(awesome,list,resources) |
@@ -214,6 +98,7 @@ Repositories assigned to more than one list: 156.
 | knadh/listmonk | Applications and products, Reference and curation | Applications and products=4(app,dashboard); Reference and curation=2(list) |
 | langfuse/langfuse | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | LemonFace0309/charles-skills | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
+| leonardo-mais/Spark | Frameworks and libraries, Skills and workflows | Frameworks and libraries=1(); Skills and workflows=1() |
 | Leonxlnx/taste-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | lfnovo/open-notebook | AI agents, Applications and products | AI agents=3(assistant); Applications and products=2(app) |
 | libimobiledevice/libimobiledevice | Mobile and desktop, Frameworks and libraries | Mobile and desktop=3(ios); Frameworks and libraries=2(library) |
@@ -265,8 +150,10 @@ Repositories assigned to more than one list: 156.
 | stablyai/orca | AI agents, Mobile and desktop, Applications and products | AI agents=5(agent,swarm); Mobile and desktop=5(mobile,desktop); Applications and products=4(app,desktop) |
 | StarTrail-org/PixelRAG | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
 | strapi/strapi | Frameworks and libraries, Applications and products | Frameworks and libraries=3(framework); Applications and products=2(dashboard) |
+| Technoculture/personal-graph | Data and research, Frameworks and libraries | Data and research=1(); Frameworks and libraries=1() |
 | TheCommishDeuce/jellyfin-plugin-jellygram | Messaging and communication, Frameworks and libraries | Messaging and communication=3(telegram); Frameworks and libraries=2(plugin) |
 | thedotmack/claude-mem | AI agents, Frameworks and libraries | AI agents=5(agent,copilot); Frameworks and libraries=5(sdk,plugin) |
+| thoughtfulllc/careerbot | AI agents, Applications and products | AI agents=1(); Applications and products=1() |
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp); Frameworks and libraries=2(runtime); Security and privacy=2(authentication) |
