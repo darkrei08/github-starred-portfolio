@@ -17,10 +17,10 @@ Add real screenshots that show what the project does and update the public descr
 
 ## Tasks
 
-- T1 — S1-S5 — Map existing assets and capture real public screenshots — commit: pending
-- T2 — S3,S6 — Add screenshot gallery with descriptive alt text to README — commit: pending
+- T1 — S1-S5 — Map existing assets and capture real public screenshots — commit: 3e309d8
+- T2 — S3,S6 — Add screenshot gallery with descriptive alt text to README — commit: 3e309d8
 - T3 — S7,S8 — Update the GitHub repository description when access permits — commit: n/a
-- T4 — S9 — Verify image files and README links — commit: pending
+- T4 — S9 — Verify image files and README links — commit: 3e309d8
 - T5 — S10 — Report files, checks and limitations — commit: n/a
 
 ## Log
