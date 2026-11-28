@@ -41,6 +41,16 @@ The [starred repository catalog](docs/starred-catalog.md) keeps the source snaps
 
 This is a GitHub README portfolio and maintenance scaffold, not a separate public website. The presentation lives in Markdown and GitHub's native lists; it does not use GitHub Pages.
 
+## What it produces
+
+| Output | What it shows |
+| --- | --- |
+| [<img src="docs/screenshots/generated-catalog.png" alt="Generated starred-repository catalog with topic navigation and a table of repository, function, audience, language, stars and description" width="420">](docs/starred-catalog.md) | The [generated catalog](docs/starred-catalog.md) groups starred repositories by macro topic and keeps one row per repository with function, audience, language, stars, and description. |
+| [<img src="docs/screenshots/native-list-ai-agents.png" alt="AI agents native GitHub list showing public repositories grouped by the project taxonomy" width="420">](https://github.com/stars/darkrei08/lists/ai-agents) | Native GitHub lists make the taxonomy visible where you already browse stars. The [AI agents list](https://github.com/stars/darkrei08/lists/ai-agents) is one of ten public category lists. |
+| [<img src="docs/screenshots/refresh-workflow.png" alt="Refresh starred catalog GitHub Actions page showing scheduled and manual workflow runs" width="420">](https://github.com/darkrei08/github-starred-portfolio/actions/workflows/refresh-starred.yml) | [Refresh starred catalog](https://github.com/darkrei08/github-starred-portfolio/actions/workflows/refresh-starred.yml) runs hourly and on manual dispatch, then commits generated outputs and verifies native-list changes. |
+
+Screenshots are dated snapshots of public GitHub surfaces. Counts and run history change as the stars and workflow runs change.
+
 ## Start with a route
 
 The numbers below follow the `order` values in [list definitions](data/list-definitions.json). They are README labels only; native list names, slugs, and URLs are unchanged.
@@ -112,4 +122,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for review rules, generated-file boundari
 - [README scaffold](scaffold/README.md) — reusable template for future repositories.
 - [Profile README draft](profile/README.md) — evidence-led profile draft to adapt after verifying the target repository.
 - [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
+- [Screenshot assets](docs/screenshots) — public GitHub surfaces shown in this README.
 - [Online alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
