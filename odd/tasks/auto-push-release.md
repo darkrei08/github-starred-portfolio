@@ -19,10 +19,10 @@ Configure tag-driven GitHub Release automation and push the pending README refin
 
 ## Tasks
 
-- T1 — S2-S9,S12 — Add tag-driven release workflow with least privilege and loop prevention — commit: pending
-- T2 — S4,S11 — Document the tag/release procedure in the publishing guide — commit: pending
+- T1 — S2-S9,S12 — Add tag-driven release workflow with least privilege and loop prevention — commit: e8f26a0
+- T2 — S4,S11 — Document the tag/release procedure in the publishing guide — commit: e8f26a0
 - T3 — S1,S12 — Commit and push the pending README refinement to origin/main — commit: 556f0be
-- T4 — S10 — Validate workflow syntax, trigger logic and release command behavior locally — commit: pending
+- T4 — S10 — Validate workflow syntax, trigger logic and release command behavior locally — commit: e8f26a0
 - T5 — S11 — Report modified files, checks and required GitHub settings — commit: n/a
 
 ## Log
