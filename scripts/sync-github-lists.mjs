@@ -210,6 +210,7 @@ async function main() {
   }
 
   const created = [];
+  const managedListIds = new Set();
   for (const definition of plan.definitions.lists) {
     let list = listByName.get(definition.name);
     if (!list) {
@@ -217,6 +218,40 @@ async function main() {
       listByName.set(list.name, list);
       created.push(list);
     }
+    managedListIds.add(list.id);
+  }
+
+  const plannedNativeMembership = new Map();
+  for (const row of plan.assignments) {
+    const key = repositoryKey(row.repository);
+    if (!plannedNativeMembership.has(key)) plannedNativeMembership.set(key, new Set());
+    for (const name of row.list_names) {
+      const list = listByName.get(name);
+      if (list) plannedNativeMembership.get(key).add(list.id);
+    }
+  }
+
+  const removed = [];
+  const removedRepositories = new Set();
+  const originalNames = new Map();
+  for (const list of nativeLists) {
+    for (const fullName of await loadListItems(list.id)) {
+      originalNames.set(repositoryKey(fullName), fullName);
+    }
+  }
+  for (const [key, listIds] of existingMembership) {
+    const desired = plannedNativeMembership.get(key) ?? new Set();
+    const obsolete = [...listIds].filter((id) => managedListIds.has(id) && !desired.has(id));
+    if (!obsolete.length) continue;
+    const fullName = originalNames.get(key);
+    if (!fullName) continue;
+    const itemId = await repositoryId(fullName);
+    if (!itemId) continue;
+    const nextIds = [...listIds].filter((id) => !obsolete.includes(id)).sort();
+    await assignItem(itemId, nextIds);
+    existingMembership.set(key, new Set(nextIds));
+    removed.push(fullName);
+    removedRepositories.add(fullName);
   }
 
   const changed = [];
@@ -294,6 +329,8 @@ async function main() {
     personal_manifest_count: plan.personalRepositories?.size ?? 0,
     personal_added: personalAdded.length,
     personal_removed: personalRemoved.length,
+    removed_memberships: removed.length,
+    removed_repositories: [...removedRepositories],
     missing_repositories: [...missing, ...personalMissing],
     changed_memberships: changed.length,
     changed_repositories: [...new Set(changed)],

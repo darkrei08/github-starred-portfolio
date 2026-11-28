@@ -106,6 +106,8 @@ jobs:
             `- Verified memberships: ${result.verified_memberships}`,
             `- Personal additions: ${result.personal_added}`,
             `- Personal removals: ${result.personal_removed}`,
+            `- Taxonomy removals: ${result.removed_memberships}`,
+            `- Removed repositories: ${(result.removed_repositories ?? []).join(', ') || 'none'}`,
             `- Missing repositories: ${result.missing_repositories.length}`,
             `- Verified repositories: ${(result.verified_repositories ?? []).join(', ') || 'none'}`,
             `- Missing repository origins: ${result.missing_repositories.join(', ') || 'none'}`,
