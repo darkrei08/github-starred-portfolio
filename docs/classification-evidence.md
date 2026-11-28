@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 505 repositories; assigned: 504; needs review: 1.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 507 repositories; assigned: 505; needs review: 2.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -14,10 +14,10 @@ This is deterministic evidence from repository name, description, language, and 
 | Data and research (data-and-research) | 40 | 90 | search (24), data (22), research (15), knowledge (14), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 85 | 213 | docker (82), kubernetes (30), proxy (22), infrastructure (21), cloudflare (20), server (12), terraform (3) |
 | Security and privacy (security-and-privacy) | 42 | 136 | security (54), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
-| Reference and curation (reference-and-curation) | 32 | 130 | awesome (57), list (34), collection (21), resources (12), catalog (3) |
+| Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 121 | 249 | app (88), desktop (44), dashboard (36), application (24), cli (6), utility (6), product (2) |
-| Mobile and desktop (mobile-and-desktop) | 101 | 367 | android (114), ios (111), desktop (48), swift (38), mobile (30), flutter (14) |
+| Applications and products (applications-and-products) | 122 | 253 | app (90), desktop (46), dashboard (36), application (24), cli (6), utility (6), product (2) |
+| Mobile and desktop (mobile-and-desktop) | 102 | 369 | android (114), ios (111), desktop (50), swift (38), mobile (30), flutter (14) |
 
 ## List order
 
@@ -460,6 +460,7 @@ This is deterministic evidence from repository name, description, language, and 
 | stablyai/orca | AI agents, Mobile and desktop, Applications and products | AI agents=5(agent:3,swarm:2); Mobile and desktop=5(mobile:3,desktop:2); Applications and products=4(app:2,desktop:2) |
 | StarTrail-org/PixelRAG | AI agents, Data and research | AI agents=3(agent:3); Data and research=2(search:2) |
 | SteamDeckHomebrew/decky-loader | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
+| stefanoginella/herdr-powertools | Applications and products, Reference and curation, Mobile and desktop | Applications and products=4(app:2,desktop:2); Reference and curation=3(collection:3); Mobile and desktop=2(desktop:2) |
 | steipete/CodexBar | Mobile and desktop | Mobile and desktop=2(swift:2) |
 | SteveTheKiller/KillerPDF | Frameworks and libraries | Frameworks and libraries=2(toolkit:2) |
 | StikDebug/StikDebug | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
