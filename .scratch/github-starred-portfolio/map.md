@@ -33,6 +33,12 @@ Current evidence:
 - [Define the automation mutation and failure contract](issues/04-automation-mutation-contract.md): run the controlled snapshot/catalog/taxonomy/`Personal` pipeline on hourly or manual triggers with explicit modes, a full apply gate, bounded idempotent retries, and protected rollback for current-run changes.
 - [Define operator verification and notification contract](issues/07-operator-verification-and-notification.md): prove each run through GitHub summary/check plus mandatory email, require complete read-back and idempotency evidence, and classify notification urgency without changing execution precedence.
 
+## Promotion readiness
+
+- MIT license, reuse guide, contribution rules and share kit are published in the repository root and `docs/`.
+- GitHub metadata and `v0.1.0` release track the public, reproducible entry point.
+- Ticket 09 records the open-source promotion decision and acceptance criteria.
+
 ## Open implementation tickets
 
 - [Implement Gmail SMTP notification parameters](issues/08-gmail-notification-parameters.md): configure the six repository secrets, Gmail App Password handling, preflight, summary body, and failure behavior without exposing credentials. Activation is deferred by the operator.

@@ -110,3 +110,9 @@ bash scripts/init-tooling.sh --check
 - [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
 - [Publishing and native lists](docs/publishing.md) — hourly refresh, GraphQL list synchronization, and required commands.
 - [Open-source alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
+- [Reuse this project](docs/reuse.md) — fork, token, dry-run/apply and taxonomy configuration.
+- [Share kit](docs/share.md) — verified descriptions and platform-specific posts.
+
+## Reuse and license
+
+Fork the repository, configure `STARRED_REPOS_TOKEN`, adapt the account references in `.github/workflows/refresh-starred.yml`, and edit `data/personal-manifest.json` plus `data/list-definitions.json` for your collection. See [reuse](docs/reuse.md) for the complete sequence and [contributing](CONTRIBUTING.md) for the review rules. This project is licensed under the [MIT License](LICENSE).
