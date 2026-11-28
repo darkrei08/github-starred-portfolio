@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "repositories": [
+    "darkrei08/apt-basilicata-osservatorio",
+    "darkrei08/apt-basilicata-osservatorio-automation",
+    "darkrei08/apt-basilicata-osservatorio-backend",
+    "darkrei08/apt-basilicata-osservatorio-frontend",
+    "darkrei08/apt-cron-albo-pretorio",
+    "darkrei08/cliproxy-stack",
+    "darkrei08/cliproxy-store",
+    "darkrei08/cv-kit",
+    "darkrei08/data-research-stack",
+    "darkrei08/dotenv",
+    "darkrei08/media-distillation-toolkit",
+    "darkrei08/pi-companion",
+    "darkrei08/pi-data-search",
+    "darkrei08/pi-dotenv",
+    "darkrei08/pi-extensible-workflows",
+    "darkrei08/pi-herdr-orchestration",
+    "darkrei08/pi-model-fit",
+    "darkrei08/pi-second-brain-backend",
+    "darkrei08/pi-second-brain-shell",
+    "darkrei08/pi-second-brain-stack",
+    "darkrei08/pi-skill-fit",
+    "darkrei08/polform",
+    "darkrei08/realme-GT-Master-edition-RMX3363GDPR_11_F.18_2024062021490080",
+    "darkrei08/remote-access-playbook",
+    "darkrei08/setup-ai"
+  ]
+}

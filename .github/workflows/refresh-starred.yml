@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Native-list reconciliation mode
+        required: true
+        default: apply
+        type: choice
+        options:
+          - dry-run
+          - apply
 
 permissions:
   contents: write
@@ -18,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.STARRED_REPOS_TOKEN }}
+      LIST_SYNC_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'apply' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -54,18 +64,66 @@ jobs:
           node --test tests/*.test.mjs
           node scripts/check-readme.mjs
           node scripts/classify-repository.mjs --all > "$RUNNER_TEMP/starred-classifications.json"
+          node scripts/generate-review-backlog.mjs
           git diff --check
 
-      - name: Commit changed snapshot and catalog
+      - name: Plan native-list reconciliation
         shell: bash
         run: |
           set -euo pipefail
-          if git diff --quiet -- data/starred-repositories.json docs/starred-catalog.md; then
-            echo 'No starred snapshot changes.'
+          node scripts/sync-github-lists.mjs --dry-run > "$RUNNER_TEMP/native-list-plan.json"
+          node - "$RUNNER_TEMP/native-list-plan.json" <<'NODE'
+          const fs = require('node:fs');
+          const plan = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+          const lines = [
+            '',
+            '### Native-list reconciliation plan',
+            `- Mode: ${process.env.LIST_SYNC_MODE}`,
+            `- Snapshot repositories: ${plan.snapshot_count}`,
+            `- Taxonomy assignments: ${plan.assigned_count}`,
+            `- Excluded or review: ${plan.excluded_count}`,
+            `- Personal manifest entries: ${plan.personal_manifest_count}`,
+          ];
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join('\n')}\n`);
+          NODE
+
+      - name: Apply native-list reconciliation
+        if: env.LIST_SYNC_MODE == 'apply'
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +e
+          node scripts/sync-github-lists.mjs --apply > "$RUNNER_TEMP/native-list-apply.json"
+          sync_status=$?
+          set -e
+          node - "$RUNNER_TEMP/native-list-apply.json" <<'NODE'
+          const fs = require('node:fs');
+          const result = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+          const lines = [
+            '',
+            '### Native-list reconciliation result',
+            `- Changed memberships: ${result.changed_memberships}`,
+            `- Verified memberships: ${result.verified_memberships}`,
+            `- Personal additions: ${result.personal_added}`,
+            `- Personal removals: ${result.personal_removed}`,
+            `- Missing repositories: ${result.missing_repositories.length}`,
+            `- Verified repositories: ${(result.verified_repositories ?? []).join(', ') || 'none'}`,
+            `- Missing repository origins: ${result.missing_repositories.join(', ') || 'none'}`,
+          ];
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join('\n')}\n`);
+          NODE
+          exit "$sync_status"
+
+      - name: Commit changed snapshot, catalog and backlog
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/starred-repositories.json docs/starred-catalog.md docs/curation-backlog.md docs/classification-evidence.md; then
+            echo 'No generated catalog changes.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/starred-repositories.json docs/starred-catalog.md
+          git add data/starred-repositories.json docs/starred-catalog.md docs/curation-backlog.md docs/classification-evidence.md
           git commit -m 'chore: refresh starred repository catalog'
           git push origin HEAD:main

@@ -13,6 +13,7 @@ const apply = process.argv.includes('--apply');
 const snapshotPath = path.join(root, 'data', 'starred-repositories.json');
 const definitionsPath = path.join(root, 'data', 'list-definitions.json');
 const membershipPath = path.join(root, 'data', 'list-membership.json');
+const personalManifestPath = path.join(root, 'data', 'personal-manifest.json');
 const overridesPath = path.join(root, 'data', 'curation-overrides.json');
 const rootReal = await realpath(root);
 
@@ -32,6 +33,29 @@ async function readJson(file, fallback) {
   } catch {
     return fallback;
   }
+}
+
+async function optionalRealpath(file, label) {
+  try {
+    return await assertInsideRepository(file, label);
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+}
+
+function safePersonalManifest(raw) {
+  if (!raw || typeof raw !== 'object' || !Array.isArray(raw.repositories)) {
+    throw new Error('Personal manifest is malformed; no GitHub operation was attempted.');
+  }
+  const repositories = raw.repositories.map((repository) => String(repository).trim());
+  if (repositories.some((repository) => {
+    const parts = repository.split('/');
+    return parts.length !== 2 || parts.some((part) => !part || /\s/.test(part));
+  })) {
+    throw new Error('Personal manifest contains an invalid repository origin; no GitHub operation was attempted.');
+  }
+  return new Map(repositories.map((repository) => [repositoryKey(repository), repository]));
 }
 
 function fieldArgs(prefix, value) {
@@ -94,22 +118,30 @@ async function createList(definition) {
 }
 
 async function assignItem(itemId, listIds) {
-  return graphql('mutation($input:UpdateUserListsForItemInput!){ updateUserListsForItem(input:$input){ lists { id name slug } item { ... on Repository { nameWithOwner } } } }', {
+  const data = await graphql('mutation($input:UpdateUserListsForItemInput!){ updateUserListsForItem(input:$input){ lists { id name slug } item { ... on Repository { nameWithOwner } } } }', {
     input: { itemId, listIds },
   });
+  const actualIds = (data.updateUserListsForItem.lists ?? []).map(({ id }) => id).sort();
+  const expectedIds = [...listIds].sort();
+  if (actualIds.join(',') !== expectedIds.join(',')) {
+    throw new Error(`Native list read-back mismatch for ${itemId}; expected ${expectedIds.join(',')}, got ${actualIds.join(',')}.`);
+  }
+  return data;
 }
 
 async function buildPlan() {
-  const [snapshotReal, definitionsReal, membershipReal, overridesReal] = await Promise.all([
+  const [snapshotReal, definitionsReal, membershipReal, personalManifestReal, overridesReal] = await Promise.all([
     assertInsideRepository(snapshotPath, 'starred snapshot'),
     assertInsideRepository(definitionsPath, 'list definitions'),
     assertInsideRepository(membershipPath, 'list membership'),
+    optionalRealpath(personalManifestPath, 'Personal manifest'),
     assertInsideRepository(overridesPath, 'curation overrides'),
   ]);
-  const [repositories, rawDefinitions, rawMembership, overrides] = await Promise.all([
+  const [repositories, rawDefinitions, rawMembership, rawPersonalManifest, overrides] = await Promise.all([
     readJson(snapshotReal, null),
     readJson(definitionsReal, { version: 1, lists: [] }),
     readJson(membershipReal, { version: 1, assignments: {} }),
+    personalManifestReal ? readJson(personalManifestReal, null) : null,
     readJson(overridesReal, {}),
   ]);
   if (!Array.isArray(repositories) || !overrides || typeof overrides !== 'object' || Array.isArray(overrides)) {
@@ -123,12 +155,13 @@ async function buildPlan() {
     membership,
     overrides[repository.full_name] ?? {},
   ));
-  const assignments = rows.filter((row) => row.list_id && row.status !== 'needs_review');
+  const assignments = rows.filter((row) => row.list_ids?.length && row.status !== 'needs_review');
   return {
     repositories,
     definitions,
     rows,
     assignments,
+    personalRepositories: personalManifestReal ? safePersonalManifest(rawPersonalManifest) : null,
     excluded: rows.filter((row) => !row.list_id || row.status === 'needs_review'),
   };
 }
@@ -137,7 +170,7 @@ async function main() {
   const plan = await buildPlan();
   const counts = Object.fromEntries(plan.definitions.lists.map((definition) => [
     definition.id,
-    plan.assignments.filter((row) => row.list_id === definition.id).length,
+    plan.assignments.filter((row) => row.list_ids.includes(definition.id)).length,
   ]));
 
   if (!apply) {
@@ -146,11 +179,15 @@ async function main() {
       snapshot_count: plan.repositories.length,
       assigned_count: plan.assignments.length,
       excluded_count: plan.excluded.length,
+      personal_manifest_count: plan.personalRepositories?.size ?? 0,
       category_counts: counts,
-      assignments: plan.assignments.map(({ repository, list_id, list_name, status, confidence, evidence, alternatives }) => ({
+      assignments: plan.assignments.map(({ repository, list_id, list_name, list_ids, list_names, list_evidence, status, confidence, evidence, alternatives }) => ({
         repository,
         list_id,
         list_name,
+        list_ids,
+        list_names,
+        list_evidence,
         status,
         confidence,
         evidence,
@@ -162,9 +199,6 @@ async function main() {
   }
 
   const nativeLists = await loadNativeLists();
-  const protectedList = nativeLists.find((list) => list.slug === 'hhh');
-  if (!protectedList) throw new Error('Protected native list Hhh was not found; refusing to modify GitHub.');
-
   const listByName = new Map(nativeLists.map((list) => [list.name, list]));
   const existingMembership = new Map();
   for (const list of nativeLists) {
@@ -186,35 +220,87 @@ async function main() {
   }
 
   const changed = [];
+  const verified = [];
   const missing = [];
   for (const row of plan.assignments) {
-    const target = listByName.get(row.list_name);
+    const targets = row.list_names.map((name) => listByName.get(name)).filter(Boolean);
     const itemId = await repositoryId(row.repository);
-    if (!target || !itemId) {
+    if (targets.length !== row.list_ids.length || !itemId) {
       missing.push(row.repository);
       continue;
     }
     const key = repositoryKey(row.repository);
     const listIds = new Set(existingMembership.get(key) ?? []);
-    listIds.add(target.id);
+    for (const target of targets) listIds.add(target.id);
     const nextIds = [...listIds].sort();
     const previousIds = [...(existingMembership.get(key) ?? [])].sort();
     if (nextIds.join(',') === previousIds.join(',')) continue;
     await assignItem(itemId, nextIds);
     existingMembership.set(key, listIds);
     changed.push(row.repository);
+    verified.push(row.repository);
+  }
+
+  const personalAdded = [];
+  const personalRemoved = [];
+  const personalMissing = [];
+  if (plan.personalRepositories) {
+    let personalList = listByName.get('Personal');
+    if (!personalList) {
+      personalList = await createList({ name: 'Personal', purpose: 'Managed workspace repository origins.' });
+      listByName.set(personalList.name, personalList);
+      created.push(personalList);
+    }
+    const currentPersonal = await loadListItems(personalList.id);
+    for (const [key, fullName] of plan.personalRepositories) {
+      const itemId = await repositoryId(fullName);
+      if (!itemId) {
+        personalMissing.push(fullName);
+        continue;
+      }
+      const listIds = new Set(existingMembership.get(key) ?? []);
+      if (listIds.has(personalList.id)) continue;
+      listIds.add(personalList.id);
+      await assignItem(itemId, [...listIds].sort());
+      existingMembership.set(key, listIds);
+      changed.push(fullName);
+      verified.push(fullName);
+      personalAdded.push(fullName);
+    }
+    for (const fullName of currentPersonal) {
+      const key = repositoryKey(fullName);
+      if (plan.personalRepositories.has(key)) continue;
+      const itemId = await repositoryId(fullName);
+      if (!itemId) {
+        personalMissing.push(fullName);
+        continue;
+      }
+      const listIds = new Set(existingMembership.get(key) ?? []);
+      listIds.delete(personalList.id);
+      await assignItem(itemId, [...listIds].sort());
+      existingMembership.set(key, listIds);
+      changed.push(fullName);
+      verified.push(fullName);
+      personalRemoved.push(fullName);
+    }
   }
 
   console.log(JSON.stringify({
     mode: 'apply',
-    protected_list: { name: protectedList.name, slug: protectedList.slug, id: protectedList.id },
     created_lists: created.map(({ name, slug, id }) => ({ name, slug, id })),
     category_counts: counts,
     assigned_count: plan.assignments.length - missing.length,
     excluded_count: plan.excluded.length,
-    missing_repositories: missing,
+    personal_manifest_count: plan.personalRepositories?.size ?? 0,
+    personal_added: personalAdded.length,
+    personal_removed: personalRemoved.length,
+    missing_repositories: [...missing, ...personalMissing],
     changed_memberships: changed.length,
+    changed_repositories: [...new Set(changed)],
+    verified_memberships: verified.length,
+    verified_repositories: [...new Set(verified)],
   }, null, 2));
+  if (missing.length || personalMissing.length) process.exitCode = 1;
 }
 
 await main();
