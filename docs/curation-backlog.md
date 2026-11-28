@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 497. Assigned to at least one list: 379. Needs review: 118.
+Snapshot repositories: 505. Assigned to at least one list: 386. Needs review: 119.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -19,7 +19,6 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | andrewyng/aisuite | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | anefzaoui/misterdownloadmanager | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | AnInsomniacy/rayburst | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
-| anomalyco/hex | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | anthropics/claude-code | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | aria2/aria2.github.io | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Ayan4k/Ram-Checker | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -41,6 +40,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | damiant/vscode-webnative | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | dbachelder/pi-btw | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | degoog-org/official-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| deuxfleurs-org/garage | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | dev-ir/isatap-tunnel | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | DhruvParikh1/MarkSnip | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | docusealco/docuseal | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -65,6 +65,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | hritwikjohri/Void-for-jellyfin | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | IgorWarzocha/howaboua-pi-stuff | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Intervention/image | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| JamesTurland/JimsGarage | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | junhoyeo/tokscale | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Applications and products (1: cli) | cli@topics |
 | kalilovers/LightKnightBBR | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | KnifeLemon/Filee | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -131,7 +132,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 153.
+Repositories assigned to more than one list: 156.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -153,6 +154,7 @@ Repositories assigned to more than one list: 153.
 | asgeirtj/system_prompts_leaks | AI agents, Skills and workflows | AI agents=2(llm); Skills and workflows=2(prompt) |
 | authelia/authelia | Infrastructure and operations, Security and privacy | Infrastructure and operations=5(docker,kubernetes); Security and privacy=5(security,authentication) |
 | awesome-selfhosted/awesome-selfhosted | Reference and curation, Security and privacy | Reference and curation=5(awesome,list); Security and privacy=3(privacy) |
+| ayghri/i-have-adhd | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(plugin) |
 | bangtutorial/bang-motion | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research); Mobile and desktop=3(android); Security and privacy=3(security) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
@@ -171,6 +173,7 @@ Repositories assigned to more than one list: 153.
 | crest-browser/Crest | Mobile and desktop, Security and privacy | Mobile and desktop=5(ios,swift); Security and privacy=3(privacy) |
 | D4Vinci/Scrapling | Frameworks and libraries, AI agents, Data and research, Skills and workflows | Frameworks and libraries=3(framework); AI agents=2(mcp); Data and research=2(data); Skills and workflows=2(automation) |
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
+| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp); AI agents=2(mcp); Skills and workflows=2(automation) |
@@ -247,6 +250,7 @@ Repositories assigned to more than one list: 153.
 | Regncreative/PulseDiagnostics | Applications and products, Mobile and desktop | Applications and products=4(application,desktop); Mobile and desktop=4(desktop,flutter) |
 | rgcsekaraa/brows3 | Applications and products, Infrastructure and operations, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=2(cloudflare); Mobile and desktop=2(desktop) |
 | rmyndharis/OpenWA | Messaging and communication, Skills and workflows | Messaging and communication=3(whatsapp); Skills and workflows=2(automation) |
+| rohitg00/agentmemory | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(plugin) |
 | router-for-me/Cli-Proxy-API-Management-Center | Frameworks and libraries, Infrastructure and operations | Frameworks and libraries=2(runtime); Infrastructure and operations=2(proxy) |
 | router-for-me/EasyCLIProxyAPI | Applications and products, Mobile and desktop | Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | rtk-ai/rtk | AI agents, Infrastructure and operations | AI agents=2(llm); Infrastructure and operations=2(proxy) |
