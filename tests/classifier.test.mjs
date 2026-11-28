@@ -90,6 +90,57 @@ test('malformed definitions are filtered without crashing', () => {
   assert.doesNotThrow(() => classifyRepository(repository('acme/unsafe', 'ordinary tool'), unsafeKeyword));
 });
 
+test('messaging signals produce communication membership without privacy inference', () => {
+  const result = classifyRepository(
+    repository('crmne/zapfast', 'ZapFast: a fast, native WhatsApp client in Rust and egui', [
+      'whatsapp', 'whatsapp-client', 'messaging', 'chat', 'desktop-app', 'rust',
+    ]),
+    definitions,
+  );
+
+  assert.equal(result.status, 'suggested');
+  assert.ok(result.list_ids.includes('messaging-and-communication'));
+  assert.equal(result.list_ids.includes('security-and-privacy'), false);
+  assert.ok(result.list_evidence.some(({ list_id, signals }) => list_id === 'messaging-and-communication' && signals.some(({ keyword }) => keyword === 'whatsapp')));
+});
+
+test('generic communication words require a specific corroborating signal', () => {
+  const result = classifyRepository(
+    repository('acme/chat-room', 'A chat utility for messages', ['message']),
+    definitions,
+  );
+
+  assert.equal(result.list_ids.includes('messaging-and-communication'), false);
+  assert.equal(result.status, 'suggested');
+  assert.ok(result.list_ids.includes('applications-and-products'));
+});
+
+test('a repository with independent evidence belongs to multiple lists', () => {
+  const result = classifyRepository(
+    repository('acme/agent-whatsapp-bridge', 'MCP agent that sends WhatsApp messages', ['mcp', 'whatsapp']),
+    definitions,
+  );
+
+  assert.equal(result.status, 'suggested');
+  assert.ok(result.list_ids.includes('ai-agents'));
+  assert.ok(result.list_ids.includes('messaging-and-communication'));
+  assert.equal(new Set(result.list_ids).size, result.list_ids.length);
+});
+
+test('curation override replaces an incorrect inferred category', async () => {
+  const overrides = JSON.parse(await readFile(new URL('../data/curation-overrides.json', import.meta.url)));
+  const repositoryMetadata = repository(
+    'lucasapolinarioo/zapfast-plus',
+    'Personal fork of ZapFast with GB-inspired privacy, productivity, media, status, and interface features',
+  );
+  const withoutOverride = classifyRepository(repositoryMetadata, definitions);
+  const withOverride = classifyRepository(repositoryMetadata, definitions, {}, overrides[repositoryMetadata.full_name]);
+
+  assert.ok(withoutOverride.list_ids.includes('security-and-privacy'));
+  assert.deepEqual(withOverride.list_ids, ['messaging-and-communication']);
+  assert.equal(withOverride.status, 'approved');
+});
+
 test('human-approved membership outranks heuristic suggestions', () => {
   const result = classifyRepository(
     repository('acme/agent-kit', 'MCP agent runtime for coordinating assistants', ['mcp']),

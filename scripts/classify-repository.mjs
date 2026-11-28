@@ -81,19 +81,34 @@ export function classifyRepository(repository, definitions, membership = {}, ove
   const listDefinitions = Array.isArray(definitions?.lists)
     ? definitions.lists.filter((definition) => definition && typeof definition === 'object' && typeof definition.id === 'string' && typeof definition.name === 'string' && Array.isArray(definition.signals))
     : [];
-  const approved = approvedAssignment(membership, fullName) || override.list_id || '';
-  const approvedDefinition = listDefinitions.find((definition) => definition.id === approved);
+  const humanAssignment = approvedAssignment(membership, fullName);
+  const approvedIds = humanAssignment
+    ? [humanAssignment]
+    : Array.isArray(override.list_ids) ? override.list_ids : override.list_id ? [override.list_id] : [];
+  const approvedDefinitions = approvedIds
+    .map((id) => listDefinitions.find((definition) => definition.id === id))
+    .filter(Boolean);
 
-  if (approvedDefinition) {
+  if (approvedDefinitions.length) {
+    const [primary] = approvedDefinitions;
     return {
       repository: fullName,
-      list_id: approvedDefinition.id,
-      list_name: approvedDefinition.name,
+      list_id: primary.id,
+      list_name: primary.name,
+      list_ids: approvedDefinitions.map(({ id }) => id),
+      list_names: approvedDefinitions.map(({ name }) => name),
+      list_evidence: approvedDefinitions.map((definition) => ({
+        list_id: definition.id,
+        list_name: definition.name,
+        score: 1,
+        signals: [],
+        source: 'human membership or curation override',
+      })),
       status: 'approved',
       confidence: 1,
-      evidence: [{ source: approvedAssignment(membership, fullName) ? 'human membership' : 'curation override', list_id: approvedDefinition.id }],
+      evidence: approvedDefinitions.map(({ id }) => ({ source: humanAssignment ? 'human membership' : 'curation override', list_id: id })),
       alternatives: [],
-      ...classificationMetadata(repository, approvedDefinition),
+      ...classificationMetadata(repository, primary),
       reason: 'A human-approved assignment takes precedence over heuristic suggestions.',
     };
   }
@@ -113,9 +128,11 @@ export function classifyRepository(repository, definitions, membership = {}, ove
   const runnerUpScore = ranked[1]?.score ?? 0;
   const score = best?.score ?? 0;
   const confidence = confidenceFor(score, runnerUpScore);
-  const needsReview = !best || score < 2 || score - runnerUpScore < 2;
+  const qualifying = ranked.filter((item) => item.score >= 2 && item.score >= score - 2);
+  const needsReview = qualifying.length === 0;
+  const qualifyingIds = new Set(qualifying.map(({ definition }) => definition.id));
   const alternatives = ranked
-    .filter((item) => item.score > 0)
+    .filter((item) => item.score > 0 && !qualifyingIds.has(item.definition.id))
     .slice(0, 3)
     .map(({ definition, score: alternativeScore, matches }) => ({
       list_id: definition.id,
@@ -128,15 +145,23 @@ export function classifyRepository(repository, definitions, membership = {}, ove
     repository: fullName,
     list_id: needsReview ? null : best.definition.id,
     list_name: needsReview ? null : best.definition.name,
+    list_ids: qualifying.map(({ definition }) => definition.id),
+    list_names: qualifying.map(({ definition }) => definition.name),
+    list_evidence: qualifying.map(({ definition, score: listScore, matches }) => ({
+      list_id: definition.id,
+      list_name: definition.name,
+      score: listScore,
+      signals: matches.map(({ keyword, weight, fields }) => ({ keyword, weight, fields })),
+    })),
     status: needsReview ? 'needs_review' : 'suggested',
     confidence,
     evidence: best?.matches ?? [],
     alternatives,
     ...classificationMetadata(repository, best?.definition, best?.matches ?? []),
-    reason: !best || score === 0
-      ? 'No configured signal matched. Read the repository README before assigning a list.'
-      : needsReview
-        ? 'Evidence is weak or overlaps with another list. A human or LLM review is required.'
+    reason: needsReview
+      ? 'No configured signal reached the evidence threshold. Read the repository README before assigning a list.'
+      : qualifying.length > 1
+        ? 'Several configured lists have strong signals; all qualifying lists are assigned.'
         : 'The strongest configured signals support this list; verify the README before accepting it.',
   };
 }

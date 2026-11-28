@@ -8,7 +8,7 @@
   "principles": [
     "Classify by the repository's primary purpose, not by one incidental dependency.",
     "Require evidence from the repository name, description, topics, or README before suggesting membership.",
-    "Prefer one primary list and record alternatives when evidence overlaps.",
+    "Assign every list with strong independent evidence; keep one primary list for navigation.",
     "Separate an implementation shape (type) from a subject area (macro topic).",
     "Use needs_review when evidence is weak, conflicting, or missing.",
     "A human-approved assignment outranks a heuristic suggestion and is never silently overwritten."
@@ -194,6 +194,32 @@
         {"keyword": "roadmap", "weight": 2},
         {"keyword": "resources", "weight": 2},
         {"keyword": "papers", "weight": 2}
+      ]
+    },
+    {
+      "id": "messaging-and-communication",
+      "name": "Messaging and communication",
+      "macroTopic": "Communication",
+      "function": "messaging-client",
+      "audiences": ["end users", "messaging platform operators", "integration developers"],
+      "purpose": "Messaging clients, chat platforms, WhatsApp or Telegram APIs, multi-device bridges, and communication gateways.",
+      "inclusionPrinciples": [
+        "The repository's primary purpose is sending, receiving, bridging, or managing messages.",
+        "A messaging service, client, protocol, or device connection is a first-class capability."
+      ],
+      "requiredEvidence": [
+        "A messaging signal is present in the repository name, description, language, or topics.",
+        "The README or documented commands identify a messaging workflow or integration boundary."
+      ],
+      "exclusionSignals": ["A generic application only mentions notifications or chat as an incidental feature."],
+      "signals": [
+        {"keyword": "whatsapp", "weight": 3},
+        {"keyword": "whatsmeow", "weight": 3},
+        {"keyword": "messaging", "weight": 3},
+        {"keyword": "telegram", "weight": 3},
+        {"keyword": "zapzap", "weight": 3},
+        {"keyword": "zapfast", "weight": 3},
+        {"keyword": "multi device", "weight": 2}
       ]
     },
     {
