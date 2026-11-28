@@ -1,0 +1,32 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.repository == 'darkrei08/github-starred-portfolio'
+    runs-on: ubuntu-latest
+    env:
+      # No custom secret is required; GITHUB_TOKEN is provided by Actions.
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Validate tag and create release
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="$GITHUB_REF_NAME"
+          if [[ ! "$tag" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]; then
+            echo "Unexpected tag '$tag': expected strict vX.Y.Z semantic version." >&2
+            exit 1
+          fi
+          if gh release view "$tag" --repo darkrei08/github-starred-portfolio >/dev/null 2>&1; then
+            echo "Release '$tag' already exists; nothing to do."
+            exit 0
+          fi
+          gh release create "$tag" --title "$tag" --verify-tag --generate-notes --repo darkrei08/github-starred-portfolio

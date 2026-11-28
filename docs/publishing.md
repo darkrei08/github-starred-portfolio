@@ -17,6 +17,19 @@ gh secret set STARRED_REPOS_TOKEN --repo darkrei08/github-starred-portfolio
 
 No repository secrets are committed. GitHub Actions uses its short-lived `GITHUB_TOKEN` for repository writes.
 
+## Releasing a version
+
+Releases are driven by pushed semantic-version tags. `release.yml` triggers only on tags matching `v*.*.*`, validates the tag as strict `vX.Y.Z`, and creates the GitHub Release automatically with generated notes and the tag as title. Existing releases are left unchanged, so repushing a tag is safe. Hourly catalog refreshes never create releases because the workflow has no push-to-`main`, schedule, or manual trigger.
+
+Create and push an annotated tag from an up-to-date `main`:
+
+```bash
+git tag -a vX.Y.Z -m "vX.Y.Z"
+git push origin vX.Y.Z
+```
+
+GitHub Actions provides `GITHUB_TOKEN` to the workflow; no custom secret is needed.
+
 ## Operator verification and deferred email
 
 Every run writes a GitHub Step Summary with starred deltas, reconciliation mode, assignment counts, read-back results, and any missing repositories. The job status is the primary pass/fail signal. Gmail SMTP delivery is intentionally deferred; its configuration contract is tracked in [ticket 08](../.scratch/github-starred-portfolio/issues/08-gmail-notification-parameters.md) and is not wired into the active workflow. No SMTP secret is required for the current production run.
