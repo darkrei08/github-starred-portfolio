@@ -1,8 +1,39 @@
 # GitHub Starred Portfolio
 
-A portfolio map of starred repositories: a large personal research trail organized into practical routes instead of an undifferentiated bookmark pile.
+An evidence-led GitHub Actions toolkit that turns a starred-repository list into a reproducible Markdown catalog and synchronizes native GitHub lists with deterministic, human-reviewable classification.
 
-The durable presentation is the generated [starred repository catalog](docs/starred-catalog.md). It keeps the source snapshot intact while making patterns visible through three explicit dimensions:
+| Signal | Value |
+| --- | --- |
+| Runtime | Node.js 22+, GitHub Actions |
+| Source snapshot | `data/starred-repositories.json` |
+| Generated catalog | `docs/starred-catalog.md` |
+| Classification | evidence + human overrides |
+| Distribution | native GitHub lists |
+| License | MIT, release `v0.1.0` |
+
+## Quick path
+
+Refresh requires an authenticated GitHub CLI session. The published repository runs the same refresh hourly through [refresh-starred.yml](.github/workflows/refresh-starred.yml) when `STARRED_REPOS_TOKEN` is configured.
+
+```bash
+bash scripts/update-starred.sh
+node scripts/generate-catalog.mjs
+node scripts/sync-github-lists.mjs --dry-run
+```
+
+Use `--apply` only after reviewing the JSON plan.
+
+Verify the repository without installing packages:
+
+```bash
+node scripts/check-readme.mjs
+node --test tests/*.test.mjs
+bash scripts/init-tooling.sh --check
+```
+
+## Why this exists
+
+The [starred repository catalog](docs/starred-catalog.md) keeps the source snapshot intact while making patterns visible through three explicit dimensions:
 
 - **Macro topic** — the broad area, such as AI and automation or data and research.
 - **Function** — the primary job, such as agent orchestration, knowledge curation, or platform operations.
@@ -10,84 +41,55 @@ The durable presentation is the generated [starred repository catalog](docs/star
 
 This is a GitHub README portfolio and maintenance scaffold, not a separate public website. The presentation lives in Markdown and GitHub's native lists; it does not use GitHub Pages.
 
-## Portfolio at a glance
-
-| Signal | Value |
-| --- | --- |
-| Starred repositories | See the generated catalog |
-| Macro topics and languages | See the generated catalog |
-| Classification | See the classifier review export |
-| Source of truth | `data/starred-repositories.json` |
-
 ## Start with a route
+
+The numbers below follow the `order` values in [list definitions](data/list-definitions.json). They are README labels only; native list names, slugs, and URLs are unchanged.
 
 | Route | What it surfaces |
 | --- | --- |
-| [AI and automation](docs/starred-catalog.md#ai-and-automation) | Agents, model tooling, MCP, and automation systems |
-| [Software and projects](docs/starred-catalog.md#software-and-projects) | Product-shaped repositories and experiments |
-| [Cloud and infrastructure](docs/starred-catalog.md#cloud-and-infrastructure) | Deployment, self-hosting, platforms, and operations |
-| [Mobile and desktop](docs/starred-catalog.md#mobile-and-desktop) | Device-facing tools and cross-platform work |
-| [Web development](docs/starred-catalog.md#web-development) | Frameworks, frontends, and web tooling |
-| [Security and privacy](docs/starred-catalog.md#security-and-privacy) | Defensive engineering, identity, and privacy |
-| [Developer experience](docs/starred-catalog.md#developer-experience) | Skills, workflows, and engineering practice |
-| [Reference and curation](docs/starred-catalog.md#reference-and-curation) | Lists, learning material, and resource maps |
-| [Data and research](docs/starred-catalog.md#data-and-research) | Search, scraping, knowledge, and analysis |
+| [1. AI and automation](docs/starred-catalog.md#ai-and-automation) | Agents, model tooling, MCP, and automation systems |
+| [2. Skills and workflows](docs/starred-catalog.md#skills-and-workflows) | Reusable skills, prompts, workflows, and engineering practice |
+| [3. Messaging and communication](docs/starred-catalog.md#messaging-and-communication) | Messaging clients, chat platforms, bridges, and gateways |
+| [4. Applications and products](docs/starred-catalog.md#applications-and-products) | Complete applications, product surfaces, and utilities |
+| [5. Mobile and desktop](docs/starred-catalog.md#mobile-and-desktop) | Device-facing tools and cross-platform work |
+| [6. Frameworks and libraries](docs/starred-catalog.md#frameworks-and-libraries) | Frameworks, SDKs, runtimes, and reusable foundations |
+| [7. Data and research](docs/starred-catalog.md#data-and-research) | Search, scraping, knowledge, and analysis |
+| [8. Infrastructure and operations](docs/starred-catalog.md#infrastructure-and-operations) | Deployment, self-hosting, platforms, and operations |
+| [9. Security and privacy](docs/starred-catalog.md#security-and-privacy) | Defensive engineering, identity, and privacy |
+| [10. Reference and curation](docs/starred-catalog.md#reference-and-curation) | Lists, learning material, and resource maps |
 
-## How the portfolio is shaped
+## How it works
 
 ```mermaid
 flowchart LR
-    snapshot["Starred snapshot<br/>data/starred-repositories.json"]
-    overrides["Human corrections<br/>data/curation-overrides.json"]
-    memberships["Approved memberships<br/>data/list-membership.json"]
-    classifier["Deterministic classifier<br/>arguments · function · audience"]
-    catalog["Generated catalog<br/>docs/starred-catalog.md"]
-    routes["Readable portfolio routes<br/>topics · roles · shapes"]
-
-    snapshot --> classifier
-    overrides --> classifier
-    memberships --> classifier
-    classifier --> catalog --> routes
+    stars["Authenticated stars"] --> snapshot["Snapshot<br/>data/starred-repositories.json"]
+    snapshot --> classify["Deterministic classification"]
+    overrides["Human overrides<br/>data/curation-overrides.json"] --> classify
+    classify --> catalog["Generated catalog<br/>docs/starred-catalog.md"]
+    classify --> plan["Dry-run JSON plan"]
+    plan --> apply["Guarded apply"]
+    apply --> readback["Native list read-back"]
 ```
 
-The classifier provides a consistent first pass; an override is the right place for a deliberate correction. This keeps generated output reproducible and makes the distinction between source data and interpretation explicit.
+The classifier provides a consistent first pass; an override is the place for a deliberate correction. The catalog and the reconciliation plan share that classification. The dry-run output is the review boundary, and apply verifies native-list IDs after each mutation. A repository can be assigned to several native lists when independent signals support each list.
 
-## A few anchors
+## Evidence and review
 
-These are useful starting points for understanding the shape of the collection:
+Inspect one repository with `node scripts/classify-repository.mjs owner/repository`; use `--all` for the complete JSON export. Generate the excluded-repository queue and deterministic per-list evidence report with `node scripts/generate-review-backlog.mjs`:
 
-- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) — configurable AI-agent tooling, memory, skills, and ODD.
-- [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) — persistent memory with SQLite, FTS5, MCP, CLI, and TUI surfaces.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — search and web data infrastructure for agents.
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) — workflow automation across hosted and self-hosted environments.
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) — a broad reference collection for API exploration.
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) — the canonical example of a curated technical collection.
+- [Curation backlog](docs/curation-backlog.md) — repositories that still need review and multi-list assignments.
+- [Classification evidence](docs/classification-evidence.md) — per-list scores, signals, and canonical order.
+- [Publishing and native-list synchronization](docs/publishing.md) — workflow, plan, apply, and audit trail.
 
-For more deliberate entry points, see the [catalog guide](docs/catalog-guide.md), [portfolio organization principles](docs/portfolio-principles.md), and [visual tooling evaluation](docs/visual-tooling.md).
+The public workspace list is [Personal](https://github.com/stars/darkrei08/lists/personal), driven by the canonical origins in `data/personal-manifest.json`. For deliberate reading paths, see the [catalog guide](docs/catalog-guide.md), [portfolio organization principles](docs/portfolio-principles.md), and [visual tooling evaluation](docs/visual-tooling.md).
 
-## Profile-ready assets
+## Reuse and license
 
-- [Profile README draft](profile/README.md) — adapt for `darkrei08/darkrei08` after verifying the target repository exists.
-- [README scaffold](scaffold/README.md) — reusable templates for future repositories.
-- [README style rules](scaffold/README_STYLE.md) — hierarchy, icons, badges, diagrams, and accessibility.
-- [Profile classification draft](profile/README.md) — evidence-led content for `darkrei08/darkrei08`.
+Fork the repository, configure `STARRED_REPOS_TOKEN`, adapt the account references in `.github/workflows/refresh-starred.yml`, and edit `data/personal-manifest.json` plus `data/list-definitions.json` for your collection. See [reuse](docs/reuse.md) for the complete sequence and [share kit](docs/share.md) for verified descriptions and platform-specific posts. This project is licensed under the [MIT License](LICENSE).
 
-## Refresh and verify
+## Contributing
 
-The snapshot refresh requires an authenticated GitHub CLI session and reads starred repositories without writing to GitHub. The published repository also runs the same refresh hourly through `refresh-starred.yml` when `STARRED_REPOS_TOKEN` is configured:
-
-```bash
-bash scripts/update-starred.sh
-node scripts/generate-catalog.mjs
-```
-
-The generator reads the snapshot, taxonomy, approved memberships, and curation overrides, then rewrites `docs/starred-catalog.md`. Generate a read-only membership suggestion for one repository with `node scripts/classify-repository.mjs owner/repository`; use `--dry-run` for the complete review export. A repository can be assigned to several native lists when independent signals support each list. `node scripts/generate-review-backlog.mjs` writes the excluded-repository queue and the deterministic evidence report. GitHub Actions runs these checks on `main`. Preview native-list assignments without mutations with `node scripts/sync-github-lists.mjs --dry-run`; apply them with `--apply` only after reviewing the JSON output. The public workspace list is [Personal](https://github.com/stars/darkrei08/lists/personal), driven by the canonical origins in `data/personal-manifest.json`. See [publishing and native-list synchronization](docs/publishing.md). Verify the tooling without installing packages:
-
-```bash
-node scripts/check-readme.mjs
-node --test tests/*.test.mjs
-bash scripts/init-tooling.sh --check
-```
+See [CONTRIBUTING.md](CONTRIBUTING.md) for review rules, generated-file boundaries, and the required local checks before a pull request.
 
 ## Boundaries
 
@@ -100,19 +102,14 @@ bash scripts/init-tooling.sh --check
 
 ## Repository map
 
-- [Catalog guide](docs/catalog-guide.md) — how to choose a route and read a row.
 - [Starred repository catalog](docs/starred-catalog.md) — every repository, grouped and linked.
+- [Catalog guide](docs/catalog-guide.md) — how to choose a route and read a row.
 - [Organization principles](docs/portfolio-principles.md) — the information architecture and rationale.
-- [Local tooling](docs/TOOLING.md) — setup and security boundaries.
-- [List classification](docs/list-classification.md) — principles, dimensions, acceptance requirements, and commands.
+- [List classification](docs/list-classification.md) — principles, dimensions, and acceptance requirements.
 - [Taxonomy sources](docs/taxonomy-sources.md) — verified references behind the categories.
-- [Online alternatives](docs/online-alternatives.md) — open-source organizers checked with Data Search.
+- [Local tooling](docs/TOOLING.md) — setup and security boundaries.
+- [README style rules](scaffold/README_STYLE.md) — visual hierarchy and accessibility directives.
+- [README scaffold](scaffold/README.md) — reusable template for future repositories.
+- [Profile README draft](profile/README.md) — evidence-led profile draft to adapt after verifying the target repository.
 - [LLM classifier prompt](scaffold/llm-classifier-prompt.md) — conservative, evidence-first reuse contract.
-- [Publishing and native lists](docs/publishing.md) — hourly refresh, GraphQL list synchronization, and required commands.
-- [Open-source alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
-- [Reuse this project](docs/reuse.md) — fork, token, dry-run/apply and taxonomy configuration.
-- [Share kit](docs/share.md) — verified descriptions and platform-specific posts.
-
-## Reuse and license
-
-Fork the repository, configure `STARRED_REPOS_TOKEN`, adapt the account references in `.github/workflows/refresh-starred.yml`, and edit `data/personal-manifest.json` plus `data/list-definitions.json` for your collection. See [reuse](docs/reuse.md) for the complete sequence and [contributing](CONTRIBUTING.md) for the review rules. This project is licensed under the [MIT License](LICENSE).
+- [Online alternatives](docs/online-alternatives.md) — comparable tools, licenses, stacks, and verification dates.
