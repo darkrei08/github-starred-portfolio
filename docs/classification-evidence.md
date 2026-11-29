@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 511 repositories; assigned: 507; needs review: 4.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 513 repositories; assigned: 509; needs review: 4.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,15 +8,15 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 151 | 554 | agent (306), llm (106), mcp (76), assistant (27), copilot (22), autonomous (6), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 71 | 192 | skill (102), automation (46), workflow (18), prompt (14) |
+| AI agents (ai-agents) | 153 | 563 | agent (312), llm (106), mcp (76), assistant (30), copilot (22), autonomous (6), swarm (2) |
+| Skills and workflows (skills-and-workflows) | 70 | 191 | skill (102), automation (46), workflow (18), prompt (14) |
 | Frameworks and libraries (frameworks-and-libraries) | 60 | 132 | framework (45), plugin (26), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
 | Data and research (data-and-research) | 40 | 90 | search (24), data (22), research (15), knowledge (14), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 85 | 213 | docker (82), kubernetes (30), proxy (22), infrastructure (21), cloudflare (20), server (12), terraform (3) |
 | Security and privacy (security-and-privacy) | 42 | 136 | security (54), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 123 | 256 | app (90), desktop (46), dashboard (36), application (26), cli (7), utility (6), product (2) |
+| Applications and products (applications-and-products) | 124 | 258 | app (92), desktop (46), dashboard (36), application (26), cli (7), utility (6), product (2) |
 | Mobile and desktop (mobile-and-desktop) | 103 | 372 | android (117), ios (111), desktop (50), swift (38), mobile (30), flutter (14) |
 
 ## List order
@@ -91,6 +91,7 @@ This is deterministic evidence from repository name, description, language, and 
 | ayghri/i-have-adhd | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent:3); Skills and workflows=3(skill:3); Frameworks and libraries=2(plugin:2) |
 | bangtutorial/bang-motion | AI agents, Skills and workflows | AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research:3); Mobile and desktop=3(android:3); Security and privacy=3(security:3) |
+| barismd/BariStore | Applications and products | Applications and products=2(app:2) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker:2,server:1); Applications and products=2(dashboard:2) |
 | bigskysoftware/htmx | Frameworks and libraries | Frameworks and libraries=1() |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=5(skill:3,prompt:2) |
@@ -261,7 +262,7 @@ This is deterministic evidence from repository name, description, language, and 
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android:3); Infrastructure and operations=2(docker:2) |
 | hritwikjohri/Void-for-jellyfin | Mobile and desktop | Mobile and desktop=1() |
 | IcelandicIcecream/aphex | Frameworks and libraries | Frameworks and libraries=4(framework:3,package:1) |
-| IgorWarzocha/howaboua-pi-stuff | Skills and workflows | Skills and workflows=1() |
+| IgorWarzocha/howaboua-agent-stuff | AI agents | AI agents=3(agent:3) |
 | inlet/herdr-sessions | AI agents | AI agents=3(agent:3) |
 | INSANE0777/Awwwards-mcp | AI agents | AI agents=5(agent:3,mcp:2) |
 | Intervention/image | Frameworks and libraries | Frameworks and libraries=1() |
@@ -478,6 +479,7 @@ This is deterministic evidence from repository name, description, language, and 
 | TechnitiumSoftware/net.dnsclient | Applications and products | Applications and products=2(app:2) |
 | Technoculture/personal-graph | Data and research, Frameworks and libraries | Data and research=1(); Frameworks and libraries=1() |
 | Tencent/teamai-cli | Skills and workflows | Skills and workflows=1() |
+| The-PR-Agent/pr-agent | AI agents | AI agents=6(agent:3,assistant:3) |
 | TheBadFella/Pinchflat-NGX | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | TheCommishDeuce/jellyfin-plugin-jellygram | Messaging and communication, Frameworks and libraries | Messaging and communication=3(telegram:3); Frameworks and libraries=2(plugin:2) |
 | thedotmack/claude-mem | AI agents, Frameworks and libraries | AI agents=5(agent:3,copilot:2); Frameworks and libraries=5(sdk:3,plugin:2) |
