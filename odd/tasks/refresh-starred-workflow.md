@@ -12,11 +12,12 @@ Scope: resolve the pertinent GitHub issues, publish the verified workflow fix, r
 
 ## Tasks
 
-- T1 (S1, S2): complete the empty-membership and failure-observability contracts; route: implement, test, publish; commit: pending
-- T2 (S3): refresh the authenticated starred snapshot and deterministic categorizations; route: workflow-equivalent refresh; commit: pending
+- T1 (S1, S2): complete the empty-membership and failure-observability contracts; route: implement, test, publish; commit: `8e0bcad`
+- T2 (S3): refresh the authenticated starred snapshot and deterministic categorizations; route: workflow-equivalent refresh; commit: `cfe9a52`
 - T3 (S4, S5): verify manual and scheduled workflow behavior, persisted outputs, logs, and final issue state; route: runtime verification; commit: pending
 
 ## Log
 
 - L1: "Procedi alla risoluzione di tutti le issue e rifai oubblicazione e test e refesch dei repo stellati e categorizzaizoni per capire s epoi funzionera los cheduler"
 - L2: The failed run passed snapshot refresh, repository checks, and dry-run planning, then failed during native-list apply because GraphQL received `listIds: null`; the local fix already emits the documented empty-array form and preserves the sync exit status.
+- L3: Local refresh produced 513 starred repositories, 509 deterministic assignments, 4 exclusions, and 25 Personal manifest entries. Live apply exited 0 with 6 verified membership changes and 1 taxonomy removal; a second apply exited 0 with zero changes. The delivery uses separate fix, configuration, and generated-output commits; the generated snapshot is intentionally a large machine-produced slice.
