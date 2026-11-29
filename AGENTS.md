@@ -8,11 +8,11 @@ This repository presents and organizes the `darkrei08` GitHub starred-repository
 
 ### Issue tracker
 
-Issues and specifications use local Markdown under `.scratch/`; see `docs/agents/issue-tracker.md`.
+Issues and specs for this repo live as GitHub issues; use the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Use the canonical labels `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`; see `docs/agents/triage-labels.md`.
+Use `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`; see `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
