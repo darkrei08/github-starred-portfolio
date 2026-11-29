@@ -16,6 +16,18 @@ const membershipPath = path.join(root, 'data', 'list-membership.json');
 const personalManifestPath = path.join(root, 'data', 'personal-manifest.json');
 const overridesPath = path.join(root, 'data', 'curation-overrides.json');
 const rootReal = await realpath(root);
+const failureContext = { stage: 'initialization', repository: null, changedRepositories: [] };
+
+function setFailureContext(stage, repository = null) {
+  failureContext.stage = stage;
+  failureContext.repository = repository;
+}
+
+function recordChangedRepository(repository) {
+  if (repository && !failureContext.changedRepositories.includes(repository)) {
+    failureContext.changedRepositories.push(repository);
+  }
+}
 
 async function assertInsideRepository(file, label) {
   const resolved = await realpath(file);
@@ -59,7 +71,10 @@ function safePersonalManifest(raw) {
 }
 
 function fieldArgs(prefix, value) {
-  if (Array.isArray(value)) return value.flatMap((item) => fieldArgs(`${prefix}[]`, item));
+  if (Array.isArray(value)) {
+    if (value.length === 0) return ['-F', `${prefix}[]`];
+    return value.flatMap((item) => fieldArgs(`${prefix}[]`, item));
+  }
   if (value && typeof value === 'object') {
     return Object.entries(value).flatMap(([name, nested]) => fieldArgs(`${prefix}[${name}]`, nested));
   }
@@ -130,6 +145,7 @@ async function assignItem(itemId, listIds) {
 }
 
 async function buildPlan() {
+  setFailureContext('build plan');
   const [snapshotReal, definitionsReal, membershipReal, personalManifestReal, overridesReal] = await Promise.all([
     assertInsideRepository(snapshotPath, 'starred snapshot'),
     assertInsideRepository(definitionsPath, 'list definitions'),
@@ -198,10 +214,12 @@ async function main() {
     return;
   }
 
+  setFailureContext('load native lists');
   const nativeLists = await loadNativeLists();
   const listByName = new Map(nativeLists.map((list) => [list.name, list]));
   const existingMembership = new Map();
   for (const list of nativeLists) {
+    setFailureContext('read native list items', list.name);
     for (const fullName of await loadListItems(list.id)) {
       const key = repositoryKey(fullName);
       if (!existingMembership.has(key)) existingMembership.set(key, new Set());
@@ -212,6 +230,7 @@ async function main() {
   const created = [];
   const managedListIds = new Set();
   for (const definition of plan.definitions.lists) {
+    setFailureContext('create native list', definition.name);
     let list = listByName.get(definition.name);
     if (!list) {
       list = await createList(definition);
@@ -235,6 +254,7 @@ async function main() {
   const removedRepositories = new Set();
   const originalNames = new Map();
   for (const list of nativeLists) {
+    setFailureContext('read native list items', list.name);
     for (const fullName of await loadListItems(list.id)) {
       originalNames.set(repositoryKey(fullName), fullName);
     }
@@ -245,6 +265,7 @@ async function main() {
     if (!obsolete.length) continue;
     const fullName = originalNames.get(key);
     if (!fullName) continue;
+    setFailureContext('remove obsolete membership', fullName);
     const itemId = await repositoryId(fullName);
     if (!itemId) continue;
     const nextIds = [...listIds].filter((id) => !obsolete.includes(id)).sort();
@@ -252,12 +273,14 @@ async function main() {
     existingMembership.set(key, new Set(nextIds));
     removed.push(fullName);
     removedRepositories.add(fullName);
+    recordChangedRepository(fullName);
   }
 
   const changed = [];
   const verified = [];
   const missing = [];
   for (const row of plan.assignments) {
+    setFailureContext('apply taxonomy membership', row.repository);
     const targets = row.list_names.map((name) => listByName.get(name)).filter(Boolean);
     const itemId = await repositoryId(row.repository);
     if (targets.length !== row.list_ids.length || !itemId) {
@@ -274,6 +297,7 @@ async function main() {
     existingMembership.set(key, listIds);
     changed.push(row.repository);
     verified.push(row.repository);
+    recordChangedRepository(row.repository);
   }
 
   const personalAdded = [];
@@ -286,8 +310,10 @@ async function main() {
       listByName.set(personalList.name, personalList);
       created.push(personalList);
     }
+    setFailureContext('read Personal list', 'Personal');
     const currentPersonal = await loadListItems(personalList.id);
     for (const [key, fullName] of plan.personalRepositories) {
+      setFailureContext('add Personal membership', fullName);
       const itemId = await repositoryId(fullName);
       if (!itemId) {
         personalMissing.push(fullName);
@@ -301,8 +327,10 @@ async function main() {
       changed.push(fullName);
       verified.push(fullName);
       personalAdded.push(fullName);
+      recordChangedRepository(fullName);
     }
     for (const fullName of currentPersonal) {
+      setFailureContext('remove Personal membership', fullName);
       const key = repositoryKey(fullName);
       if (plan.personalRepositories.has(key)) continue;
       const itemId = await repositoryId(fullName);
@@ -317,9 +345,11 @@ async function main() {
       changed.push(fullName);
       verified.push(fullName);
       personalRemoved.push(fullName);
+      recordChangedRepository(fullName);
     }
   }
 
+  setFailureContext('complete');
   console.log(JSON.stringify({
     mode: 'apply',
     created_lists: created.map(({ name, slug, id }) => ({ name, slug, id })),
@@ -340,4 +370,20 @@ async function main() {
   if (missing.length || personalMissing.length) process.exitCode = 1;
 }
 
-await main();
+try {
+  await main();
+} catch (error) {
+  const stderr = typeof error?.stderr === 'string' && error.stderr.trim() ? error.stderr.trim() : null;
+  const failure = {
+    mode: apply ? 'apply' : 'dry-run',
+    status: 'failed',
+    failure_stage: failureContext.stage,
+    failure_repository: failureContext.repository,
+    changed_repositories: failureContext.changedRepositories,
+    error: error?.message ?? String(error),
+    stderr,
+  };
+  console.log(JSON.stringify(failure, null, 2));
+  console.error(stderr ?? failure.error);
+  process.exitCode = 1;
+}

@@ -193,3 +193,163 @@ if (query.includes('viewer { lists')) {
     await rm(fixtureRoot, { recursive: true, force: true });
   }
 });
+
+test('sync-github-lists sends an empty listIds field when removing the last managed membership', async () => {
+  const fixtureRoot = await mkdtemp(path.join(os.tmpdir(), 'portfolio-sync-empty-'));
+  const dataDirectory = path.join(fixtureRoot, 'data');
+  const scriptsDirectory = path.join(fixtureRoot, 'scripts');
+  const binDirectory = path.join(fixtureRoot, 'bin');
+  await Promise.all([dataDirectory, scriptsDirectory, binDirectory].map((directory) => mkdir(directory, { recursive: true })));
+  try {
+    await Promise.all([
+      copyFile(path.join(repositoryRoot, 'scripts', 'sync-github-lists.mjs'), path.join(scriptsDirectory, 'sync-github-lists.mjs')),
+      copyFile(path.join(repositoryRoot, 'scripts', 'classify-repository.mjs'), path.join(scriptsDirectory, 'classify-repository.mjs')),
+      writeJson(path.join(dataDirectory, 'starred-repositories.json'), [{
+        full_name: 'acme/obsolete',
+        html_url: 'https://github.com/acme/obsolete',
+        description: 'Unclassified repository',
+        language: 'JavaScript',
+        topics: [],
+        owner: 'acme',
+        fork: false,
+        updated_at: '2026-01-01T00:00:00Z',
+      }]),
+      writeJson(path.join(dataDirectory, 'list-definitions.json'), {
+        version: 1,
+        lists: [{
+          id: 'managed',
+          name: 'Managed',
+          purpose: 'Managed repositories',
+          signals: [{ keyword: 'agent', weight: 2 }],
+        }],
+      }),
+      writeJson(path.join(dataDirectory, 'list-membership.json'), { version: 1, assignments: {} }),
+      writeJson(path.join(dataDirectory, 'curation-overrides.json'), {}),
+    ]);
+    const logFile = path.join(fixtureRoot, 'gh-calls.jsonl');
+    await createFakeGh(binDirectory, `
+import { appendFileSync } from 'node:fs';
+const args = process.argv.slice(2);
+const query = args.find((value) => value.startsWith('query='))?.slice('query='.length) ?? '';
+const fields = args.filter((_, index) => args[index - 1] === '-F');
+const listIds = fields.filter((value) => value.startsWith('input[listIds][]=')).map((value) => value.slice('input[listIds][]='.length));
+const log = (value) => appendFileSync(process.env.GH_LOG, JSON.stringify(value) + '\\n');
+if (query.includes('viewer { lists')) {
+  log({ kind: 'lists' });
+  process.stdout.write(JSON.stringify({ data: { viewer: { lists: { nodes: [{ id: 'list-managed', name: 'Managed', slug: 'managed', description: '', isPrivate: false }], pageInfo: { hasNextPage: false, endCursor: null } } } } }));
+} else if (query.includes('... on UserList')) {
+  log({ kind: 'items' });
+  process.stdout.write(JSON.stringify({ data: { node: { items: { nodes: [{ nameWithOwner: 'acme/obsolete' }], pageInfo: { hasNextPage: false, endCursor: null } } } } }));
+} else if (query.includes('repository(owner:')) {
+  log({ kind: 'repository' });
+  process.stdout.write(JSON.stringify({ data: { repository: { id: 'repo-node', nameWithOwner: 'acme/obsolete' } } }));
+} else if (query.includes('updateUserListsForItem')) {
+  const hasEmptyList = fields.includes('input[listIds][]');
+  log({ kind: 'update', fields, listIds, hasEmptyList });
+  if (!hasEmptyList) {
+    console.error('missing empty listIds field');
+    process.exit(1);
+  }
+  process.stdout.write(JSON.stringify({ data: { updateUserListsForItem: { lists: [], item: { nameWithOwner: 'acme/obsolete' } } } }));
+} else {
+  console.error(JSON.stringify({ args, query }));
+  process.exit(1);
+}
+`);
+
+    const result = await execFileAsync('node', [path.join(scriptsDirectory, 'sync-github-lists.mjs'), '--apply'], {
+      cwd: fixtureRoot,
+      env: await withPath(binDirectory, { GH_LOG: logFile }),
+    });
+    const summary = JSON.parse(result.stdout);
+    assert.equal(summary.removed_memberships, 1);
+    assert.deepEqual(summary.missing_repositories, []);
+    const calls = (await readFile(logFile, 'utf8')).trim().split('\n').map(JSON.parse);
+    const update = calls.find(({ kind }) => kind === 'update');
+    assert.deepEqual(update.listIds, []);
+    assert.equal(update.fields.includes('input[listIds][]'), true);
+    assert.equal(update.hasEmptyList, true);
+  } finally {
+    await rm(fixtureRoot, { recursive: true, force: true });
+  }
+});
+
+test('refresh workflow summarizes an empty apply result without masking the sync status', async () => {
+  const workflow = await readFile(path.join(repositoryRoot, '.github', 'workflows', 'refresh-starred.yml'), 'utf8');
+  assert.match(workflow, /native-list-apply\.json" 2> "\$RUNNER_TEMP\/native-list-apply\.stderr"/);
+  assert.match(workflow, /if \[\[ -s "\$RUNNER_TEMP\/native-list-apply\.json" \]\]; then/);
+  assert.match(workflow, /Failure stage: \$\{clean\(result\.failure_stage\)\}/);
+  assert.match(workflow, /Sync command returned no JSON result \(status: \$sync_status\)/);
+  assert.match(workflow, /fi\n\s+exit "\$sync_status"/);
+});
+
+test('sync-github-lists emits structured failure context when apply mutation fails', async () => {
+  const fixtureRoot = await mkdtemp(path.join(os.tmpdir(), 'portfolio-sync-failure-'));
+  const dataDirectory = path.join(fixtureRoot, 'data');
+  const scriptsDirectory = path.join(fixtureRoot, 'scripts');
+  const binDirectory = path.join(fixtureRoot, 'bin');
+  await Promise.all([dataDirectory, scriptsDirectory, binDirectory].map((directory) => mkdir(directory, { recursive: true })));
+  try {
+    await Promise.all([
+      copyFile(path.join(repositoryRoot, 'scripts', 'sync-github-lists.mjs'), path.join(scriptsDirectory, 'sync-github-lists.mjs')),
+      copyFile(path.join(repositoryRoot, 'scripts', 'classify-repository.mjs'), path.join(scriptsDirectory, 'classify-repository.mjs')),
+      writeJson(path.join(dataDirectory, 'starred-repositories.json'), [{
+        full_name: 'acme/obsolete',
+        html_url: 'https://github.com/acme/obsolete',
+        description: 'Unclassified repository',
+        language: 'JavaScript',
+        topics: [],
+        owner: 'acme',
+        fork: false,
+        updated_at: '2026-01-01T00:00:00Z',
+      }]),
+      writeJson(path.join(dataDirectory, 'list-definitions.json'), {
+        version: 1,
+        lists: [{
+          id: 'managed',
+          name: 'Managed',
+          purpose: 'Managed repositories',
+          signals: [{ keyword: 'agent', weight: 2 }],
+        }],
+      }),
+      writeJson(path.join(dataDirectory, 'list-membership.json'), { version: 1, assignments: {} }),
+      writeJson(path.join(dataDirectory, 'curation-overrides.json'), {}),
+    ]);
+    await createFakeGh(binDirectory, `
+const args = process.argv.slice(2);
+const query = args.find((value) => value.startsWith('query='))?.slice('query='.length) ?? '';
+if (query.includes('viewer { lists')) {
+  process.stdout.write(JSON.stringify({ data: { viewer: { lists: { nodes: [{ id: 'list-managed', name: 'Managed', slug: 'managed', description: '', isPrivate: false }], pageInfo: { hasNextPage: false, endCursor: null } } } } }));
+} else if (query.includes('... on UserList')) {
+  process.stdout.write(JSON.stringify({ data: { node: { items: { nodes: [{ nameWithOwner: 'acme/obsolete' }], pageInfo: { hasNextPage: false, endCursor: null } } } } }));
+} else if (query.includes('repository(owner:')) {
+  process.stdout.write(JSON.stringify({ data: { repository: { id: 'repo-node', nameWithOwner: 'acme/obsolete' } } }));
+} else if (query.includes('updateUserListsForItem')) {
+  console.error('gh: native-list update denied');
+  process.exit(1);
+} else {
+  console.error(JSON.stringify({ args, query }));
+  process.exit(1);
+}
+`);
+
+    let error;
+    try {
+      await execFileAsync('node', [path.join(scriptsDirectory, 'sync-github-lists.mjs'), '--apply'], {
+        cwd: fixtureRoot,
+        env: await withPath(binDirectory),
+      });
+      assert.fail('expected native-list mutation to fail');
+    } catch (caught) {
+      error = caught;
+    }
+    const failure = JSON.parse(error.stdout);
+    assert.equal(failure.status, 'failed');
+    assert.equal(failure.failure_stage, 'remove obsolete membership');
+    assert.equal(failure.failure_repository, 'acme/obsolete');
+    assert.deepEqual(failure.changed_repositories, []);
+    assert.match(failure.stderr, /native-list update denied/);
+  } finally {
+    await rm(fixtureRoot, { recursive: true, force: true });
+  }
+});

@@ -93,27 +93,46 @@ jobs:
         run: |
           set -euo pipefail
           set +e
-          node scripts/sync-github-lists.mjs --apply > "$RUNNER_TEMP/native-list-apply.json"
+          node scripts/sync-github-lists.mjs --apply > "$RUNNER_TEMP/native-list-apply.json" 2> "$RUNNER_TEMP/native-list-apply.stderr"
           sync_status=$?
           set -e
+          if [[ -s "$RUNNER_TEMP/native-list-apply.json" ]]; then
           node - "$RUNNER_TEMP/native-list-apply.json" <<'NODE'
           const fs = require('node:fs');
           const result = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
-          const lines = [
-            '',
-            '### Native-list reconciliation result',
-            `- Changed memberships: ${result.changed_memberships}`,
-            `- Verified memberships: ${result.verified_memberships}`,
-            `- Personal additions: ${result.personal_added}`,
-            `- Personal removals: ${result.personal_removed}`,
-            `- Taxonomy removals: ${result.removed_memberships}`,
-            `- Removed repositories: ${(result.removed_repositories ?? []).join(', ') || 'none'}`,
-            `- Missing repositories: ${result.missing_repositories.length}`,
-            `- Verified repositories: ${(result.verified_repositories ?? []).join(', ') || 'none'}`,
-            `- Missing repository origins: ${result.missing_repositories.join(', ') || 'none'}`,
-          ];
+          const clean = (value) => String(value ?? 'unknown').replace(/\r?\n/g, ' ');
+          const lines = ['', '### Native-list reconciliation result'];
+          if (result.status === 'failed') {
+            lines.push(
+              `- Failure stage: ${clean(result.failure_stage)}`,
+              `- Failure repository: ${clean(result.failure_repository)}`,
+              `- Changed repositories before failure: ${(result.changed_repositories ?? []).join(', ') || 'none'}`,
+              `- Error: ${clean(result.stderr ?? result.error)}`,
+            );
+          } else {
+            lines.push(
+              `- Changed memberships: ${result.changed_memberships}`,
+              `- Verified memberships: ${result.verified_memberships}`,
+              `- Personal additions: ${result.personal_added}`,
+              `- Personal removals: ${result.personal_removed}`,
+              `- Taxonomy removals: ${result.removed_memberships}`,
+              `- Removed repositories: ${(result.removed_repositories ?? []).join(', ') || 'none'}`,
+              `- Missing repositories: ${result.missing_repositories.length}`,
+              `- Verified repositories: ${(result.verified_repositories ?? []).join(', ') || 'none'}`,
+              `- Missing repository origins: ${result.missing_repositories.join(', ') || 'none'}`,
+            );
+          }
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join('\n')}\n`);
           NODE
+          else
+            {
+              error=$(tr '\n' ' ' < "$RUNNER_TEMP/native-list-apply.stderr" | sed 's/[[:space:]]\+/ /g')
+              echo ''
+              echo '### Native-list reconciliation result'
+              echo "- Sync command returned no JSON result (status: $sync_status)."
+              echo "- Error: ${error:-unavailable}"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
           exit "$sync_status"
 
       - name: Commit changed snapshot, catalog and backlog
