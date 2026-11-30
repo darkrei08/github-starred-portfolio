@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 513. Assigned to at least one list: 509. Needs review: 4.
+Snapshot repositories: 520. Assigned to at least one list: 514. Needs review: 6.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -10,14 +10,16 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 | Repository | Reason | Candidate lists | Evidence |
 | --- | --- | --- | --- |
+| emdash-cms/emdash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 163.
+Repositories assigned to more than one list: 166.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -150,10 +152,12 @@ Repositories assigned to more than one list: 163.
 | Shubhamsaboo/awesome-llm-apps | AI agents, Reference and curation | AI agents=5(agent,llm); Reference and curation=3(awesome) |
 | sickn33/agentic-awesome-skills | Reference and curation, AI agents | Reference and curation=6(awesome,catalog); AI agents=5(agent,mcp) |
 | simplex-chat/simplex-chat | Mobile and desktop, Security and privacy | Mobile and desktop=8(android,ios,desktop); Security and privacy=6(security,privacy) |
+| skydashnet/material-design-3-ui-skill | AI agents, Mobile and desktop, Skills and workflows, Applications and products | AI agents=3(agent); Mobile and desktop=3(android); Skills and workflows=3(skill); Applications and products=2(product) |
 | SpinaBuilds/goodcode | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | stablyai/orca | AI agents, Mobile and desktop, Applications and products | AI agents=5(agent,swarm); Mobile and desktop=5(mobile,desktop); Applications and products=4(app,desktop) |
 | StarTrail-org/PixelRAG | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
 | stefanoginella/herdr-powertools | Applications and products, Reference and curation, Mobile and desktop | Applications and products=4(app,desktop); Reference and curation=3(collection); Mobile and desktop=2(desktop) |
+| stevius10/Proxmox-GitOps | Frameworks and libraries, Skills and workflows | Frameworks and libraries=3(framework); Skills and workflows=2(automation) |
 | strapi/strapi | Frameworks and libraries, Applications and products | Frameworks and libraries=3(framework); Applications and products=2(dashboard) |
 | Technoculture/personal-graph | Data and research, Frameworks and libraries | Data and research=1(); Frameworks and libraries=1() |
 | TheCommishDeuce/jellyfin-plugin-jellygram | Messaging and communication, Frameworks and libraries | Messaging and communication=3(telegram); Frameworks and libraries=2(plugin) |
@@ -177,6 +181,7 @@ Repositories assigned to more than one list: 163.
 | vsouza/awesome-ios | Frameworks and libraries, Mobile and desktop, Reference and curation | Frameworks and libraries=5(framework,library); Mobile and desktop=5(ios,swift); Reference and curation=5(awesome,list) |
 | vxcontrol/pentagi | AI agents, Security and privacy | AI agents=5(agent,autonomous); Security and privacy=3(security) |
 | wasabeef/awesome-android-ui | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
+| wazuh/wazuh | Security and privacy, Skills and workflows | Security and privacy=3(security); Skills and workflows=2(automation) |
 | westpoint-io/mimik | Applications and products, Security and privacy, Skills and workflows, Mobile and desktop | Applications and products=4(app,desktop); Security and privacy=3(privacy); Skills and workflows=3(workflow); Mobile and desktop=2(desktop) |
 | y0sif/whisrs | AI agents, Applications and products, Mobile and desktop | AI agents=2(llm); Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | yashoncode/meetube | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
