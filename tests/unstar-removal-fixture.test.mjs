@@ -29,6 +29,7 @@ test('sync removes an obsolete taxonomy list after unstar while preserving other
       writeJson(path.join(root, 'data/list-membership.json'), { version: 1, assignments: {} }),
       writeJson(path.join(root, 'data/curation-overrides.json'), {}),
       writeJson(path.join(root, 'data/personal-manifest.json'), { version: 1, repositories: [] }),
+      writeFile(path.join(root, 'previous-starred.txt'), 'acme/removed\n'),
     ]);
     const ghPath = path.join(root, 'bin/gh');
     const log = path.join(root, 'gh-calls.jsonl');
@@ -40,7 +41,7 @@ const fields=args.filter((_,i)=>args[i-1]==='-F');
 const id=fields.find(a=>a.startsWith('id='))?.slice(3);
 const listIds=fields.filter(a=>a.startsWith('input[listIds][]=')).map(a=>a.slice('input[listIds][]='.length));
 const record=v=>appendFileSync(process.env.GH_LOG,JSON.stringify(v)+'\\n');
-if(query.includes('viewer { lists')){record({kind:'lists'});process.stdout.write(JSON.stringify({data:{viewer:{lists:{nodes:[
+if(query.includes('viewer { lists')){record({kind:'lists'});process.stdout.write(JSON.stringify({data:{viewer:{login:'darkrei08',lists:{nodes:[
  {id:'list-ai',name:'AI Agents',slug:'ai-agents',description:'',isPrivate:false},
  {id:'list-other',name:'Other',slug:'other',description:'',isPrivate:false},
  {id:'list-personal',name:'Personal',slug:'personal',description:'',isPrivate:false},
@@ -51,7 +52,12 @@ else if(query.includes('updateUserListsForItem')){record({kind:'update',listIds}
 else{console.error(JSON.stringify({args,query}));process.exit(1);}
 `);
     await chmod(ghPath, 0o755);
-    const result = await execFileAsync('node', [path.join(root, 'scripts/sync-github-lists.mjs'), '--apply'], {
+    const result = await execFileAsync('node', [
+      path.join(root, 'scripts/sync-github-lists.mjs'),
+      '--apply',
+      '--previous-starred-file',
+      path.join(root, 'previous-starred.txt'),
+    ], {
       cwd: root,
       env: { ...process.env, GH_LOG: log, PATH: `${path.join(root, 'bin')}${path.delimiter}${process.env.PATH}` },
     });

@@ -2,6 +2,7 @@
 .gga
 
 # Generated indexes and local runtime state.
+data/.starred-before.txt
 .codegraph/
 .engram/sync/
 .engram/exports/

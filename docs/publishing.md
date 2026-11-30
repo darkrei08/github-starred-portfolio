@@ -11,8 +11,8 @@ Verify the token before saving it:
 ```bash
 read -rsp 'GitHub token: ' STARRED_REPOS_TOKEN; echo
 GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user/starred --paginate >/dev/null
+printf '%s' "$STARRED_REPOS_TOKEN" | gh secret set STARRED_REPOS_TOKEN --repo darkrei08/github-starred-portfolio
 unset STARRED_REPOS_TOKEN
-gh secret set STARRED_REPOS_TOKEN --repo darkrei08/github-starred-portfolio
 ```
 
 No repository secrets are committed. GitHub Actions uses its short-lived `GITHUB_TOKEN` for repository writes.
@@ -63,6 +63,8 @@ Apply only the verified suggestions after reviewing the JSON plan:
 ```bash
 node scripts/sync-github-lists.mjs --apply
 ```
+
+A manual apply without `--previous-starred-file` never removes taxonomy membership for repositories absent from the current snapshot. The scheduled workflow supplies the prior complete starred snapshot so only known star-to-unstar transitions can remove managed taxonomy membership.
 
 The scheduled workflow performs the same plan and apply sequence after repository checks. A manual workflow run accepts `dry-run` or `apply` as its native-list mode.
 

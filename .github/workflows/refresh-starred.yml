@@ -92,8 +92,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          cp "$RUNNER_TEMP/starred-before.txt" data/.starred-before.txt
+          trap 'rm -f data/.starred-before.txt' EXIT
           set +e
-          node scripts/sync-github-lists.mjs --apply > "$RUNNER_TEMP/native-list-apply.json" 2> "$RUNNER_TEMP/native-list-apply.stderr"
+          node scripts/sync-github-lists.mjs --apply --previous-starred-file data/.starred-before.txt > "$RUNNER_TEMP/native-list-apply.json" 2> "$RUNNER_TEMP/native-list-apply.stderr"
           sync_status=$?
           set -e
           if [[ -s "$RUNNER_TEMP/native-list-apply.json" ]]; then

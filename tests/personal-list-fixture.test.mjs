@@ -46,7 +46,7 @@ const listIds = fields.filter((value) => value.startsWith('input[listIds][]=')).
 const log = (value) => appendFileSync(process.env.GH_LOG, JSON.stringify(value) + '\\n');
 if (query.includes('viewer { lists')) {
   log({ kind: 'lists' });
-  process.stdout.write(JSON.stringify({ data: { viewer: { lists: { nodes: [
+  process.stdout.write(JSON.stringify({ data: { viewer: { login: 'darkrei08', lists: { nodes: [
     { id: 'list-personal', name: 'Personal', slug: 'personal', description: '', isPrivate: false },
     { id: 'list-existing', name: 'Existing', slug: 'existing', description: '', isPrivate: false },
   ], pageInfo: { hasNextPage: false, endCursor: null } } } } }));
@@ -56,7 +56,9 @@ if (query.includes('viewer { lists')) {
   process.stdout.write(JSON.stringify({ data: { node: { items: { nodes: items, pageInfo: { hasNextPage: false, endCursor: null } } } } }));
 } else if (query.includes('repository(owner:')) {
   log({ kind: 'repository' });
-  process.stdout.write(JSON.stringify({ data: { repository: { id: 'repo-node', nameWithOwner: 'acme/stale' } } }));
+  const owner = fields.find((value) => value.startsWith('owner='))?.slice('owner='.length);
+  const name = fields.find((value) => value.startsWith('name='))?.slice('name='.length);
+  process.stdout.write(JSON.stringify({ data: { repository: { id: 'repo-' + name, nameWithOwner: owner + '/' + name } } }));
 } else if (query.includes('updateUserListsForItem')) {
   log({ kind: 'update', listIds });
   process.stdout.write(JSON.stringify({ data: { updateUserListsForItem: { lists: listIds.map((value) => ({ id: value, name: value, slug: value })), item: { nameWithOwner: 'acme/stale' } } } }));
