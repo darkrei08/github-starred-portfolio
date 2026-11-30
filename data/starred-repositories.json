@@ -4,18 +4,18 @@
     "html_url": "https://github.com/barismd/BariStore",
     "description": "An app store for iPhone and iPad that needs no computer.",
     "language": "Rust",
-    "stargazers_count": 296,
+    "stargazers_count": 301,
     "topics": [],
     "owner": "barismd",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:38Z"
+    "updated_at": "2026-11-30T00:30:25Z"
   },
   {
     "full_name": "The-PR-Agent/pr-agent",
     "html_url": "https://github.com/The-PR-Agent/pr-agent",
     "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
     "language": "Python",
-    "stargazers_count": 16759,
+    "stargazers_count": 16760,
     "topics": [
       "ai",
       "anthropic",
@@ -29,7 +29,7 @@
     ],
     "owner": "The-PR-Agent",
     "fork": false,
-    "updated_at": "2026-11-29T23:31:54Z"
+    "updated_at": "2026-11-30T00:24:46Z"
   },
   {
     "full_name": "git-bug/git-bug",
@@ -81,7 +81,7 @@
     "html_url": "https://github.com/NdoleStudio/httpsms",
     "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
     "language": "Go",
-    "stargazers_count": 6839,
+    "stargazers_count": 6848,
     "topics": [
       "android-sms",
       "android-sms-sender",
@@ -94,7 +94,7 @@
     ],
     "owner": "NdoleStudio",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:38Z"
+    "updated_at": "2026-11-30T00:27:15Z"
   },
   {
     "full_name": "Gimanh/taskview-community",
@@ -123,7 +123,7 @@
     "html_url": "https://github.com/stefanoginella/herdr-powertools",
     "description": "Collection of tools for the Herdr desktop app.",
     "language": "JavaScript",
-    "stargazers_count": 42,
+    "stargazers_count": 43,
     "topics": [
       "agentic-coding",
       "claude-code",
@@ -136,7 +136,7 @@
     ],
     "owner": "stefanoginella",
     "fork": false,
-    "updated_at": "2026-11-29T22:58:10Z"
+    "updated_at": "2026-11-29T23:44:33Z"
   },
   {
     "full_name": "sebion7125/pi-protokoll",
@@ -173,7 +173,7 @@
     "html_url": "https://github.com/crmne/zapfast",
     "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
     "language": "Rust",
-    "stargazers_count": 5340,
+    "stargazers_count": 5342,
     "topics": [
       "chat",
       "desktop-app",
@@ -188,25 +188,25 @@
     ],
     "owner": "crmne",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:40Z"
+    "updated_at": "2026-11-30T00:02:52Z"
   },
   {
     "full_name": "lucasapolinarioo/zapfast-plus",
     "html_url": "https://github.com/lucasapolinarioo/zapfast-plus",
     "description": "Personal fork of ZapFast with GB-inspired privacy, productivity, media, status, and interface features",
     "language": "Rust",
-    "stargazers_count": 131,
+    "stargazers_count": 132,
     "topics": [],
     "owner": "lucasapolinarioo",
     "fork": true,
-    "updated_at": "2026-11-29T20:31:33Z"
+    "updated_at": "2026-11-30T00:13:33Z"
   },
   {
     "full_name": "DeadInternetStudios/100x-engineer-skill",
     "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "language": "JavaScript",
-    "stargazers_count": 2302,
+    "stargazers_count": 2305,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -217,7 +217,7 @@
     ],
     "owner": "DeadInternetStudios",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:03Z"
+    "updated_at": "2026-11-30T00:07:19Z"
   },
   {
     "full_name": "deuxfleurs-org/garage",
@@ -250,7 +250,7 @@
     "html_url": "https://github.com/ayghri/i-have-adhd",
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
     "language": "Python",
-    "stargazers_count": 63027,
+    "stargazers_count": 63030,
     "topics": [
       "adhd",
       "claude-",
@@ -261,7 +261,7 @@
     ],
     "owner": "ayghri",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:15Z"
+    "updated_at": "2026-11-30T00:24:44Z"
   },
   {
     "full_name": "caronc/apprise",
@@ -350,7 +350,7 @@
     "html_url": "https://github.com/vsouza/awesome-ios",
     "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects ",
     "language": "Swift",
-    "stargazers_count": 54152,
+    "stargazers_count": 54151,
     "topics": [
       "apple-swift",
       "arkit",
@@ -368,14 +368,14 @@
     ],
     "owner": "vsouza",
     "fork": false,
-    "updated_at": "2026-11-29T22:31:19Z"
+    "updated_at": "2026-11-29T23:54:54Z"
   },
   {
     "full_name": "wasabeef/awesome-android-ui",
     "html_url": "https://github.com/wasabeef/awesome-android-ui",
     "description": "A curated list of awesome Android UI/UX libraries",
     "language": null,
-    "stargazers_count": 58730,
+    "stargazers_count": 58731,
     "topics": [
       "android",
       "awesome",
@@ -383,7 +383,7 @@
     ],
     "owner": "wasabeef",
     "fork": false,
-    "updated_at": "2026-11-29T19:59:49Z"
+    "updated_at": "2026-11-29T23:42:28Z"
   },
   {
     "full_name": "rust-unofficial/awesome-rust",
@@ -404,29 +404,29 @@
     "html_url": "https://github.com/vercel-labs/agent-skills",
     "description": "Vercel's official collection of agent skills",
     "language": "JavaScript",
-    "stargazers_count": 35168,
+    "stargazers_count": 35173,
     "topics": [],
     "owner": "vercel-labs",
     "fork": false,
-    "updated_at": "2026-11-29T23:26:34Z"
+    "updated_at": "2026-11-30T00:16:09Z"
   },
   {
     "full_name": "vercel-labs/skills",
     "html_url": "https://github.com/vercel-labs/skills",
     "description": "The open agent skills tool - npx skills",
     "language": "TypeScript",
-    "stargazers_count": 41396,
+    "stargazers_count": 41399,
     "topics": [],
     "owner": "vercel-labs",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:14Z"
+    "updated_at": "2026-11-30T00:12:29Z"
   },
   {
     "full_name": "elementalsouls/Claude-BugHunter",
     "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "language": "Python",
-    "stargazers_count": 28541,
+    "stargazers_count": 28573,
     "topics": [
       "ai-security",
       "anthropic",
@@ -447,7 +447,7 @@
     ],
     "owner": "elementalsouls",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:50Z"
+    "updated_at": "2026-11-30T00:30:59Z"
   },
   {
     "full_name": "LemonFace0309/charles-skills",
@@ -635,7 +635,7 @@
     ],
     "owner": "andreabuttarelli",
     "fork": false,
-    "updated_at": "2026-11-29T21:51:29Z"
+    "updated_at": "2026-11-30T00:28:50Z"
   },
   {
     "full_name": "dondai44423/donsetch",
@@ -689,11 +689,11 @@
     "html_url": "https://github.com/4lwayz/portwatch-vi",
     "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
     "language": "JavaScript",
-    "stargazers_count": 7664,
+    "stargazers_count": 7675,
     "topics": [],
     "owner": "4lwayz",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:30Z"
+    "updated_at": "2026-11-30T00:29:41Z"
   },
   {
     "full_name": "postmill-ai/postmill-app",
@@ -732,7 +732,7 @@
     "html_url": "https://github.com/gitroomhq/postiz-app",
     "description": "📨 The ultimate agentic social media scheduling tool 🤖",
     "language": "TypeScript",
-    "stargazers_count": 42674,
+    "stargazers_count": 42675,
     "topics": [
       "agents",
       "ai-agents",
@@ -751,32 +751,32 @@
     ],
     "owner": "gitroomhq",
     "fork": false,
-    "updated_at": "2026-11-29T23:15:57Z"
+    "updated_at": "2026-11-30T00:07:34Z"
   },
   {
     "full_name": "GoogleChrome/modern-web-guidance-src",
     "html_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
     "description": "Keep your coding agent up to date with the latest web best practices",
     "language": "TypeScript",
-    "stargazers_count": 11759,
+    "stargazers_count": 11768,
     "topics": [],
     "owner": "GoogleChrome",
     "fork": false,
-    "updated_at": "2026-11-29T23:30:36Z"
+    "updated_at": "2026-11-30T00:26:53Z"
   },
   {
     "full_name": "LadybirdBrowser/ladybird",
     "html_url": "https://github.com/LadybirdBrowser/ladybird",
     "description": "Truly independent web browser",
     "language": "Rust",
-    "stargazers_count": 69934,
+    "stargazers_count": 69941,
     "topics": [
       "browser",
       "browser-engine"
     ],
     "owner": "LadybirdBrowser",
     "fork": false,
-    "updated_at": "2026-11-29T23:30:56Z"
+    "updated_at": "2026-11-30T00:31:05Z"
   },
   {
     "full_name": "inlet/herdr-sessions",
@@ -796,29 +796,29 @@
     "html_url": "https://github.com/amosblomqvist/learnharness",
     "description": "Agent harness for learning difficult things.",
     "language": "TypeScript",
-    "stargazers_count": 13622,
+    "stargazers_count": 13633,
     "topics": [],
     "owner": "amosblomqvist",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:06Z"
+    "updated_at": "2026-11-30T00:31:19Z"
   },
   {
     "full_name": "Jakeschincariol/instagram-agent-skill",
     "html_url": "https://github.com/Jakeschincariol/instagram-agent-skill",
     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
     "language": "Python",
-    "stargazers_count": 10398,
+    "stargazers_count": 10408,
     "topics": [],
     "owner": "Jakeschincariol",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:43Z"
+    "updated_at": "2026-11-30T00:25:42Z"
   },
   {
     "full_name": "Tracer-Cloud/opensre",
     "html_url": "https://github.com/Tracer-Cloud/opensre",
     "description": "The open-source agent for CI/CD reliability.",
     "language": "Python",
-    "stargazers_count": 16703,
+    "stargazers_count": 16707,
     "topics": [
       "alerting",
       "ci-cd",
@@ -838,14 +838,14 @@
     ],
     "owner": "Tracer-Cloud",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:36Z"
+    "updated_at": "2026-11-30T00:28:31Z"
   },
   {
     "full_name": "lfnovo/open-notebook",
     "html_url": "https://github.com/lfnovo/open-notebook",
     "description": "An Open Source implementation of Notebook LM with more flexibility and features",
     "language": "TypeScript",
-    "stargazers_count": 42340,
+    "stargazers_count": 42341,
     "topics": [
       "assistant",
       "learning",
@@ -856,14 +856,14 @@
     ],
     "owner": "lfnovo",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:14Z"
+    "updated_at": "2026-11-30T00:29:20Z"
   },
   {
     "full_name": "ag-ui-protocol/ag-ui",
     "html_url": "https://github.com/ag-ui-protocol/ag-ui",
     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
     "language": "TypeScript",
-    "stargazers_count": 22162,
+    "stargazers_count": 22165,
     "topics": [
       "ag-ui-protocol",
       "agent-frontend",
@@ -873,14 +873,14 @@
     ],
     "owner": "ag-ui-protocol",
     "fork": false,
-    "updated_at": "2026-11-29T23:00:17Z"
+    "updated_at": "2026-11-30T00:17:33Z"
   },
   {
     "full_name": "kajisho5/ffmpeg-skill",
     "html_url": "https://github.com/kajisho5/ffmpeg-skill",
     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "language": "Python",
-    "stargazers_count": 12636,
+    "stargazers_count": 12653,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -905,14 +905,14 @@
     ],
     "owner": "kajisho5",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:13Z"
+    "updated_at": "2026-11-30T00:29:49Z"
   },
   {
     "full_name": "EL4CTEO/fast-anything",
     "html_url": "https://github.com/EL4CTEO/fast-anything",
     "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
     "language": "Rust",
-    "stargazers_count": 4899,
+    "stargazers_count": 4907,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -937,7 +937,7 @@
     ],
     "owner": "EL4CTEO",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:11Z"
+    "updated_at": "2026-11-30T00:29:00Z"
   },
   {
     "full_name": "abanana84/abCheck",
@@ -1004,7 +1004,7 @@
     "html_url": "https://github.com/timschneeb/awesome-shizuku",
     "description": "Curated list of awesome Android apps making use of Shizuku",
     "language": "Python",
-    "stargazers_count": 11066,
+    "stargazers_count": 11068,
     "topics": [
       "adb",
       "android",
@@ -1015,25 +1015,25 @@
     ],
     "owner": "timschneeb",
     "fork": false,
-    "updated_at": "2026-11-29T23:24:18Z"
+    "updated_at": "2026-11-30T00:19:32Z"
   },
   {
     "full_name": "RikkaApps/Shizuku",
     "html_url": "https://github.com/RikkaApps/Shizuku",
     "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
     "language": "Kotlin",
-    "stargazers_count": 35085,
+    "stargazers_count": 35092,
     "topics": [],
     "owner": "RikkaApps",
     "fork": false,
-    "updated_at": "2026-11-29T23:26:29Z"
+    "updated_at": "2026-11-30T00:22:13Z"
   },
   {
     "full_name": "mobile-next/mobile-mcp",
     "html_url": "https://github.com/mobile-next/mobile-mcp",
     "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
     "language": "TypeScript",
-    "stargazers_count": 10982,
+    "stargazers_count": 10984,
     "topics": [
       "agent",
       "android",
@@ -1056,7 +1056,7 @@
     ],
     "owner": "mobile-next",
     "fork": false,
-    "updated_at": "2026-11-29T21:54:49Z"
+    "updated_at": "2026-11-30T00:30:45Z"
   },
   {
     "full_name": "yume-chan/ya-webadb",
@@ -1121,7 +1121,7 @@
     "html_url": "https://github.com/Genymobile/scrcpy",
     "description": "Display and control your Android device",
     "language": "C",
-    "stargazers_count": 156109,
+    "stargazers_count": 156111,
     "topics": [
       "android",
       "c",
@@ -1135,7 +1135,7 @@
     ],
     "owner": "Genymobile",
     "fork": false,
-    "updated_at": "2026-11-29T23:21:06Z"
+    "updated_at": "2026-11-30T00:29:25Z"
   },
   {
     "full_name": "slzn/ScreenOnAuto-releases",
@@ -1160,7 +1160,7 @@
     "html_url": "https://github.com/mjmirza/app-store-compliance",
     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
     "language": "Shell",
-    "stargazers_count": 9170,
+    "stargazers_count": 9183,
     "topics": [
       "accessibility",
       "ai-agents",
@@ -1185,18 +1185,18 @@
     ],
     "owner": "mjmirza",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:25Z"
+    "updated_at": "2026-11-30T00:27:20Z"
   },
   {
     "full_name": "zazencodes/zazencodes-season-3",
     "html_url": "https://github.com/zazencodes/zazencodes-season-3",
     "description": "YouTube video source code for Season 3",
     "language": "Jupyter Notebook",
-    "stargazers_count": 659,
+    "stargazers_count": 660,
     "topics": [],
     "owner": "zazencodes",
     "fork": false,
-    "updated_at": "2026-11-29T21:47:09Z"
+    "updated_at": "2026-11-29T23:53:04Z"
   },
   {
     "full_name": "lmn451/pi-subagentura",
@@ -1246,7 +1246,7 @@
     "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "language": "Python",
-    "stargazers_count": 146176,
+    "stargazers_count": 146192,
     "topics": [
       "agents",
       "llms",
@@ -1255,14 +1255,14 @@
     ],
     "owner": "Shubhamsaboo",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:25Z"
+    "updated_at": "2026-11-30T00:26:41Z"
   },
   {
     "full_name": "kaankiziltug/logo-design-skill",
     "html_url": "https://github.com/kaankiziltug/logo-design-skill",
     "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
     "language": "HTML",
-    "stargazers_count": 8098,
+    "stargazers_count": 8101,
     "topics": [
       "agent-skills",
       "branding",
@@ -1275,14 +1275,14 @@
     ],
     "owner": "kaankiziltug",
     "fork": false,
-    "updated_at": "2026-11-29T22:32:18Z"
+    "updated_at": "2026-11-30T00:27:07Z"
   },
   {
     "full_name": "vxcontrol/pentagi",
     "html_url": "https://github.com/vxcontrol/pentagi",
     "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
     "language": "Go",
-    "stargazers_count": 35269,
+    "stargazers_count": 35271,
     "topics": [
       "ai-agents",
       "ai-security-tool",
@@ -1305,7 +1305,7 @@
     ],
     "owner": "vxcontrol",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:30Z"
+    "updated_at": "2026-11-30T00:13:07Z"
   },
   {
     "full_name": "anacrolix/possum",
@@ -1328,7 +1328,7 @@
     "html_url": "https://github.com/karakeep-app/karakeep",
     "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
     "language": "TypeScript",
-    "stargazers_count": 30940,
+    "stargazers_count": 30941,
     "topics": [
       "bookmark-manager",
       "bookmarks",
@@ -1340,7 +1340,7 @@
     ],
     "owner": "karakeep-app",
     "fork": false,
-    "updated_at": "2026-11-29T23:23:26Z"
+    "updated_at": "2026-11-30T00:06:22Z"
   },
   {
     "full_name": "AminBlg/SimpleEnglish",
@@ -1394,7 +1394,7 @@
     "html_url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
     "language": "Rust",
-    "stargazers_count": 11553,
+    "stargazers_count": 11562,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -1419,7 +1419,7 @@
     ],
     "owner": "erkamyaman",
     "fork": false,
-    "updated_at": "2026-11-29T23:30:46Z"
+    "updated_at": "2026-11-30T00:27:02Z"
   },
   {
     "full_name": "johnlindquist/pi-emphasis",
@@ -1440,7 +1440,7 @@
     "html_url": "https://github.com/libracoder/kiri",
     "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
     "language": "Rust",
-    "stargazers_count": 14351,
+    "stargazers_count": 14356,
     "topics": [
       "containers",
       "docker",
@@ -1452,7 +1452,7 @@
     ],
     "owner": "libracoder",
     "fork": false,
-    "updated_at": "2026-11-29T23:17:19Z"
+    "updated_at": "2026-11-30T00:29:59Z"
   },
   {
     "full_name": "plausible/analytics",
@@ -1561,7 +1561,7 @@
     "html_url": "https://github.com/linkwarden/linkwarden",
     "description": "⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.",
     "language": "TypeScript",
-    "stargazers_count": 20570,
+    "stargazers_count": 20571,
     "topics": [
       "bookmark",
       "bookmark-manager",
@@ -1574,7 +1574,7 @@
     ],
     "owner": "linkwarden",
     "fork": false,
-    "updated_at": "2026-11-29T23:05:14Z"
+    "updated_at": "2026-11-30T00:10:52Z"
   },
   {
     "full_name": "ChristianLempa/cheat-sheets",
@@ -1613,13 +1613,13 @@
     "html_url": "https://github.com/fmhy/FMHY",
     "description": "https://fmhy.net/",
     "language": null,
-    "stargazers_count": 15688,
+    "stargazers_count": 15689,
     "topics": [
       "freemediaheckyeah"
     ],
     "owner": "fmhy",
     "fork": false,
-    "updated_at": "2026-11-29T18:26:37Z"
+    "updated_at": "2026-11-29T23:47:25Z"
   },
   {
     "full_name": "mornyeapp/Mornye-Extension",
@@ -1637,18 +1637,18 @@
     "html_url": "https://github.com/meta/astryx",
     "description": "An open source design system that's fully customizable and agent ready",
     "language": "TypeScript",
-    "stargazers_count": 33867,
+    "stargazers_count": 33875,
     "topics": [],
     "owner": "meta",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:33Z"
+    "updated_at": "2026-11-30T00:29:54Z"
   },
   {
     "full_name": "ChromeDevTools/chrome-devtools-mcp",
     "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "description": "Chrome DevTools for coding agents",
     "language": "TypeScript",
-    "stargazers_count": 59825,
+    "stargazers_count": 59826,
     "topics": [
       "browser",
       "chrome",
@@ -1661,14 +1661,14 @@
     ],
     "owner": "ChromeDevTools",
     "fork": false,
-    "updated_at": "2026-11-29T23:30:47Z"
+    "updated_at": "2026-11-30T00:01:41Z"
   },
   {
     "full_name": "RoutineMiku/apkstart",
     "html_url": "https://github.com/RoutineMiku/apkstart",
     "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
     "language": "JavaScript",
-    "stargazers_count": 10485,
+    "stargazers_count": 10492,
     "topics": [
       "android",
       "android-x86",
@@ -1682,7 +1682,7 @@
     ],
     "owner": "RoutineMiku",
     "fork": false,
-    "updated_at": "2026-11-29T23:24:27Z"
+    "updated_at": "2026-11-30T00:14:22Z"
   },
   {
     "full_name": "GoogleChrome/lighthouse-ci",
@@ -1703,7 +1703,7 @@
     "html_url": "https://github.com/GoogleChrome/lighthouse",
     "description": "Automated auditing, performance metrics, and best practices for the web.",
     "language": "JavaScript",
-    "stargazers_count": 31236,
+    "stargazers_count": 31237,
     "topics": [
       "audit",
       "best-practices",
@@ -1716,18 +1716,18 @@
     ],
     "owner": "GoogleChrome",
     "fork": false,
-    "updated_at": "2026-11-29T23:24:01Z"
+    "updated_at": "2026-11-29T23:41:38Z"
   },
   {
     "full_name": "GoogleChrome/modern-web-guidance",
     "html_url": "https://github.com/GoogleChrome/modern-web-guidance",
     "description": "Keep your coding agent up to date with the latest web best practices",
     "language": null,
-    "stargazers_count": 27597,
+    "stargazers_count": 27610,
     "topics": [],
     "owner": "GoogleChrome",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:33Z"
+    "updated_at": "2026-11-30T00:31:06Z"
   },
   {
     "full_name": "blendbunjaku/optimaizr",
@@ -1789,7 +1789,7 @@
     "html_url": "https://github.com/rustrak/rustrak",
     "description": "Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.",
     "language": "Rust",
-    "stargazers_count": 2002,
+    "stargazers_count": 2003,
     "topics": [
       "apm",
       "application-monitoring",
@@ -1813,7 +1813,7 @@
     ],
     "owner": "rustrak",
     "fork": false,
-    "updated_at": "2026-11-29T21:31:43Z"
+    "updated_at": "2026-11-30T00:13:43Z"
   },
   {
     "full_name": "antirez/YouRecApp",
@@ -1842,7 +1842,7 @@
     "html_url": "https://github.com/anomalyco/hex",
     "description": "Local voice dictation for mac, windows and linux",
     "language": "Rust",
-    "stargazers_count": 9129,
+    "stargazers_count": 9132,
     "topics": [
       "dictation",
       "linux",
@@ -1862,14 +1862,14 @@
     ],
     "owner": "anomalyco",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:50Z"
+    "updated_at": "2026-11-29T23:54:56Z"
   },
   {
     "full_name": "google/elephant-goldfish-model",
     "html_url": "https://github.com/google/elephant-goldfish-model",
     "description": "Open-source plugin for designing and reviewing software with agents",
     "language": "Python",
-    "stargazers_count": 24008,
+    "stargazers_count": 24016,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1890,14 +1890,14 @@
     ],
     "owner": "google",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:00Z"
+    "updated_at": "2026-11-30T00:13:30Z"
   },
   {
     "full_name": "addyosmani/agent-skills",
     "html_url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
     "language": "JavaScript",
-    "stargazers_count": 121352,
+    "stargazers_count": 121360,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -1908,14 +1908,14 @@
     ],
     "owner": "addyosmani",
     "fork": false,
-    "updated_at": "2026-11-29T23:29:50Z"
+    "updated_at": "2026-11-30T00:31:02Z"
   },
   {
     "full_name": "anefzaoui/misterdownloadmanager",
     "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
     "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
     "language": "Rust",
-    "stargazers_count": 19517,
+    "stargazers_count": 19523,
     "topics": [
       "bittorrent-client",
       "debrid",
@@ -1940,14 +1940,14 @@
     ],
     "owner": "anefzaoui",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:40Z"
+    "updated_at": "2026-11-30T00:27:11Z"
   },
   {
     "full_name": "cloudflare/skills",
     "html_url": "https://github.com/cloudflare/skills",
     "description": "Skills for teaching agents how to build on Cloudflare.",
     "language": "Shell",
-    "stargazers_count": 3522,
+    "stargazers_count": 3523,
     "topics": [
       "agents",
       "cloudflare",
@@ -1956,7 +1956,7 @@
     ],
     "owner": "cloudflare",
     "fork": false,
-    "updated_at": "2026-11-29T22:32:58Z"
+    "updated_at": "2026-11-30T00:00:43Z"
   },
   {
     "full_name": "ancwrd1/snx-rs",
@@ -2015,22 +2015,22 @@
     "html_url": "https://github.com/bangtutorial/bang-motion",
     "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
     "language": "HTML",
-    "stargazers_count": 3272,
+    "stargazers_count": 3273,
     "topics": [],
     "owner": "bangtutorial",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:23Z"
+    "updated_at": "2026-11-29T23:45:06Z"
   },
   {
     "full_name": "goodnight000/api-anything",
     "html_url": "https://github.com/goodnight000/api-anything",
     "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
     "language": "TypeScript",
-    "stargazers_count": 4060,
+    "stargazers_count": 4061,
     "topics": [],
     "owner": "goodnight000",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:11Z"
+    "updated_at": "2026-11-30T00:15:27Z"
   },
   {
     "full_name": "augelloantonio/skill-italian-gdpr-website-audit",
@@ -2066,7 +2066,7 @@
     "html_url": "https://github.com/lz4/lz4",
     "description": "Extremely Fast Compression algorithm",
     "language": "C",
-    "stargazers_count": 12909,
+    "stargazers_count": 12910,
     "topics": [
       "c",
       "compression",
@@ -2074,7 +2074,7 @@
     ],
     "owner": "lz4",
     "fork": false,
-    "updated_at": "2026-11-29T22:33:43Z"
+    "updated_at": "2026-11-29T23:45:01Z"
   },
   {
     "full_name": "max-sixty/worktrunk",
@@ -2092,7 +2092,7 @@
     ],
     "owner": "max-sixty",
     "fork": false,
-    "updated_at": "2026-11-29T21:45:06Z"
+    "updated_at": "2026-11-29T23:44:36Z"
   },
   {
     "full_name": "brianshea2/addr.tools",
@@ -2112,7 +2112,7 @@
     "html_url": "https://github.com/D4Vinci/Scrapling",
     "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
     "language": "Python",
-    "stargazers_count": 107060,
+    "stargazers_count": 107065,
     "topics": [
       "ai",
       "ai-scraping",
@@ -2137,14 +2137,14 @@
     ],
     "owner": "D4Vinci",
     "fork": false,
-    "updated_at": "2026-11-29T23:35:53Z"
+    "updated_at": "2026-11-30T00:29:45Z"
   },
   {
     "full_name": "Panniantong/Agent-Reach",
     "html_url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "language": "Python",
-    "stargazers_count": 115909,
+    "stargazers_count": 115915,
     "topics": [
       "agent-infrastructure",
       "ai-agent",
@@ -2166,14 +2166,14 @@
     ],
     "owner": "Panniantong",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:41Z"
+    "updated_at": "2026-11-30T00:25:06Z"
   },
   {
     "full_name": "udhaykumarbala/cleanyourtv-app",
     "html_url": "https://github.com/udhaykumarbala/cleanyourtv-app",
     "description": "A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.",
     "language": "Kotlin",
-    "stargazers_count": 2580,
+    "stargazers_count": 2581,
     "topics": [
       "adb",
       "android-tv",
@@ -2184,7 +2184,7 @@
     ],
     "owner": "udhaykumarbala",
     "fork": false,
-    "updated_at": "2026-11-29T23:20:46Z"
+    "updated_at": "2026-11-30T00:04:38Z"
   },
   {
     "full_name": "leonardo-mais/Spark",
@@ -2202,7 +2202,7 @@
     "html_url": "https://github.com/elie222/rakazo",
     "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
     "language": "TypeScript",
-    "stargazers_count": 10200,
+    "stargazers_count": 10204,
     "topics": [
       "ai-agents",
       "ai-assistant",
@@ -2220,7 +2220,7 @@
     ],
     "owner": "elie222",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:51Z"
+    "updated_at": "2026-11-30T00:08:52Z"
   },
   {
     "full_name": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
@@ -2238,7 +2238,7 @@
     "html_url": "https://github.com/yashoncode/meetube",
     "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
     "language": "Java",
-    "stargazers_count": 438,
+    "stargazers_count": 439,
     "topics": [
       "ad-free",
       "android",
@@ -2263,25 +2263,25 @@
     ],
     "owner": "yashoncode",
     "fork": false,
-    "updated_at": "2026-11-29T22:13:13Z"
+    "updated_at": "2026-11-30T00:27:34Z"
   },
   {
     "full_name": "jakubkrehel/skills",
     "html_url": "https://github.com/jakubkrehel/skills",
     "description": "A collection of agent skills that help you build great interfaces.",
     "language": "Markdown",
-    "stargazers_count": 13062,
+    "stargazers_count": 13065,
     "topics": [],
     "owner": "jakubkrehel",
     "fork": false,
-    "updated_at": "2026-11-29T22:53:58Z"
+    "updated_at": "2026-11-30T00:25:25Z"
   },
   {
     "full_name": "FortoGraphy/prism-download-manager",
     "html_url": "https://github.com/FortoGraphy/prism-download-manager",
     "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
     "language": "Rust",
-    "stargazers_count": 2630,
+    "stargazers_count": 2635,
     "topics": [
       "bittorrent",
       "browser-extension",
@@ -2306,7 +2306,7 @@
     ],
     "owner": "FortoGraphy",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:07Z"
+    "updated_at": "2026-11-30T00:29:08Z"
   },
   {
     "full_name": "DataExpert-io/data-engineer-handbook",
@@ -2351,11 +2351,11 @@
     "html_url": "https://github.com/Nutlope/hallmark",
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
     "language": "CSS",
-    "stargazers_count": 62940,
+    "stargazers_count": 62956,
     "topics": [],
     "owner": "Nutlope",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:54Z"
+    "updated_at": "2026-11-30T00:26:57Z"
   },
   {
     "full_name": "herdrdev/herdr-app",
@@ -2424,11 +2424,11 @@
     "html_url": "https://github.com/router-for-me/EasyCLIProxyAPI",
     "description": "A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.",
     "language": "TypeScript",
-    "stargazers_count": 3829,
+    "stargazers_count": 3830,
     "topics": [],
     "owner": "router-for-me",
     "fork": false,
-    "updated_at": "2026-11-29T18:38:00Z"
+    "updated_at": "2026-11-30T00:13:43Z"
   },
   {
     "full_name": "router-for-me/Cli-Proxy-API-Management-Center",
@@ -2470,7 +2470,7 @@
     "html_url": "https://github.com/tt-a1i/archify",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "language": "JavaScript",
-    "stargazers_count": 101442,
+    "stargazers_count": 101449,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -2495,14 +2495,14 @@
     ],
     "owner": "tt-a1i",
     "fork": false,
-    "updated_at": "2026-11-29T23:15:34Z"
+    "updated_at": "2026-11-30T00:28:35Z"
   },
   {
     "full_name": "docusealco/docuseal",
     "html_url": "https://github.com/docusealco/docuseal",
     "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
     "language": "Ruby",
-    "stargazers_count": 19199,
+    "stargazers_count": 19198,
     "topics": [
       "document-signing",
       "documents",
@@ -2520,14 +2520,14 @@
     ],
     "owner": "docusealco",
     "fork": false,
-    "updated_at": "2026-11-29T21:19:17Z"
+    "updated_at": "2026-11-30T00:02:17Z"
   },
   {
     "full_name": "net-merge/net-merge",
     "html_url": "https://github.com/net-merge/net-merge",
     "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
     "language": "Go",
-    "stargazers_count": 4399,
+    "stargazers_count": 4400,
     "topics": [
       "android",
       "bandwidth-aggregation",
@@ -2546,7 +2546,7 @@
     ],
     "owner": "net-merge",
     "fork": false,
-    "updated_at": "2026-11-29T23:28:48Z"
+    "updated_at": "2026-11-29T23:58:46Z"
   },
   {
     "full_name": "mikevillarroel/buildbox-ios",
@@ -2570,7 +2570,7 @@
     "html_url": "https://github.com/Gathin23/cleanyourtv",
     "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
     "language": "Python",
-    "stargazers_count": 61923,
+    "stargazers_count": 61932,
     "topics": [
       "adb",
       "adblock",
@@ -2592,7 +2592,7 @@
     ],
     "owner": "Gathin23",
     "fork": false,
-    "updated_at": "2026-11-29T23:26:57Z"
+    "updated_at": "2026-11-30T00:24:25Z"
   },
   {
     "full_name": "antirez/youcam",
@@ -2735,14 +2735,14 @@
     ],
     "owner": "n8n-io",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:03Z"
+    "updated_at": "2026-11-30T00:17:20Z"
   },
   {
     "full_name": "EbookFoundation/free-programming-books",
     "html_url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
     "language": "Python",
-    "stargazers_count": 402475,
+    "stargazers_count": 402479,
     "topics": [
       "books",
       "education",
@@ -2752,14 +2752,14 @@
     ],
     "owner": "EbookFoundation",
     "fork": false,
-    "updated_at": "2026-11-29T23:05:32Z"
+    "updated_at": "2026-11-30T00:26:09Z"
   },
   {
     "full_name": "optiscaler/OptiScaler",
     "html_url": "https://github.com/optiscaler/OptiScaler",
     "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.",
     "language": "C++",
-    "stargazers_count": 13158,
+    "stargazers_count": 13160,
     "topics": [
       "amd",
       "dlss",
@@ -2781,7 +2781,7 @@
     ],
     "owner": "optiscaler",
     "fork": false,
-    "updated_at": "2026-11-29T23:28:36Z"
+    "updated_at": "2026-11-29T23:44:20Z"
   },
   {
     "full_name": "Syllo/nvtop",
@@ -2812,7 +2812,7 @@
     "html_url": "https://github.com/KnifeLemon/Filee",
     "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
     "language": "C#",
-    "stargazers_count": 32537,
+    "stargazers_count": 32542,
     "topics": [
       "audio-converter",
       "avalonia",
@@ -2837,7 +2837,7 @@
     ],
     "owner": "KnifeLemon",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:25Z"
+    "updated_at": "2026-11-30T00:27:58Z"
   },
   {
     "full_name": "Leviidev/Husk",
@@ -2860,13 +2860,13 @@
     "html_url": "https://github.com/android/skills",
     "description": null,
     "language": "Kotlin",
-    "stargazers_count": 10810,
+    "stargazers_count": 10809,
     "topics": [
       "skills"
     ],
     "owner": "android",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:55Z"
+    "updated_at": "2026-11-30T00:11:25Z"
   },
   {
     "full_name": "Novabird-Addons/NovaBird",
@@ -3033,7 +3033,7 @@
     "html_url": "https://github.com/xtool-org/xtool",
     "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
     "language": "Swift",
-    "stargazers_count": 16187,
+    "stargazers_count": 16188,
     "topics": [
       "ios",
       "linux",
@@ -3044,7 +3044,7 @@
     ],
     "owner": "xtool-org",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:53Z"
+    "updated_at": "2026-11-30T00:29:57Z"
   },
   {
     "full_name": "hazrid93/pi-diff-panel",
@@ -3171,7 +3171,7 @@
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "language": "TypeScript",
-    "stargazers_count": 483304,
+    "stargazers_count": 483347,
     "topics": [
       "agent-skills",
       "ai",
@@ -3196,7 +3196,7 @@
     ],
     "owner": "morluto",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:24Z"
+    "updated_at": "2026-11-30T00:31:00Z"
   },
   {
     "full_name": "sudosubin/gh-attach",
@@ -3336,7 +3336,7 @@
     "html_url": "https://github.com/latent-spaces/brag",
     "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
     "language": "Python",
-    "stargazers_count": 22932,
+    "stargazers_count": 22935,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -3347,14 +3347,14 @@
     ],
     "owner": "latent-spaces",
     "fork": false,
-    "updated_at": "2026-11-29T23:09:56Z"
+    "updated_at": "2026-11-30T00:15:57Z"
   },
   {
     "full_name": "cathrynlavery/diagram-design",
     "html_url": "https://github.com/cathrynlavery/diagram-design",
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "language": "HTML",
-    "stargazers_count": 75463,
+    "stargazers_count": 75478,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -3367,7 +3367,7 @@
     ],
     "owner": "cathrynlavery",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:51Z"
+    "updated_at": "2026-11-30T00:27:06Z"
   },
   {
     "full_name": "twostraws/SwiftUI-Agent-Skill",
@@ -3385,7 +3385,7 @@
     "html_url": "https://github.com/boykopovar/AnyPS5",
     "description": "Tool for automatic PS5 executables porting to Linux and Windows",
     "language": "C++",
-    "stargazers_count": 63285,
+    "stargazers_count": 63293,
     "topics": [
       "anyps5",
       "dynamic-library",
@@ -3397,7 +3397,7 @@
     ],
     "owner": "boykopovar",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:54Z"
+    "updated_at": "2026-11-30T00:31:30Z"
   },
   {
     "full_name": "bassem-elsodany/resolvr-dns-dashboard",
@@ -3447,7 +3447,7 @@
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
     "language": "TypeScript",
-    "stargazers_count": 212941,
+    "stargazers_count": 212964,
     "topics": [
       "ai",
       "ai-agents",
@@ -3471,7 +3471,7 @@
     ],
     "owner": "firecrawl",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:52Z"
+    "updated_at": "2026-11-30T00:30:45Z"
   },
   {
     "full_name": "Alex4SSB/ADB-Explorer",
@@ -3657,7 +3657,7 @@
     "html_url": "https://github.com/debpalash/VoiceStudio",
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "language": "Python",
-    "stargazers_count": 120314,
+    "stargazers_count": 120332,
     "topics": [
       "ai",
       "audiobook",
@@ -3681,7 +3681,7 @@
     ],
     "owner": "debpalash",
     "fork": false,
-    "updated_at": "2026-11-29T23:23:00Z"
+    "updated_at": "2026-11-30T00:28:10Z"
   },
   {
     "full_name": "tamaratran/fast-jev-compaction",
@@ -3699,7 +3699,7 @@
     "html_url": "https://github.com/router-for-me/CLIProxyAPI",
     "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
     "language": "Go",
-    "stargazers_count": 59716,
+    "stargazers_count": 59717,
     "topics": [
       "antigravity",
       "claude",
@@ -3712,7 +3712,7 @@
     ],
     "owner": "router-for-me",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:43Z"
+    "updated_at": "2026-11-30T00:01:41Z"
   },
   {
     "full_name": "open-noodle/gallery",
@@ -3775,7 +3775,7 @@
     "html_url": "https://github.com/paperless-ngx/paperless-ngx",
     "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
     "language": "Python",
-    "stargazers_count": 48794,
+    "stargazers_count": 48795,
     "topics": [
       "ai",
       "angular",
@@ -3792,25 +3792,25 @@
     ],
     "owner": "paperless-ngx",
     "fork": false,
-    "updated_at": "2026-11-29T23:25:51Z"
+    "updated_at": "2026-11-30T00:16:32Z"
   },
   {
     "full_name": "anthropics/claude-code",
     "html_url": "https://github.com/anthropics/claude-code",
     "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
     "language": "TypeScript",
-    "stargazers_count": 157511,
+    "stargazers_count": 157512,
     "topics": [],
     "owner": "anthropics",
     "fork": false,
-    "updated_at": "2026-11-29T23:11:15Z"
+    "updated_at": "2026-11-30T00:28:41Z"
   },
   {
     "full_name": "ZingerLittleBee/Heeler",
     "html_url": "https://github.com/ZingerLittleBee/Heeler",
     "description": "Native iPhone & iPad console for Claude Code, Codex, and other coding agents on your own machines. Connect over SSH to Herdr TUI、Core, Rex or Tmux.",
     "language": "Swift",
-    "stargazers_count": 955,
+    "stargazers_count": 956,
     "topics": [
       "claude-code",
       "codex",
@@ -3832,14 +3832,14 @@
     ],
     "owner": "ZingerLittleBee",
     "fork": false,
-    "updated_at": "2026-11-29T17:13:40Z"
+    "updated_at": "2026-11-29T23:53:48Z"
   },
   {
     "full_name": "INSANE0777/Awwwards-mcp",
     "html_url": "https://github.com/INSANE0777/Awwwards-mcp",
     "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
     "language": "TypeScript",
-    "stargazers_count": 993,
+    "stargazers_count": 994,
     "topics": [
       "ai-agents",
       "awwwards",
@@ -3855,7 +3855,7 @@
     ],
     "owner": "INSANE0777",
     "fork": false,
-    "updated_at": "2026-11-29T21:29:01Z"
+    "updated_at": "2026-11-30T00:26:26Z"
   },
   {
     "full_name": "IcelandicIcecream/aphex",
@@ -3877,7 +3877,7 @@
     "html_url": "https://github.com/AgriciDaniel/claude-ads",
     "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
     "language": "Python",
-    "stargazers_count": 11428,
+    "stargazers_count": 11429,
     "topics": [
       "agent-skills",
       "ai",
@@ -3893,7 +3893,7 @@
     ],
     "owner": "AgriciDaniel",
     "fork": false,
-    "updated_at": "2026-11-29T22:29:57Z"
+    "updated_at": "2026-11-30T00:08:02Z"
   },
   {
     "full_name": "themartianapp/herdrup",
@@ -3911,22 +3911,22 @@
     "html_url": "https://github.com/abi/screenshot-to-code",
     "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
     "language": "Python",
-    "stargazers_count": 81500,
+    "stargazers_count": 81501,
     "topics": [],
     "owner": "abi",
     "fork": false,
-    "updated_at": "2026-11-29T21:43:06Z"
+    "updated_at": "2026-11-29T23:50:24Z"
   },
   {
     "full_name": "cloudflare/security-audit-skill",
     "html_url": "https://github.com/cloudflare/security-audit-skill",
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "language": "JavaScript",
-    "stargazers_count": 80084,
+    "stargazers_count": 80097,
     "topics": [],
     "owner": "cloudflare",
     "fork": false,
-    "updated_at": "2026-11-29T23:35:59Z"
+    "updated_at": "2026-11-30T00:27:03Z"
   },
   {
     "full_name": "ex-machina-co/opencode-anthropic-auth",
@@ -4167,7 +4167,7 @@
     "html_url": "https://github.com/blader/humanizer",
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "language": "Python",
-    "stargazers_count": 75006,
+    "stargazers_count": 75008,
     "topics": [
       "agent-skills",
       "ai-humanizer",
@@ -4185,7 +4185,7 @@
     ],
     "owner": "blader",
     "fork": false,
-    "updated_at": "2026-11-29T23:35:00Z"
+    "updated_at": "2026-11-30T00:27:45Z"
   },
   {
     "full_name": "theoden8/webspace_app",
@@ -4240,7 +4240,7 @@
     "html_url": "https://github.com/hieunc229/mailflare",
     "description": "Email for professionals and teams",
     "language": "TypeScript",
-    "stargazers_count": 8026,
+    "stargazers_count": 8031,
     "topics": [
       "cloudflare",
       "cloudflare-workers",
@@ -4248,7 +4248,7 @@
     ],
     "owner": "hieunc229",
     "fork": false,
-    "updated_at": "2026-11-29T23:14:13Z"
+    "updated_at": "2026-11-30T00:16:32Z"
   },
   {
     "full_name": "pictaria-ai/pictaria-server",
@@ -4371,11 +4371,11 @@
     "html_url": "https://github.com/tailscale/tailcat",
     "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
     "language": "Go",
-    "stargazers_count": 10487,
+    "stargazers_count": 10498,
     "topics": [],
     "owner": "tailscale",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:38Z"
+    "updated_at": "2026-11-30T00:23:37Z"
   },
   {
     "full_name": "zenhosta/9drive",
@@ -4607,7 +4607,7 @@
     "html_url": "https://github.com/siteboon/claudecodeui",
     "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
     "language": "TypeScript",
-    "stargazers_count": 14838,
+    "stargazers_count": 14839,
     "topics": [
       "anthropic",
       "anthropic-ai",
@@ -4624,7 +4624,7 @@
     ],
     "owner": "siteboon",
     "fork": false,
-    "updated_at": "2026-11-29T19:49:09Z"
+    "updated_at": "2026-11-29T23:56:39Z"
   },
   {
     "full_name": "sam1am/anyapk",
@@ -4699,7 +4699,7 @@
     "html_url": "https://github.com/steipete/CodexBar",
     "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
     "language": "Swift",
-    "stargazers_count": 23458,
+    "stargazers_count": 23459,
     "topics": [
       "ai",
       "claude-code",
@@ -4708,7 +4708,7 @@
     ],
     "owner": "steipete",
     "fork": false,
-    "updated_at": "2026-11-29T23:17:57Z"
+    "updated_at": "2026-11-30T00:21:05Z"
   },
   {
     "full_name": "deniscerri/ytdlnis",
@@ -4739,7 +4739,7 @@
     "html_url": "https://github.com/herdrdev/herdr",
     "description": "the runtime your coding agents live on",
     "language": "Rust",
-    "stargazers_count": 53530,
+    "stargazers_count": 53532,
     "topics": [
       "agent",
       "agent-orchestration",
@@ -4762,7 +4762,7 @@
     ],
     "owner": "herdrdev",
     "fork": false,
-    "updated_at": "2026-11-29T23:26:52Z"
+    "updated_at": "2026-11-30T00:30:03Z"
   },
   {
     "full_name": "Mark02-2012/MaxTube",
@@ -4780,7 +4780,7 @@
     "html_url": "https://github.com/emilkowalski/skills",
     "description": "Skills for Designers and Engineers.",
     "language": "Markdown",
-    "stargazers_count": 61230,
+    "stargazers_count": 61237,
     "topics": [
       "agent-skills",
       "animation",
@@ -4791,14 +4791,14 @@
     ],
     "owner": "emilkowalski",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:02Z"
+    "updated_at": "2026-11-30T00:30:05Z"
   },
   {
     "full_name": "google/skills",
     "html_url": "https://github.com/google/skills",
     "description": "Agent Skills for Google products and technologies",
     "language": "Python",
-    "stargazers_count": 25282,
+    "stargazers_count": 25283,
     "topics": [
       "google",
       "googlecloud",
@@ -4806,7 +4806,7 @@
     ],
     "owner": "google",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:42Z"
+    "updated_at": "2026-11-29T23:46:45Z"
   },
   {
     "full_name": "HolyHobo-chan/MeshRemote",
@@ -4824,11 +4824,11 @@
     "html_url": "https://github.com/firecrawl/anydoc",
     "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
     "language": "Rust",
-    "stargazers_count": 23764,
+    "stargazers_count": 23766,
     "topics": [],
     "owner": "firecrawl",
     "fork": false,
-    "updated_at": "2026-11-29T22:03:03Z"
+    "updated_at": "2026-11-30T00:29:36Z"
   },
   {
     "full_name": "trycompai/crm",
@@ -4846,7 +4846,7 @@
     "html_url": "https://github.com/browseros-ai/BrowserOS",
     "description": "🌐 The browser built for your agents!",
     "language": "Rust",
-    "stargazers_count": 14540,
+    "stargazers_count": 14539,
     "topics": [
       "agent",
       "ai-agents",
@@ -4866,7 +4866,7 @@
     ],
     "owner": "browseros-ai",
     "fork": false,
-    "updated_at": "2026-11-29T22:58:15Z"
+    "updated_at": "2026-11-30T00:06:44Z"
   },
   {
     "full_name": "cloudflare/computer",
@@ -5018,11 +5018,11 @@
     "html_url": "https://github.com/petergyang/no-ai-slop",
     "description": "Removes 20+ patterns of AI slop from any piece of writing.",
     "language": "Python",
-    "stargazers_count": 13885,
+    "stargazers_count": 13886,
     "topics": [],
     "owner": "petergyang",
     "fork": false,
-    "updated_at": "2026-11-29T20:53:16Z"
+    "updated_at": "2026-11-29T23:43:20Z"
   },
   {
     "full_name": "ChrisTitusTech/titstack",
@@ -5061,7 +5061,7 @@
     "html_url": "https://github.com/alibaba/open-code-review",
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "language": "Go",
-    "stargazers_count": 57233,
+    "stargazers_count": 57237,
     "topics": [
       "agent",
       "agent-skills",
@@ -5072,7 +5072,7 @@
     ],
     "owner": "alibaba",
     "fork": false,
-    "updated_at": "2026-11-29T23:30:37Z"
+    "updated_at": "2026-11-30T00:27:13Z"
   },
   {
     "full_name": "lajarre/pi-vim",
@@ -5166,7 +5166,7 @@
     "html_url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
     "language": "TypeScript",
-    "stargazers_count": 118201,
+    "stargazers_count": 118206,
     "topics": [
       "acpx",
       "agent-orchestration",
@@ -5191,7 +5191,7 @@
     ],
     "owner": "paperclipai",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:13Z"
+    "updated_at": "2026-11-30T00:20:48Z"
   },
   {
     "full_name": "framix-team/skill-email-html-mjml",
@@ -5248,7 +5248,7 @@
     "html_url": "https://github.com/lightpanda-io/browser",
     "description": "Lightpanda: the headless browser designed for AI and automation",
     "language": "Zig",
-    "stargazers_count": 42741,
+    "stargazers_count": 42742,
     "topics": [
       "browser",
       "browser-automation",
@@ -5261,7 +5261,7 @@
     ],
     "owner": "lightpanda-io",
     "fork": false,
-    "updated_at": "2026-11-29T23:24:09Z"
+    "updated_at": "2026-11-30T00:05:13Z"
   },
   {
     "full_name": "Federicokalik/mail-mcp-suite",
@@ -5554,14 +5554,14 @@
     ],
     "owner": "JuliusBrussee",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:09Z"
+    "updated_at": "2026-11-30T00:25:55Z"
   },
   {
     "full_name": "authelia/authelia",
     "html_url": "https://github.com/authelia/authelia",
     "description": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.",
     "language": "Go",
-    "stargazers_count": 29769,
+    "stargazers_count": 29770,
     "topics": [
       "2fa",
       "authentication",
@@ -5586,7 +5586,7 @@
     ],
     "owner": "authelia",
     "fork": false,
-    "updated_at": "2026-11-29T22:50:21Z"
+    "updated_at": "2026-11-30T00:06:20Z"
   },
   {
     "full_name": "micio86dev/emdash",
@@ -5662,11 +5662,11 @@
     "html_url": "https://github.com/MengTo/Skills",
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
     "language": "HTML",
-    "stargazers_count": 8672,
+    "stargazers_count": 8677,
     "topics": [],
     "owner": "MengTo",
     "fork": false,
-    "updated_at": "2026-11-29T23:21:38Z"
+    "updated_at": "2026-11-30T00:23:41Z"
   },
   {
     "full_name": "Gentleman-Programming/engram",
@@ -5745,7 +5745,7 @@
     "html_url": "https://github.com/SteveTheKiller/KillerPDF",
     "description": "Free and open-source PDF editor for Windows with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
     "language": "C#",
-    "stargazers_count": 4506,
+    "stargazers_count": 4507,
     "topics": [
       "csharp",
       "digital-signature",
@@ -5770,7 +5770,7 @@
     ],
     "owner": "SteveTheKiller",
     "fork": false,
-    "updated_at": "2026-11-29T18:23:17Z"
+    "updated_at": "2026-11-29T23:56:19Z"
   },
   {
     "full_name": "vekexasia/pi-extensible-workflows",
@@ -6003,7 +6003,7 @@
     "html_url": "https://github.com/rafatosta/zapzap",
     "description": "WhatsApp desktop application written in PyQt6 + PyQt6-WebEngine.",
     "language": "Python",
-    "stargazers_count": 1748,
+    "stargazers_count": 1749,
     "topics": [
       "flathub",
       "flatpak",
@@ -6019,25 +6019,25 @@
     ],
     "owner": "rafatosta",
     "fork": false,
-    "updated_at": "2026-11-29T12:37:06Z"
+    "updated_at": "2026-11-30T00:27:15Z"
   },
   {
     "full_name": "mattpocock/skills",
     "html_url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stargazers_count": 335559,
+    "stargazers_count": 335581,
     "topics": [],
     "owner": "mattpocock",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:14Z"
+    "updated_at": "2026-11-30T00:29:24Z"
   },
   {
     "full_name": "chatwoot/chatwoot",
     "html_url": "https://github.com/chatwoot/chatwoot",
     "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
     "language": "Ruby",
-    "stargazers_count": 40793,
+    "stargazers_count": 40794,
     "topics": [
       "actioncable",
       "chat-widget",
@@ -6061,7 +6061,7 @@
     ],
     "owner": "chatwoot",
     "fork": false,
-    "updated_at": "2026-11-29T23:04:19Z"
+    "updated_at": "2026-11-30T00:13:37Z"
   },
   {
     "full_name": "bulwarkmail/webmail",
@@ -6147,7 +6147,7 @@
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
     "language": "Python",
-    "stargazers_count": 149227,
+    "stargazers_count": 149237,
     "topics": [
       "ai",
       "comfy",
@@ -6158,14 +6158,14 @@
     ],
     "owner": "Comfy-Org",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:11Z"
+    "updated_at": "2026-11-30T00:29:56Z"
   },
   {
     "full_name": "public-apis/public-apis",
     "html_url": "https://github.com/public-apis/public-apis",
     "description": "A collective list of free APIs",
     "language": "Python",
-    "stargazers_count": 502097,
+    "stargazers_count": 502101,
     "topics": [
       "api",
       "apis",
@@ -6183,7 +6183,7 @@
     ],
     "owner": "public-apis",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:11Z"
+    "updated_at": "2026-11-30T00:18:01Z"
   },
   {
     "full_name": "mornyeapp/Mornye",
@@ -6210,7 +6210,7 @@
     "html_url": "https://github.com/iptv-org/iptv",
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stargazers_count": 144938,
+    "stargazers_count": 144937,
     "topics": [
       "iptv",
       "m3u",
@@ -6220,14 +6220,14 @@
     ],
     "owner": "iptv-org",
     "fork": false,
-    "updated_at": "2026-11-29T23:25:23Z"
+    "updated_at": "2026-11-30T00:15:47Z"
   },
   {
     "full_name": "simplex-chat/simplex-chat",
     "html_url": "https://github.com/simplex-chat/simplex-chat",
     "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
     "language": "Haskell",
-    "stargazers_count": 19802,
+    "stargazers_count": 19803,
     "topics": [
       "chat",
       "double-ratchet",
@@ -6241,18 +6241,18 @@
     ],
     "owner": "simplex-chat",
     "fork": false,
-    "updated_at": "2026-11-29T23:33:35Z"
+    "updated_at": "2026-11-30T00:21:47Z"
   },
   {
     "full_name": "openai/plugins",
     "html_url": "https://github.com/openai/plugins",
     "description": "OpenAI Plugins",
     "language": "JavaScript",
-    "stargazers_count": 8449,
+    "stargazers_count": 8450,
     "topics": [],
     "owner": "openai",
     "fork": false,
-    "updated_at": "2026-11-29T22:32:41Z"
+    "updated_at": "2026-11-30T00:00:36Z"
   },
   {
     "full_name": "DeusData/codebase-memory-mcp",
@@ -6284,14 +6284,14 @@
     ],
     "owner": "DeusData",
     "fork": false,
-    "updated_at": "2026-11-29T22:29:56Z"
+    "updated_at": "2026-11-30T00:11:18Z"
   },
   {
     "full_name": "asgeirtj/system_prompts_leaks",
     "html_url": "https://github.com/asgeirtj/system_prompts_leaks",
     "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
     "language": "Python",
-    "stargazers_count": 73669,
+    "stargazers_count": 73673,
     "topics": [
       "ai",
       "ai-agents",
@@ -6316,14 +6316,14 @@
     ],
     "owner": "asgeirtj",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:52Z"
+    "updated_at": "2026-11-30T00:30:03Z"
   },
   {
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "language": "JavaScript",
-    "stargazers_count": 123050,
+    "stargazers_count": 123064,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -6339,7 +6339,7 @@
     ],
     "owner": "Leonxlnx",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:16Z"
+    "updated_at": "2026-11-30T00:29:53Z"
   },
   {
     "full_name": "seaweedfs/seaweedfs",
@@ -6396,7 +6396,7 @@
     "html_url": "https://github.com/usestrix/strix",
     "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
     "language": "Python",
-    "stargazers_count": 78269,
+    "stargazers_count": 78274,
     "topics": [
       "agents",
       "ai-hacking",
@@ -6421,14 +6421,14 @@
     ],
     "owner": "usestrix",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:45Z"
+    "updated_at": "2026-11-30T00:23:22Z"
   },
   {
     "full_name": "rustdesk/rustdesk",
     "html_url": "https://github.com/rustdesk/rustdesk",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
     "language": "Rust",
-    "stargazers_count": 132080,
+    "stargazers_count": 132082,
     "topics": [
       "android",
       "anydesk",
@@ -6452,7 +6452,7 @@
     ],
     "owner": "rustdesk",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:53Z"
+    "updated_at": "2026-11-30T00:12:55Z"
   },
   {
     "full_name": "minh-ton/reynard-browser",
@@ -6512,18 +6512,18 @@
     "html_url": "https://github.com/openai/codex",
     "description": "Lightweight coding agent that runs in your terminal",
     "language": "Rust",
-    "stargazers_count": 136794,
+    "stargazers_count": 136795,
     "topics": [],
     "owner": "openai",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:52Z"
+    "updated_at": "2026-11-30T00:08:47Z"
   },
   {
     "full_name": "stablyai/orca",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stargazers_count": 145052,
+    "stargazers_count": 145100,
     "topics": [
       "agent-ide",
       "ai-agents",
@@ -6548,29 +6548,29 @@
     ],
     "owner": "stablyai",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:02Z"
+    "updated_at": "2026-11-30T00:31:29Z"
   },
   {
     "full_name": "google-labs-code/design.md",
     "html_url": "https://github.com/google-labs-code/design.md",
     "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
     "language": "TypeScript",
-    "stargazers_count": 29211,
+    "stargazers_count": 29212,
     "topics": [],
     "owner": "google-labs-code",
     "fork": false,
-    "updated_at": "2026-11-29T23:12:28Z"
+    "updated_at": "2026-11-29T23:47:00Z"
   },
   {
     "full_name": "google-labs-code/stitch-skills",
     "html_url": "https://github.com/google-labs-code/stitch-skills",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "language": "TypeScript",
-    "stargazers_count": 14269,
+    "stargazers_count": 14289,
     "topics": [],
     "owner": "google-labs-code",
     "fork": false,
-    "updated_at": "2026-11-29T23:39:21Z"
+    "updated_at": "2026-11-30T00:30:22Z"
   },
   {
     "full_name": "mohitsoni48/TurboLLM",
@@ -6626,7 +6626,7 @@
     "html_url": "https://github.com/AgriciDaniel/claude-seo",
     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
     "language": "Python",
-    "stargazers_count": 33311,
+    "stargazers_count": 33313,
     "topics": [
       "ai",
       "ai-seo",
@@ -6638,7 +6638,7 @@
     ],
     "owner": "AgriciDaniel",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:16Z"
+    "updated_at": "2026-11-30T00:25:17Z"
   },
   {
     "full_name": "AgriciDaniel/claude-blog",
@@ -6677,21 +6677,21 @@
     "html_url": "https://github.com/HKUDS/RAG-Anything",
     "description": "\"RAG-Anything: All-in-One RAG Framework\"",
     "language": "Python",
-    "stargazers_count": 24957,
+    "stargazers_count": 24959,
     "topics": [
       "multi-modal-rag",
       "retrieval-augmented-generation"
     ],
     "owner": "HKUDS",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:02Z"
+    "updated_at": "2026-11-30T00:00:51Z"
   },
   {
     "full_name": "headroomlabs-ai/headroom",
     "html_url": "https://github.com/headroomlabs-ai/headroom",
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
     "language": "Python",
-    "stargazers_count": 81149,
+    "stargazers_count": 81153,
     "topics": [
       "agent",
       "ai",
@@ -6716,14 +6716,14 @@
     ],
     "owner": "headroomlabs-ai",
     "fork": false,
-    "updated_at": "2026-11-29T23:26:29Z"
+    "updated_at": "2026-11-30T00:17:32Z"
   },
   {
     "full_name": "tw93/Pake",
     "html_url": "https://github.com/tw93/Pake",
     "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
     "language": "Rust",
-    "stargazers_count": 64128,
+    "stargazers_count": 64129,
     "topics": [
       "chatgpt",
       "claude",
@@ -6746,7 +6746,7 @@
     ],
     "owner": "tw93",
     "fork": false,
-    "updated_at": "2026-11-29T23:20:01Z"
+    "updated_at": "2026-11-30T00:22:52Z"
   },
   {
     "full_name": "microsoft/coreutils",
@@ -6891,7 +6891,7 @@
     "html_url": "https://github.com/VoltAgent/awesome-design-md",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "language": null,
-    "stargazers_count": 129782,
+    "stargazers_count": 129791,
     "topics": [
       "awesome-list",
       "design-md",
@@ -6905,7 +6905,7 @@
     ],
     "owner": "VoltAgent",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:51Z"
+    "updated_at": "2026-11-30T00:15:39Z"
   },
   {
     "full_name": "ChristianLempa/voicebox",
@@ -6934,7 +6934,7 @@
     "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
     "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
     "language": "Python",
-    "stargazers_count": 80619,
+    "stargazers_count": 80620,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -6956,7 +6956,7 @@
     ],
     "owner": "ComposioHQ",
     "fork": false,
-    "updated_at": "2026-11-29T23:24:50Z"
+    "updated_at": "2026-11-30T00:05:47Z"
   },
   {
     "full_name": "RyanCodrai/turbovec",
@@ -6990,7 +6990,7 @@
     "html_url": "https://github.com/mvanhorn/last30days-skill",
     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
     "language": "Python",
-    "stargazers_count": 77454,
+    "stargazers_count": 77466,
     "topics": [
       "agent-skills",
       "artificial-intelligence",
@@ -7015,7 +7015,7 @@
     ],
     "owner": "mvanhorn",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:14Z"
+    "updated_at": "2026-11-30T00:21:15Z"
   },
   {
     "full_name": "nashsu/llm_wiki",
@@ -7050,7 +7050,7 @@
     "html_url": "https://github.com/rtk-ai/rtk",
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
     "language": "Rust",
-    "stargazers_count": 88216,
+    "stargazers_count": 88220,
     "topics": [
       "agentic-coding",
       "ai-coding",
@@ -7068,7 +7068,7 @@
     ],
     "owner": "rtk-ai",
     "fork": false,
-    "updated_at": "2026-11-29T23:34:02Z"
+    "updated_at": "2026-11-30T00:26:25Z"
   },
   {
     "full_name": "yvgude/lean-ctx",
@@ -7151,7 +7151,7 @@
     "html_url": "https://github.com/Egonex-AI/Understand-Anything",
     "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
     "language": "TypeScript",
-    "stargazers_count": 94914,
+    "stargazers_count": 94918,
     "topics": [
       "antigravity-skills",
       "business-knowledge",
@@ -7173,14 +7173,14 @@
     ],
     "owner": "Egonex-AI",
     "fork": false,
-    "updated_at": "2026-11-29T23:17:18Z"
+    "updated_at": "2026-11-30T00:30:28Z"
   },
   {
     "full_name": "oraios/serena",
     "html_url": "https://github.com/oraios/serena",
     "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
     "language": "Python",
-    "stargazers_count": 31822,
+    "stargazers_count": 31824,
     "topics": [
       "agent",
       "ai",
@@ -7197,14 +7197,14 @@
     ],
     "owner": "oraios",
     "fork": false,
-    "updated_at": "2026-11-29T22:46:04Z"
+    "updated_at": "2026-11-29T23:57:46Z"
   },
   {
     "full_name": "github/spec-kit",
     "html_url": "https://github.com/github/spec-kit",
     "description": "💫 Toolkit to help you get started with SDD or any other process!",
     "language": "Python",
-    "stargazers_count": 152910,
+    "stargazers_count": 152912,
     "topics": [
       "ai",
       "copilot",
@@ -7216,7 +7216,7 @@
     ],
     "owner": "github",
     "fork": false,
-    "updated_at": "2026-11-29T23:23:40Z"
+    "updated_at": "2026-11-30T00:05:17Z"
   },
   {
     "full_name": "redpangilinan/crikket",
@@ -7292,18 +7292,18 @@
     "html_url": "https://github.com/odysseus-dev/odysseus",
     "description": "Self-hosted AI workspace. ",
     "language": "Python",
-    "stargazers_count": 96077,
+    "stargazers_count": 96079,
     "topics": [],
     "owner": "odysseus-dev",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:07Z"
+    "updated_at": "2026-11-30T00:29:33Z"
   },
   {
     "full_name": "microsoft/markitdown",
     "html_url": "https://github.com/microsoft/markitdown",
     "description": "Python tool for converting files and office documents to Markdown.",
     "language": "Python",
-    "stargazers_count": 198999,
+    "stargazers_count": 199000,
     "topics": [
       "autogen",
       "autogen-extension",
@@ -7315,7 +7315,7 @@
     ],
     "owner": "microsoft",
     "fork": false,
-    "updated_at": "2026-11-29T23:12:13Z"
+    "updated_at": "2026-11-29T23:45:01Z"
   },
   {
     "full_name": "zobweyt/obsidian-charts",
@@ -7434,20 +7434,20 @@
     "html_url": "https://github.com/ggml-org/llama.cpp",
     "description": "LLM inference in C/C++",
     "language": "C++",
-    "stargazers_count": 136640,
+    "stargazers_count": 136642,
     "topics": [
       "ggml"
     ],
     "owner": "ggml-org",
     "fork": false,
-    "updated_at": "2026-11-29T23:32:45Z"
+    "updated_at": "2026-11-30T00:21:45Z"
   },
   {
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "language": "JavaScript",
-    "stargazers_count": 312983,
+    "stargazers_count": 313003,
     "topics": [
       "ai-agents",
       "anthropic",
@@ -7460,14 +7460,14 @@
     ],
     "owner": "affaan-m",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:04Z"
+    "updated_at": "2026-11-30T00:31:17Z"
   },
   {
     "full_name": "thedotmack/claude-mem",
     "html_url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
     "language": "TypeScript",
-    "stargazers_count": 120659,
+    "stargazers_count": 120661,
     "topics": [
       "ai",
       "ai-agents",
@@ -7492,7 +7492,7 @@
     ],
     "owner": "thedotmack",
     "fork": false,
-    "updated_at": "2026-11-29T23:31:34Z"
+    "updated_at": "2026-11-30T00:25:22Z"
   },
   {
     "full_name": "crowdsecurity/crowdsec-skill",
@@ -7531,7 +7531,7 @@
     "html_url": "https://github.com/Fission-AI/OpenSpec",
     "description": "Spec-driven development (SDD) for AI coding assistants.",
     "language": "TypeScript",
-    "stargazers_count": 75983,
+    "stargazers_count": 75985,
     "topics": [
       "ai",
       "context-engineering",
@@ -7546,14 +7546,14 @@
     ],
     "owner": "Fission-AI",
     "fork": false,
-    "updated_at": "2026-11-29T23:23:28Z"
+    "updated_at": "2026-11-30T00:05:18Z"
   },
   {
     "full_name": "rohitg00/agentmemory",
     "html_url": "https://github.com/rohitg00/agentmemory",
     "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
     "language": "TypeScript",
-    "stargazers_count": 30673,
+    "stargazers_count": 30674,
     "topics": [
       "agentmemory",
       "agents",
@@ -7575,14 +7575,14 @@
     ],
     "owner": "rohitg00",
     "fork": false,
-    "updated_at": "2026-11-29T22:55:42Z"
+    "updated_at": "2026-11-29T23:54:42Z"
   },
   {
     "full_name": "obra/superpowers",
     "html_url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
     "language": "Shell",
-    "stargazers_count": 329870,
+    "stargazers_count": 329878,
     "topics": [
       "ai",
       "brainstorming",
@@ -7595,7 +7595,7 @@
     ],
     "owner": "obra",
     "fork": false,
-    "updated_at": "2026-11-29T23:40:24Z"
+    "updated_at": "2026-11-30T00:30:14Z"
   },
   {
     "full_name": "capcom6/android-sms-gateway",
@@ -7626,7 +7626,7 @@
     "html_url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
     "language": "Python",
-    "stargazers_count": 211632,
+    "stargazers_count": 211637,
     "topics": [
       "cli",
       "downloader",
@@ -7638,14 +7638,14 @@
     ],
     "owner": "yt-dlp",
     "fork": false,
-    "updated_at": "2026-11-29T23:14:38Z"
+    "updated_at": "2026-11-30T00:27:42Z"
   },
   {
     "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
     "html_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
     "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
     "language": "Python",
-    "stargazers_count": 36932,
+    "stargazers_count": 36935,
     "topics": [
       "ai-agents",
       "claude-code",
@@ -7670,7 +7670,7 @@
     ],
     "owner": "mukul975",
     "fork": false,
-    "updated_at": "2026-11-29T21:12:47Z"
+    "updated_at": "2026-11-30T00:20:06Z"
   },
   {
     "full_name": "degoog-org/official-extensions",
@@ -7721,7 +7721,7 @@
     "html_url": "https://github.com/virgiliojr94/book-to-skill",
     "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
     "language": "Python",
-    "stargazers_count": 39299,
+    "stargazers_count": 39303,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -7739,7 +7739,7 @@
     ],
     "owner": "virgiliojr94",
     "fork": false,
-    "updated_at": "2026-11-29T23:28:53Z"
+    "updated_at": "2026-11-30T00:24:48Z"
   },
   {
     "full_name": "thoughtfulllc/careerbot",
@@ -7782,7 +7782,7 @@
     "html_url": "https://github.com/jo-inc/camofox-browser",
     "description": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
     "language": "JavaScript",
-    "stargazers_count": 12555,
+    "stargazers_count": 12556,
     "topics": [
       "ai-agent",
       "anti-bot",
@@ -7802,14 +7802,14 @@
     ],
     "owner": "jo-inc",
     "fork": false,
-    "updated_at": "2026-11-29T22:30:36Z"
+    "updated_at": "2026-11-30T00:01:00Z"
   },
   {
     "full_name": "pbakaus/impeccable",
     "html_url": "https://github.com/pbakaus/impeccable",
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "language": "Rust",
-    "stargazers_count": 118967,
+    "stargazers_count": 118985,
     "topics": [
       "agent-skills",
       "ai",
@@ -7819,14 +7819,14 @@
     ],
     "owner": "pbakaus",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:02Z"
+    "updated_at": "2026-11-30T00:27:09Z"
   },
   {
     "full_name": "oven-sh/bun",
     "html_url": "https://github.com/oven-sh/bun",
     "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
     "language": "Rust",
-    "stargazers_count": 97076,
+    "stargazers_count": 97075,
     "topics": [
       "bun",
       "bundler",
@@ -7843,14 +7843,14 @@
     ],
     "owner": "oven-sh",
     "fork": false,
-    "updated_at": "2026-11-29T21:47:17Z"
+    "updated_at": "2026-11-29T23:59:56Z"
   },
   {
     "full_name": "heygen-com/hyperframes",
     "html_url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "language": "TypeScript",
-    "stargazers_count": 92687,
+    "stargazers_count": 92705,
     "topics": [
       "agent-skills",
       "ai",
@@ -7875,14 +7875,14 @@
     ],
     "owner": "heygen-com",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:15Z"
+    "updated_at": "2026-11-30T00:28:52Z"
   },
   {
     "full_name": "dani-garcia/vaultwarden",
     "html_url": "https://github.com/dani-garcia/vaultwarden",
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
     "language": "Rust",
-    "stargazers_count": 71830,
+    "stargazers_count": 71831,
     "topics": [
       "bitwarden",
       "bitwarden-rs",
@@ -7893,7 +7893,7 @@
     ],
     "owner": "dani-garcia",
     "fork": false,
-    "updated_at": "2026-11-29T23:29:45Z"
+    "updated_at": "2026-11-30T00:26:37Z"
   },
   {
     "full_name": "asternic/wuzapi",
@@ -7960,11 +7960,11 @@
     "html_url": "https://github.com/vuejs/core",
     "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
     "language": "TypeScript",
-    "stargazers_count": 55142,
+    "stargazers_count": 55143,
     "topics": [],
     "owner": "vuejs",
     "fork": false,
-    "updated_at": "2026-11-29T22:27:51Z"
+    "updated_at": "2026-11-30T00:03:45Z"
   },
   {
     "full_name": "pocketbase/pocketbase",
@@ -8015,11 +8015,11 @@
     "html_url": "https://github.com/HKUDS/CLI-Anything",
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "language": "Python",
-    "stargazers_count": 68149,
+    "stargazers_count": 68163,
     "topics": [],
     "owner": "HKUDS",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:15Z"
+    "updated_at": "2026-11-30T00:30:43Z"
   },
   {
     "full_name": "encodeous/nylon",
@@ -8064,7 +8064,7 @@
     "html_url": "https://github.com/rmyndharis/OpenWA",
     "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
     "language": "TypeScript",
-    "stargazers_count": 17543,
+    "stargazers_count": 17544,
     "topics": [
       "api",
       "bot",
@@ -8081,7 +8081,7 @@
     ],
     "owner": "rmyndharis",
     "fork": false,
-    "updated_at": "2026-11-29T22:44:19Z"
+    "updated_at": "2026-11-30T00:00:28Z"
   },
   {
     "full_name": "civilblur/youlag",
@@ -8227,7 +8227,7 @@
     "html_url": "https://github.com/traefik/traefik",
     "description": "The Cloud Native Application Proxy",
     "language": "Go",
-    "stargazers_count": 65822,
+    "stargazers_count": 65823,
     "topics": [
       "consul",
       "docker",
@@ -8246,7 +8246,7 @@
     ],
     "owner": "traefik",
     "fork": false,
-    "updated_at": "2026-11-29T23:01:46Z"
+    "updated_at": "2026-11-29T23:44:53Z"
   },
   {
     "full_name": "traefik/mesh",
@@ -8324,7 +8324,7 @@
     "html_url": "https://github.com/caddyserver/caddy",
     "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
     "language": "Go",
-    "stargazers_count": 79719,
+    "stargazers_count": 79721,
     "topics": [
       "acme",
       "automatic-https",
@@ -8344,7 +8344,7 @@
     ],
     "owner": "caddyserver",
     "fork": false,
-    "updated_at": "2026-11-29T23:01:31Z"
+    "updated_at": "2026-11-30T00:29:40Z"
   },
   {
     "full_name": "ChristianLempa/boilerplates-library",
@@ -8389,11 +8389,11 @@
     "html_url": "https://github.com/earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "language": "TypeScript",
-    "stargazers_count": 124702,
+    "stargazers_count": 124707,
     "topics": [],
     "owner": "earendil-works",
     "fork": false,
-    "updated_at": "2026-11-29T23:36:49Z"
+    "updated_at": "2026-11-30T00:21:42Z"
   },
   {
     "full_name": "ChristianLempa/obsidian-pi",
@@ -8411,7 +8411,7 @@
     "html_url": "https://github.com/sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
     "language": null,
-    "stargazers_count": 544960,
+    "stargazers_count": 544972,
     "topics": [
       "awesome",
       "awesome-list",
@@ -8421,14 +8421,14 @@
     ],
     "owner": "sindresorhus",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:31Z"
+    "updated_at": "2026-11-30T00:25:38Z"
   },
   {
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
     "language": null,
-    "stargazers_count": 341708,
+    "stargazers_count": 341717,
     "topics": [
       "awesome",
       "awesome-list",
@@ -8441,7 +8441,7 @@
     ],
     "owner": "awesome-selfhosted",
     "fork": false,
-    "updated_at": "2026-11-29T23:37:34Z"
+    "updated_at": "2026-11-30T00:25:37Z"
   },
   {
     "full_name": "xiwcx/obsidian-bases-kanban",
@@ -8600,7 +8600,7 @@
     "html_url": "https://github.com/rclone/rclone-ui",
     "description": "The cross-platform GUI for rclone & S3.",
     "language": "Go",
-    "stargazers_count": 2468,
+    "stargazers_count": 2469,
     "topics": [
       "backblaze-b2",
       "cyberduck",
@@ -8625,7 +8625,7 @@
     ],
     "owner": "rclone",
     "fork": false,
-    "updated_at": "2026-11-29T19:39:40Z"
+    "updated_at": "2026-11-29T23:45:51Z"
   },
   {
     "full_name": "outlook84/yet-another-rclone-dashboard",
@@ -8647,7 +8647,7 @@
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
     "language": "Python",
-    "stargazers_count": 267010,
+    "stargazers_count": 267014,
     "topics": [
       "ai",
       "ai-agent",
@@ -8665,7 +8665,7 @@
     ],
     "owner": "NousResearch",
     "fork": false,
-    "updated_at": "2026-11-29T23:31:34Z"
+    "updated_at": "2026-11-30T00:30:34Z"
   },
   {
     "full_name": "Athou/commafeed",
@@ -8728,7 +8728,7 @@
     "html_url": "https://github.com/super-productivity/super-productivity",
     "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
     "language": "TypeScript",
-    "stargazers_count": 24189,
+    "stargazers_count": 24191,
     "topics": [
       "android",
       "flowmodoro",
@@ -8753,7 +8753,7 @@
     ],
     "owner": "super-productivity",
     "fork": false,
-    "updated_at": "2026-11-29T23:23:10Z"
+    "updated_at": "2026-11-30T00:16:42Z"
   },
   {
     "full_name": "cloudreve/cloudreve",
@@ -8963,7 +8963,7 @@
     "html_url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
     "language": "TypeScript",
-    "stargazers_count": 91181,
+    "stargazers_count": 91188,
     "topics": [
       "a2a",
       "ai-agents",
@@ -8988,14 +8988,14 @@
     ],
     "owner": "cheaper-inference",
     "fork": false,
-    "updated_at": "2026-11-29T23:29:22Z"
+    "updated_at": "2026-11-30T00:27:43Z"
   },
   {
     "full_name": "webadderallorg/Recordly",
     "html_url": "https://github.com/webadderallorg/Recordly",
     "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
     "language": "TypeScript",
-    "stargazers_count": 37673,
+    "stargazers_count": 37674,
     "topics": [
       "electron",
       "free",
@@ -9008,7 +9008,7 @@
     ],
     "owner": "webadderallorg",
     "fork": false,
-    "updated_at": "2026-11-29T22:41:14Z"
+    "updated_at": "2026-11-30T00:12:13Z"
   },
   {
     "full_name": "webadderall/shot",
@@ -9040,7 +9040,7 @@
     "html_url": "https://github.com/Graphify-Labs/graphify",
     "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
     "language": "Python",
-    "stargazers_count": 154987,
+    "stargazers_count": 154999,
     "topics": [
       "ai-agents",
       "antigravity",
@@ -9065,7 +9065,7 @@
     ],
     "owner": "Graphify-Labs",
     "fork": false,
-    "updated_at": "2026-11-29T23:38:23Z"
+    "updated_at": "2026-11-30T00:28:22Z"
   },
   {
     "full_name": "maxfield-allison/dnsweaver",
@@ -9115,7 +9115,7 @@
     "html_url": "https://github.com/h4ckf0r0day/obscura",
     "description": "The headless browser for AI agents and web scraping",
     "language": "Rust",
-    "stargazers_count": 38131,
+    "stargazers_count": 38135,
     "topics": [
       "antidetect",
       "antidetect-browser",
@@ -9129,7 +9129,7 @@
     ],
     "owner": "h4ckf0r0day",
     "fork": false,
-    "updated_at": "2026-11-29T23:33:58Z"
+    "updated_at": "2026-11-30T00:25:02Z"
   },
   {
     "full_name": "evolution-foundation/evolution-go",
@@ -9159,7 +9159,7 @@
     "html_url": "https://github.com/pgbackrest/pgbackrest",
     "description": "Reliable PostgreSQL Backup & Restore",
     "language": "C",
-    "stargazers_count": 4519,
+    "stargazers_count": 4518,
     "topics": [
       "archiving",
       "azure",
@@ -9184,7 +9184,7 @@
     ],
     "owner": "pgbackrest",
     "fork": false,
-    "updated_at": "2026-11-28T19:39:32Z"
+    "updated_at": "2026-11-30T00:21:42Z"
   },
   {
     "full_name": "PegaProx/project-pegaprox",
@@ -9218,7 +9218,7 @@
     "html_url": "https://github.com/cjpais/Handy",
     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
     "language": "Rust",
-    "stargazers_count": 40749,
+    "stargazers_count": 40752,
     "topics": [
       "accessibility",
       "cross-platform",
@@ -9227,7 +9227,7 @@
     ],
     "owner": "cjpais",
     "fork": false,
-    "updated_at": "2026-11-29T23:33:54Z"
+    "updated_at": "2026-11-30T00:30:51Z"
   },
   {
     "full_name": "guillevc/yubal",
@@ -9522,7 +9522,7 @@
     "html_url": "https://github.com/HQarroum/docker-android",
     "description": "🤖 A minimal and customizable Docker image running the Android emulator as a service.",
     "language": "Shell",
-    "stargazers_count": 7496,
+    "stargazers_count": 7502,
     "topics": [
       "android",
       "android-emulator",
@@ -9532,7 +9532,7 @@
     ],
     "owner": "HQarroum",
     "fork": false,
-    "updated_at": "2026-11-29T23:31:39Z"
+    "updated_at": "2026-11-30T00:27:52Z"
   },
   {
     "full_name": "favonia/cloudflare-ddns",
@@ -9600,7 +9600,7 @@
     "html_url": "https://github.com/renovatebot/renovate",
     "description": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
     "language": "TypeScript",
-    "stargazers_count": 23331,
+    "stargazers_count": 23332,
     "topics": [
       "azure-devops",
       "bitbucket",
@@ -9614,7 +9614,7 @@
     ],
     "owner": "renovatebot",
     "fork": false,
-    "updated_at": "2026-11-29T22:42:08Z"
+    "updated_at": "2026-11-30T00:05:58Z"
   },
   {
     "full_name": "onyx-dot-app/onyx",
@@ -9830,7 +9830,7 @@
     "html_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
     "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
     "language": "TypeScript",
-    "stargazers_count": 13907,
+    "stargazers_count": 13908,
     "topics": [
       "ai-image-generation",
       "ai-prompts",
@@ -9851,7 +9851,7 @@
     ],
     "owner": "YouMind-OpenLab",
     "fork": false,
-    "updated_at": "2026-11-29T19:02:26Z"
+    "updated_at": "2026-11-30T00:14:29Z"
   },
   {
     "full_name": "rishikanthc/Scriberr",
@@ -9943,7 +9943,7 @@
     "html_url": "https://github.com/nicolargo/glances",
     "description": "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
     "language": "Python",
-    "stargazers_count": 34019,
+    "stargazers_count": 34020,
     "topics": [
       "monitoring",
       "multi-platform",
@@ -9956,7 +9956,7 @@
     ],
     "owner": "nicolargo",
     "fork": false,
-    "updated_at": "2026-11-29T04:39:00Z"
+    "updated_at": "2026-11-30T00:23:41Z"
   },
   {
     "full_name": "Dokploy/dokploy",
@@ -10052,7 +10052,7 @@
     "html_url": "https://github.com/sickn33/agentic-awesome-skills",
     "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "language": "Python",
-    "stargazers_count": 50559,
+    "stargazers_count": 50560,
     "topics": [
       "agent-skills",
       "agentic-skills",
@@ -10077,7 +10077,7 @@
     ],
     "owner": "sickn33",
     "fork": false,
-    "updated_at": "2026-11-29T22:27:32Z"
+    "updated_at": "2026-11-29T23:57:37Z"
   },
   {
     "full_name": "calcom/cal.diy",
