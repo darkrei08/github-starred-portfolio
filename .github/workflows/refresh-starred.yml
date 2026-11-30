@@ -44,7 +44,12 @@ jobs:
         run: |
           set -euo pipefail
           if [[ -z "$GH_TOKEN" ]]; then
-            echo 'Missing STARRED_REPOS_TOKEN. Add a token that can read GET /user/starred.' >&2
+            echo 'Missing STARRED_REPOS_TOKEN. Add a user token that can read GET /user/starred and manage native lists.' >&2
+            exit 1
+          fi
+          account=$(gh api user --jq '.login')
+          if [[ "$account" != 'darkrei08' ]]; then
+            echo "Authenticated GitHub account '$account' does not match expected account 'darkrei08'." >&2
             exit 1
           fi
           jq -r '.[].full_name' data/starred-repositories.json | sort > "$RUNNER_TEMP/starred-before.txt"

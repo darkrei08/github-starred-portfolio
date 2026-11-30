@@ -7,19 +7,25 @@ This repository can be reused as a deterministic portfolio and GitHub-list organ
 - Node.js 22 or newer.
 - `gh` authenticated as the account that owns the stars and native lists.
 - `jq` for the snapshot refresh.
-- A GitHub token with `user` scope for reading starred repositories and managing native lists.
+- A user/account GitHub token for reading starred repositories and managing native lists.
 
-The token used by GitHub Actions is stored as the repository secret `STARRED_REPOS_TOKEN`. It is never committed.
+For a fine-grained token, grant Account > Starring: read and validate native-list access for the target account. The token used by GitHub Actions is stored as the repository secret `STARRED_REPOS_TOKEN`; it is never committed. Do not substitute the repository-scoped Actions `GITHUB_TOKEN`: this workflow needs the account that owns the stars and lists.
 
 ## Fork and configure
 
 1. Fork or clone the repository.
 2. Replace the account-specific `darkrei08` references in `.github/workflows/refresh-starred.yml` and `README.md` if you want your own scheduled publication.
-3. Add the authenticated token as a repository secret:
+3. Verify the authenticated account and add the token as a repository secret:
 
    ```bash
-   gh secret set STARRED_REPOS_TOKEN --repo OWNER/REPOSITORY
+   read -rsp 'GitHub token: ' STARRED_REPOS_TOKEN; echo
+   GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user --jq '.login'
+   GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user/starred --paginate >/dev/null
+   printf '%s' "$STARRED_REPOS_TOKEN" | gh secret set STARRED_REPOS_TOKEN --repo OWNER/REPOSITORY
+   unset STARRED_REPOS_TOKEN
    ```
+
+   The published workflow rejects a missing token and refuses to continue when the authenticated account does not match the configured owner.
 
 4. Define the repository origins you want in the public `Personal` list by editing `data/personal-manifest.json`. Use canonical `owner/name` values only.
 5. Adjust `data/list-definitions.json` if the default taxonomy does not match your collection. Each definition needs `id`, `name`, `purpose`, `signals` and an explicit `order`.

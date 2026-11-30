@@ -339,6 +339,16 @@ if (query.includes('viewer { lists')) {
 test('refresh workflow summarizes an empty apply result without masking the sync status', async () => {
   const workflow = await readFile(path.join(repositoryRoot, '.github', 'workflows', 'refresh-starred.yml'), 'utf8');
   assert.match(workflow, /native-list-apply\.json" 2> "\$RUNNER_TEMP\/native-list-apply\.stderr"/);
+  assert.match(workflow, /GH_TOKEN: \$\{\{ secrets\.STARRED_REPOS_TOKEN \}\}/);
+  assert.doesNotMatch(workflow, /GH_TOKEN: \$\{\{ secrets\.GITHUB_TOKEN \}\}/);
+  assert.match(workflow, /set -euo pipefail/);
+  assert.match(workflow, /if \[\[ -z "\$GH_TOKEN" \]\]; then/);
+  assert.match(workflow, /Missing STARRED_REPOS_TOKEN/);
+  assert.match(workflow, /account=\$\(gh api user --jq '\.login'\)/);
+  assert.match(workflow, /if \[\[ "\$account" != 'darkrei08' \]\]; then/);
+  assert.match(workflow, /Authenticated GitHub account .*darkrei08/);
+  assert.doesNotMatch(workflow, /echo .*\$GH_TOKEN/);
+  assert.doesNotMatch(workflow, /printf .*\$GH_TOKEN/);
   assert.match(workflow, /cp "\$RUNNER_TEMP\/starred-before\.txt" data\/\.starred-before\.txt/);
   assert.match(workflow, /--previous-starred-file data\/\.starred-before\.txt/);
   assert.match(workflow, /if \[\[ -s "\$RUNNER_TEMP\/native-list-apply\.json" \]\]; then/);

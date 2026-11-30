@@ -4,18 +4,21 @@ This repository is public on GitHub. It does **not** use GitHub Pages and contai
 
 ## Hourly starred refresh
 
-`refresh-starred.yml` checks GitHub every hour, updates the snapshot, catalog, and classification evidence, plans native-list reconciliation, and applies the verified list plan on scheduled runs. Manual runs expose an explicit `dry-run` or `apply` mode. It requires the repository secret `STARRED_REPOS_TOKEN`, containing a token that can call `GET /user/starred` for `darkrei08` and update the native lists.
+`refresh-starred.yml` checks GitHub every hour, updates the snapshot, catalog, and classification evidence, plans native-list reconciliation, and applies the verified list plan on scheduled runs. Manual runs expose an explicit `dry-run` or `apply` mode. The complete workflow requires the repository secret `STARRED_REPOS_TOKEN`, containing a user/account token for `darkrei08` that can call `GET /user/starred` and update native lists. The workflow also verifies the authenticated login before reading or writing data.
 
-Verify the token before saving it:
+`STARRED_REPOS_TOKEN` is a secret name chosen by this workflow, not a GitHub-required name. It can only be renamed together with the workflow's `GH_TOKEN` mapping. Do not replace the account token with `GITHUB_TOKEN`: Actions' `GITHUB_TOKEN` is scoped to this repository installation and cannot read `darkrei08`'s complete starred inventory or satisfy the native-list account check. For a fine-grained token, grant Account > Starring: read and validate native-list access with the target account before saving it.
+
+Verify the token before saving it. These commands print only the account login and API status, never the token value:
 
 ```bash
 read -rsp 'GitHub token: ' STARRED_REPOS_TOKEN; echo
+GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user --jq '.login'
 GH_TOKEN="$STARRED_REPOS_TOKEN" gh api user/starred --paginate >/dev/null
 printf '%s' "$STARRED_REPOS_TOKEN" | gh secret set STARRED_REPOS_TOKEN --repo darkrei08/github-starred-portfolio
 unset STARRED_REPOS_TOKEN
 ```
 
-No repository secrets are committed. GitHub Actions uses its short-lived `GITHUB_TOKEN` for repository writes.
+No repository secrets are committed. GitHub Actions uses its short-lived `GITHUB_TOKEN` only for repository writes.
 
 ## Releasing a version
 
@@ -32,7 +35,7 @@ GitHub Actions provides `GITHUB_TOKEN` to the workflow; no custom secret is need
 
 ## Operator verification and deferred email
 
-Every run writes a GitHub Step Summary with starred deltas, reconciliation mode, assignment counts, read-back results, and any missing repositories. The job status is the primary pass/fail signal. Gmail SMTP delivery is intentionally deferred; its configuration contract is tracked in [ticket 08](../.scratch/github-starred-portfolio/issues/08-gmail-notification-parameters.md) and is not wired into the active workflow. No SMTP secret is required for the current production run.
+Every run writes a GitHub Step Summary with starred deltas, reconciliation mode, assignment counts, read-back results, and any missing repositories. The job status is the primary pass/fail signal. Gmail SMTP delivery is intentionally deferred; its configuration contract is tracked in the [Gmail notification configuration ticket](../.scratch/github-starred-portfolio/issues/08-gmail-notification-parameters.md) and is not wired into the active workflow. No SMTP secret is required for the current production run.
 
 ## Native GitHub lists
 
@@ -81,7 +84,7 @@ The current snapshot count is recorded in the generated `docs/starred-catalog.md
 Native lists are visible at:
 
 ```text
-https://github.com/darkrei08/lists/LIST_SLUG
+https://github.com/stars/darkrei08/lists/LIST_SLUG
 
 # Current workspace collection
 https://github.com/stars/darkrei08/lists/personal

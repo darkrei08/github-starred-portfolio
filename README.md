@@ -13,7 +13,7 @@ An evidence-led GitHub Actions toolkit that turns a starred-repository list into
 
 ## Quick path
 
-Refresh requires an authenticated GitHub CLI session. The published repository runs the same refresh hourly through [refresh-starred.yml](.github/workflows/refresh-starred.yml) when `STARRED_REPOS_TOKEN` is configured.
+Refresh requires an authenticated GitHub user/account token. The published repository runs the same refresh hourly through [refresh-starred.yml](.github/workflows/refresh-starred.yml) when `STARRED_REPOS_TOKEN` is configured. `GITHUB_TOKEN` cannot replace it because the workflow reads the account owner's stars and native lists.
 
 ```bash
 bash scripts/update-starred.sh
@@ -95,7 +95,7 @@ The public workspace list is [Personal](https://github.com/stars/darkrei08/lists
 
 ## Reuse and license
 
-Fork the repository, configure `STARRED_REPOS_TOKEN`, adapt the account references in `.github/workflows/refresh-starred.yml`, and edit `data/personal-manifest.json` plus `data/list-definitions.json` for your collection. See [reuse](docs/reuse.md) for the complete sequence and [share kit](docs/share.md) for verified descriptions and platform-specific posts. This project is licensed under the [MIT License](LICENSE).
+Fork the repository, configure `STARRED_REPOS_TOKEN` with a user/account token that can read the owner's stars and manage native lists, adapt the account references in `.github/workflows/refresh-starred.yml`, and edit `data/personal-manifest.json` plus `data/list-definitions.json` for your collection. The workflow verifies the authenticated account before proceeding; `GITHUB_TOKEN` is not a substitute. See [reuse](docs/reuse.md) for the complete sequence and [share kit](docs/share.md) for verified descriptions and platform-specific posts. This project is licensed under the [MIT License](LICENSE).
 
 ## Contributing
 
