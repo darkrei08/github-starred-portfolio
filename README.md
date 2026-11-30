@@ -9,7 +9,7 @@ An evidence-led GitHub Actions toolkit that turns a starred-repository list into
 | Generated catalog | `docs/starred-catalog.md` |
 | Classification | evidence + human overrides |
 | Distribution | native GitHub lists |
-| License | MIT, release `v0.1.0` |
+| License | MIT, release `v0.2.2` |
 
 ## Quick path
 

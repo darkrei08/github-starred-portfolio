@@ -26,7 +26,7 @@ A public GitHub Actions and Node.js toolkit that refreshes a starred-repository 
 ## Links
 
 - Repository: https://github.com/darkrei08/github-starred-portfolio
-- Release: https://github.com/darkrei08/github-starred-portfolio/releases/tag/v0.1.0
+- Release: https://github.com/darkrei08/github-starred-portfolio/releases/tag/v0.2.2
 - Catalog: https://github.com/darkrei08/github-starred-portfolio/blob/main/docs/starred-catalog.md
 - List classification: https://github.com/darkrei08/github-starred-portfolio/blob/main/docs/list-classification.md
 - Reuse guide: https://github.com/darkrei08/github-starred-portfolio/blob/main/docs/reuse.md
