@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 520 repositories; assigned: 514; needs review: 6.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 522 repositories; assigned: 514; needs review: 8.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 155 | 568 | agent (315), llm (106), mcp (78), assistant (30), copilot (22), autonomous (6), swarm (2) |
+| AI agents (ai-agents) | 156 | 571 | agent (318), llm (106), mcp (78), assistant (30), copilot (22), autonomous (6), swarm (2) |
 | Skills and workflows (skills-and-workflows) | 73 | 198 | skill (105), automation (50), workflow (18), prompt (14) |
 | Frameworks and libraries (frameworks-and-libraries) | 61 | 135 | framework (48), plugin (26), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
 | Data and research (data-and-research) | 40 | 90 | search (24), data (22), research (15), knowledge (14), analytics (8), dataset (3) |
@@ -16,7 +16,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 43 | 139 | security (57), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 126 | 262 | app (94), desktop (46), dashboard (36), application (26), cli (7), utility (6), product (4) |
+| Applications and products (applications-and-products) | 125 | 260 | app (94), desktop (46), dashboard (36), application (24), cli (7), utility (6), product (4) |
 | Mobile and desktop (mobile-and-desktop) | 104 | 375 | android (120), ios (111), desktop (50), swift (38), mobile (30), flutter (14) |
 
 ## List order
@@ -74,6 +74,7 @@ This is deterministic evidence from repository name, description, language, and 
 | AnInsomniacy/rayburst | Applications and products | Applications and products=1() |
 | anmolkapil/plexo | Applications and products, Mobile and desktop | Applications and products=4(app:2,desktop:2); Mobile and desktop=2(desktop:2) |
 | anomalyco/hex | AI agents | AI agents=2(mcp:2) |
+| anomalyco/opencode | AI agents | AI agents=3(agent:3) |
 | anthropics/claude-code | AI agents | AI agents=1() |
 | antirez/youcam | Mobile and desktop | Mobile and desktop=2(swift:2) |
 | antirez/YouRecApp | Mobile and desktop | Mobile and desktop=2(swift:2) |
@@ -226,7 +227,6 @@ This is deterministic evidence from repository name, description, language, and 
 | Gentleman-Programming/gentleman-guardian-angel | Skills and workflows | Skills and workflows=1() |
 | Genymobile/scrcpy | Mobile and desktop | Mobile and desktop=3(android:3) |
 | ggml-org/llama.cpp | AI agents | AI agents=2(llm:2) |
-| git-bug/git-bug | Applications and products | Applications and products=2(application:2) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot:2); Frameworks and libraries=2(toolkit:2) |
 | gitroomhq/postiz-app | Applications and products, AI agents | Applications and products=3(app:2,cli:1); AI agents=2(mcp:2) |
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security:3); Frameworks and libraries=2(library:2) |

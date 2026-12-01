@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 520. Assigned to at least one list: 514. Needs review: 6.
+Snapshot repositories: 522. Assigned to at least one list: 514. Needs review: 8.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -10,10 +10,12 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 | Repository | Reason | Candidate lists | Evidence |
 | --- | --- | --- | --- |
+| changesets/bot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | emdash-cms/emdash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| mattpocock/sandcastle | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
