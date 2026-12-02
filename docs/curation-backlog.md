@@ -58,7 +58,7 @@ Repositories assigned to more than one list: 166.
 | cloudflare/computer | AI agents, Infrastructure and operations | AI agents=3(agent); Infrastructure and operations=2(cloudflare) |
 | cloudflare/security-audit-skill | AI agents, Security and privacy, Skills and workflows, Infrastructure and operations | AI agents=3(agent); Security and privacy=3(security); Skills and workflows=3(skill); Infrastructure and operations=2(cloudflare) |
 | codifryed/coolercontrol | Applications and products, Infrastructure and operations | Applications and products=1(); Infrastructure and operations=1() |
-| Coffey-Labs/ihasmail | Infrastructure and operations, Security and privacy, Applications and products | Infrastructure and operations=3(docker,server); Security and privacy=3(privacy); Applications and products=2(app) |
+| Coffey-Labs/ihasmail | Security and privacy, Infrastructure and operations | Security and privacy=3(privacy); Infrastructure and operations=2(docker) |
 | community-scripts/ProxmoxVE | AI agents, Security and privacy, Infrastructure and operations, Skills and workflows | AI agents=3(assistant); Security and privacy=3(security); Infrastructure and operations=2(docker); Skills and workflows=2(automation) |
 | ComposioHQ/awesome-claude-skills | Skills and workflows, Reference and curation | Skills and workflows=8(skill,workflow,automation); Reference and curation=7(awesome,list,resources) |
 | crafter-station/Muelle | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
@@ -117,12 +117,12 @@ Repositories assigned to more than one list: 166.
 | Mark02-2012/MaxMusic | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | Mark02-2012/MaxTube | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | micio86dev/jobshell | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
-| microsoft/SkillOpt | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
+| microsoft/SkillOpt | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | MobAI-App/ios-builder | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent,mcp); Applications and products=3(app,cli); Mobile and desktop=3(android); Security and privacy=3(security) |
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security,firewall); AI agents=5(agent,copilot) |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app,cli); Frameworks and libraries=3(sdk); Data and research=2(search) |
-| mvanhorn/last30days-skill | Skills and workflows, AI agents | Skills and workflows=5(skill,automation); AI agents=3(agent) |
+| mvanhorn/last30days-skill | Skills and workflows, Data and research, AI agents | Skills and workflows=5(skill,automation); Data and research=4(data,search); AI agents=3(agent) |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow,automation); Frameworks and libraries=3(framework) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application,desktop); AI agents=2(llm); Data and research=2(knowledge); Mobile and desktop=2(desktop) |
 | neosubhamoy/neodlp | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
