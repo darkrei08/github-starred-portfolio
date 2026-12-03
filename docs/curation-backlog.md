@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 526. Assigned to at least one list: 517. Needs review: 9.
+Snapshot repositories: 538. Assigned to at least one list: 526. Needs review: 12.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -10,6 +10,9 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 | Repository | Reason | Candidate lists | Evidence |
 | --- | --- | --- | --- |
+| alecvs3/MossDL | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | changesets/bot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | emdash-cms/emdash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -22,7 +25,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 166.
+Repositories assigned to more than one list: 172.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -41,7 +44,9 @@ Repositories assigned to more than one list: 166.
 | andreapollastri/indiestats | Infrastructure and operations, Security and privacy, Data and research | Infrastructure and operations=3(infrastructure); Security and privacy=3(privacy); Data and research=2(analytics) |
 | anmolkapil/plexo | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | arabcoders/ytptube | Frameworks and libraries, Skills and workflows | Frameworks and libraries=2(library); Skills and workflows=2(automation) |
+| ArjunKheni/autonomous-software-agency | AI agents, Applications and products | AI agents=7(agent,llm,autonomous); Applications and products=6(app,dashboard,desktop) |
 | asgeirtj/system_prompts_leaks | AI agents, Skills and workflows | AI agents=2(llm); Skills and workflows=2(prompt) |
+| Asymptote-Labs/agent-beacon | AI agents, Mobile and desktop, Security and privacy, Data and research | AI agents=3(agent); Mobile and desktop=3(mobile); Security and privacy=3(security); Data and research=2(knowledge) |
 | authelia/authelia | Infrastructure and operations, Security and privacy | Infrastructure and operations=5(docker,kubernetes); Security and privacy=5(security,authentication) |
 | awesome-selfhosted/awesome-selfhosted | Reference and curation, Security and privacy | Reference and curation=5(awesome,list); Security and privacy=3(privacy) |
 | ayghri/i-have-adhd | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(plugin) |
@@ -77,6 +82,8 @@ Repositories assigned to more than one list: 166.
 | DP-Hridayan/aShellYou | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
 | elementalsouls/Claude-BugHunter | Infrastructure and operations, Security and privacy, Skills and workflows, Applications and products | Infrastructure and operations=3(infrastructure); Security and privacy=3(security); Skills and workflows=3(skill); Applications and products=2(application) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
+| erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent,mcp); Security and privacy=3(security) |
+| erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile,flutter); AI agents=3(agent); Skills and workflows=3(skill) |
 | evolution-foundation/evo-nexus | AI agents, Applications and products, Skills and workflows | AI agents=3(agent); Applications and products=2(dashboard); Skills and workflows=2(automation) |
 | Federicokalik/claude-skill-bulma | Frameworks and libraries, Skills and workflows | Frameworks and libraries=3(framework); Skills and workflows=3(skill) |
 | Federicokalik/mail-mcp-suite | Infrastructure and operations, Security and privacy, AI agents | Infrastructure and operations=4(docker,cloudflare); Security and privacy=3(security); AI agents=2(mcp) |
@@ -93,6 +100,7 @@ Repositories assigned to more than one list: 166.
 | herdrdev/herdr | AI agents, Frameworks and libraries | AI agents=3(agent); Frameworks and libraries=2(runtime) |
 | herdrdev/herdr-app | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android); Infrastructure and operations=2(docker) |
+| IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile); Applications and products=2(dashboard) |
 | iOfficeAI/AionUi | AI agents, Applications and products | AI agents=5(agent,llm); Applications and products=3(app,cli) |
 | Jakeschincariol/instagram-agent-skill | AI agents, Data and research, Skills and workflows | AI agents=3(agent); Data and research=3(research); Skills and workflows=3(skill) |
 | jakubkrehel/skills | AI agents, Reference and curation | AI agents=3(agent); Reference and curation=3(collection) |
@@ -111,6 +119,7 @@ Repositories assigned to more than one list: 166.
 | Leonxlnx/taste-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | lfnovo/open-notebook | AI agents, Applications and products | AI agents=3(assistant); Applications and products=2(app) |
 | libimobiledevice/libimobiledevice | Mobile and desktop, Frameworks and libraries | Mobile and desktop=3(ios); Frameworks and libraries=2(library) |
+| lordnordic-debug/StradaOS | Applications and products, Mobile and desktop, Skills and workflows | Applications and products=4(application,app); Mobile and desktop=3(android); Skills and workflows=2(automation) |
 | lucasastorian/llmwiki | AI agents, Data and research | AI agents=4(mcp,llm); Data and research=2(knowledge) |
 | MacRimi/ProxMenux | Applications and products, Frameworks and libraries | Applications and products=2(dashboard); Frameworks and libraries=2(toolkit) |
 | man15h/tellyscope | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |

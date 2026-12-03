@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 526 repositories; assigned: 517; needs review: 9.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 538 repositories; assigned: 526; needs review: 12.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,16 +8,16 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 156 | 578 | agent (321), llm (106), mcp (80), assistant (30), copilot (22), autonomous (8), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 74 | 203 | skill (108), automation (50), workflow (18), prompt (16) |
-| Frameworks and libraries (frameworks-and-libraries) | 61 | 135 | framework (48), plugin (26), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
-| Data and research (data-and-research) | 41 | 94 | search (26), data (24), research (15), knowledge (14), analytics (8), dataset (3) |
+| AI agents (ai-agents) | 161 | 603 | agent (336), llm (108), mcp (86), assistant (30), copilot (22), autonomous (10), swarm (2) |
+| Skills and workflows (skills-and-workflows) | 76 | 208 | skill (111), automation (52), workflow (18), prompt (16) |
+| Frameworks and libraries (frameworks-and-libraries) | 63 | 139 | framework (48), plugin (30), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
+| Data and research (data-and-research) | 42 | 96 | search (26), data (24), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 85 | 212 | docker (82), kubernetes (30), proxy (22), infrastructure (21), cloudflare (20), server (11), terraform (3) |
-| Security and privacy (security-and-privacy) | 43 | 139 | security (57), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
+| Security and privacy (security-and-privacy) | 45 | 145 | security (63), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 125 | 260 | app (94), desktop (46), dashboard (36), application (24), cli (7), utility (6), product (4) |
-| Mobile and desktop (mobile-and-desktop) | 105 | 381 | android (123), ios (114), desktop (50), swift (38), mobile (30), flutter (14) |
+| Applications and products (applications-and-products) | 128 | 272 | app (98), desktop (48), dashboard (40), application (26), cli (7), utility (6), product (4) |
+| Mobile and desktop (mobile-and-desktop) | 109 | 395 | android (126), ios (114), desktop (50), mobile (39), swift (38), flutter (16) |
 
 ## List order
 
@@ -80,9 +80,11 @@ This is deterministic evidence from repository name, description, language, and 
 | antirez/YouRecApp | Mobile and desktop | Mobile and desktop=2(swift:2) |
 | arabcoders/ytptube | Frameworks and libraries, Skills and workflows | Frameworks and libraries=2(library:2); Skills and workflows=2(automation:2) |
 | aria2/aria2.github.io | Applications and products | Applications and products=1() |
+| ArjunKheni/autonomous-software-agency | AI agents, Applications and products | AI agents=7(agent:3,llm:2,autonomous:2); Applications and products=6(app:2,dashboard:2,desktop:2) |
 | asgeirtj/system_prompts_leaks | AI agents, Skills and workflows | AI agents=2(llm:2); Skills and workflows=2(prompt:2) |
 | ashtonian/technitium-configurator | Infrastructure and operations | Infrastructure and operations=9(docker:2,kubernetes:3,infrastructure:3,server:1) |
 | asternic/wuzapi | Messaging and communication | Messaging and communication=8(whatsapp:3,whatsmeow:3,multi device:2) |
+| Asymptote-Labs/agent-beacon | AI agents, Mobile and desktop, Security and privacy, Data and research | AI agents=3(agent:3); Mobile and desktop=3(mobile:3); Security and privacy=3(security:3); Data and research=2(knowledge:2) |
 | Athou/commafeed | Applications and products | Applications and products=2(application:2) |
 | auanasgheps/whatsapp-backup-tools | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | augelloantonio/skill-italian-gdpr-website-audit | Skills and workflows | Skills and workflows=3(skill:3) |
@@ -198,6 +200,8 @@ This is deterministic evidence from repository name, description, language, and 
 | encodeous/nylon | Security and privacy | Security and privacy=2(vpn:2) |
 | erfjab/awesome-freedom | Reference and curation | Reference and curation=3(awesome:3) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1) |
+| erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent:3,mcp:2); Security and privacy=3(security:3) |
+| erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile:3,flutter:2); AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | ErugoOSS/Erugo | Data and research | Data and research=2(data:2) |
 | evolution-foundation/evo-crm-community | Messaging and communication | Messaging and communication=3(whatsapp:3) |
 | evolution-foundation/evo-nexus | AI agents, Applications and products, Skills and workflows | AI agents=3(agent:3); Applications and products=2(dashboard:2); Skills and workflows=2(automation:2) |
@@ -234,7 +238,7 @@ This is deterministic evidence from repository name, description, language, and 
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security:3); Frameworks and libraries=2(library:2) |
 | go-vikunja/vikunja | Applications and products | Applications and products=1() |
 | goldbergyoni/nodebestpractices | Reference and curation | Reference and curation=2(list:2) |
-| goodnight000/api-anything | AI agents | AI agents=3(agent:3) |
+| goodnight000/api-anything | AI agents | AI agents=5(agent:3,mcp:2) |
 | google-labs-code/design.md | Skills and workflows | Skills and workflows=1() |
 | google-labs-code/stitch-skills | AI agents, Skills and workflows | AI agents=5(agent:3,mcp:2); Skills and workflows=3(skill:3) |
 | google/elephant-goldfish-model | AI agents | AI agents=5(agent:3,llm:2) |
@@ -265,6 +269,8 @@ This is deterministic evidence from repository name, description, language, and 
 | HolyHobo-chan/MeshRemote | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android:3); Infrastructure and operations=2(docker:2) |
 | hritwikjohri/Void-for-jellyfin | Mobile and desktop | Mobile and desktop=1() |
+| hrz6976/cpa-plugin-opencode-go-pool | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
+| IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile:3); Applications and products=2(dashboard:2) |
 | IcelandicIcecream/aphex | Frameworks and libraries | Frameworks and libraries=4(framework:3,package:1) |
 | IgorWarzocha/howaboua-agent-stuff | AI agents | AI agents=3(agent:3) |
 | inlet/herdr-sessions | AI agents | AI agents=3(agent:3) |
@@ -315,6 +321,7 @@ This is deterministic evidence from repository name, description, language, and 
 | lissy93/web-check | Security and privacy | Security and privacy=6(security:3,privacy:3) |
 | lmn451/pi-subagentura | AI agents | AI agents=3(agent:3) |
 | ln-dev7/circle | Applications and products | Applications and products=2(application:2) |
+| lordnordic-debug/StradaOS | Applications and products, Mobile and desktop, Skills and workflows | Applications and products=4(application:2,app:2); Mobile and desktop=3(android:3); Skills and workflows=2(automation:2) |
 | lucasapolinarioo/zapfast-plus | Messaging and communication | Messaging and communication=1() |
 | lucasastorian/llmwiki | AI agents, Data and research | AI agents=4(mcp:2,llm:2); Data and research=2(knowledge:2) |
 | luizbizzio/local-https | Skills and workflows | Skills and workflows=2(automation:2) |
@@ -355,6 +362,7 @@ This is deterministic evidence from repository name, description, language, and 
 | mjmirza/app-store-compliance | Mobile and desktop | Mobile and desktop=9(android:3,ios:3,mobile:3) |
 | MobAI-App/ios-builder | Mobile and desktop, Applications and products | Mobile and desktop=3(ios:3); Applications and products=2(app:2) |
 | mobile-next/mobile-mcp | Mobile and desktop | Mobile and desktop=9(android:3,ios:3,mobile:3) |
+| mocasus/unprompted | AI agents | AI agents=5(agent:3,mcp:2) |
 | mohitsoni48/TurboLLM | AI agents | AI agents=2(llm:2) |
 | morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1); Mobile and desktop=3(android:3); Security and privacy=3(security:3) |
 | mornyeapp/Mornye | Mobile and desktop | Mobile and desktop=11(android:3,ios:3,mobile:3,flutter:2) |
@@ -438,6 +446,7 @@ This is deterministic evidence from repository name, description, language, and 
 | rohitg00/agentmemory | AI agents, Frameworks and libraries | AI agents=2(copilot:2); Frameworks and libraries=2(plugin:2) |
 | router-for-me/Cli-Proxy-API-Management-Center | Frameworks and libraries, Infrastructure and operations | Frameworks and libraries=2(runtime:2); Infrastructure and operations=2(proxy:2) |
 | router-for-me/CLIProxyAPI | AI agents | AI agents=1() |
+| router-for-me/cpa-plugin-jshandler | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
 | router-for-me/EasyCLIProxyAPI | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | router-for-me/pi-cliproxyapi-provider | AI agents | AI agents=1() |
 | RoutineMiku/apkstart | Mobile and desktop | Mobile and desktop=3(android:3) |
