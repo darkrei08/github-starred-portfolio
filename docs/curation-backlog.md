@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 539. Assigned to at least one list: 526. Needs review: 13.
+Snapshot repositories: 544. Assigned to at least one list: 531. Needs review: 13.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -26,7 +26,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 172.
+Repositories assigned to more than one list: 174.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -114,6 +114,7 @@ Repositories assigned to more than one list: 172.
 | karakeep-app/karakeep | Applications and products, Data and research | Applications and products=2(app); Data and research=2(search) |
 | kitsumed/ShizuCallRecorder | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
 | knadh/listmonk | Applications and products, Reference and curation | Applications and products=4(app,dashboard); Reference and curation=2(list) |
+| landie3310-bot/Design-master | Skills and workflows, AI agents | Skills and workflows=5(skill,prompt); AI agents=3(agent) |
 | langfuse/langfuse | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | LemonFace0309/charles-skills | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | leonardo-mais/Spark | Frameworks and libraries, Skills and workflows | Frameworks and libraries=1(); Skills and workflows=1() |
@@ -128,6 +129,7 @@ Repositories assigned to more than one list: 172.
 | Mark02-2012/MaxTube | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | micio86dev/jobshell | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | microsoft/SkillOpt | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
+| miratcan/ux-monster-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | MobAI-App/ios-builder | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent,mcp); Applications and products=3(app,cli); Mobile and desktop=3(android); Security and privacy=3(security) |
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security,firewall); AI agents=5(agent,copilot) |
