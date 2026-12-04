@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 538. Assigned to at least one list: 526. Needs review: 12.
+Snapshot repositories: 539. Assigned to at least one list: 526. Needs review: 13.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -20,6 +20,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | mattpocock/cookout | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | mattpocock/sandcastle | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| Moonhalf383/pi-taskbus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
