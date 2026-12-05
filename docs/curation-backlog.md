@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 544. Assigned to at least one list: 531. Needs review: 13.
+Snapshot repositories: 548. Assigned to at least one list: 533. Needs review: 15.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -10,6 +10,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 | Repository | Reason | Candidate lists | Evidence |
 | --- | --- | --- | --- |
+| 0xCodez/DuoDesk | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | alecvs3/MossDL | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -18,6 +19,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| jetkvm/kvm | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | mattpocock/cookout | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | mattpocock/sandcastle | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Moonhalf383/pi-taskbus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -26,7 +28,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 174.
+Repositories assigned to more than one list: 175.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -75,6 +77,7 @@ Repositories assigned to more than one list: 174.
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp); AI agents=2(mcp); Skills and workflows=2(automation) |
+| dickwu/apple-design-skill | Skills and workflows, Mobile and desktop | Skills and workflows=3(skill); Mobile and desktop=2(flutter) |
 | Dineshkarthik/telegram_media_downloader | Messaging and communication, Applications and products, Mobile and desktop | Messaging and communication=3(telegram); Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | dkhamsing/open-source-ios-apps | Mobile and desktop, Reference and curation | Mobile and desktop=7(ios,swift,flutter); Reference and curation=5(awesome,list) |
 | dmachard/DNS-collector | Security and privacy, Data and research | Security and privacy=3(security); Data and research=2(data) |

@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 544 repositories; assigned: 531; needs review: 13.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 548 repositories; assigned: 533; needs review: 15.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -9,15 +9,15 @@ This is deterministic evidence from repository name, description, language, and 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 163 | 609 | agent (342), llm (108), mcp (86), assistant (30), copilot (22), autonomous (10), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 78 | 216 | skill (117), automation (52), prompt (18), workflow (18) |
-| Frameworks and libraries (frameworks-and-libraries) | 64 | 141 | framework (48), plugin (32), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
+| Skills and workflows (skills-and-workflows) | 79 | 219 | skill (120), automation (52), prompt (18), workflow (18) |
+| Frameworks and libraries (frameworks-and-libraries) | 65 | 144 | framework (51), plugin (32), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
 | Data and research (data-and-research) | 42 | 96 | search (26), data (24), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 86 | 214 | docker (84), kubernetes (30), proxy (22), infrastructure (21), cloudflare (20), server (11), terraform (3) |
 | Security and privacy (security-and-privacy) | 45 | 145 | security (63), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 33 | 133 | awesome (57), list (34), collection (24), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
 | Applications and products (applications-and-products) | 129 | 274 | app (98), desktop (48), dashboard (40), application (28), cli (7), utility (6), product (4) |
-| Mobile and desktop (mobile-and-desktop) | 109 | 395 | android (126), ios (114), desktop (50), mobile (39), swift (38), flutter (16) |
+| Mobile and desktop (mobile-and-desktop) | 110 | 397 | android (126), ios (114), desktop (50), mobile (39), swift (38), flutter (18) |
 
 ## List order
 
@@ -171,11 +171,13 @@ This is deterministic evidence from repository name, description, language, and 
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp:3); AI agents=2(mcp:2); Skills and workflows=2(automation:2) |
 | dgr8akki/nano-ffmpeg | Applications and products | Applications and products=2(dashboard:2) |
 | DhruvParikh1/MarkSnip | Applications and products | Applications and products=1() |
+| dickwu/apple-design-skill | Skills and workflows, Mobile and desktop | Skills and workflows=3(skill:3); Mobile and desktop=2(flutter:2) |
 | DictionLabs/Diction | Mobile and desktop | Mobile and desktop=3(ios:3) |
 | dimitritholen/pi-promptimize | AI agents | AI agents=3(agent:3) |
 | Dineshkarthik/telegram_media_downloader | Messaging and communication, Applications and products, Mobile and desktop | Messaging and communication=3(telegram:3); Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | dkhamsing/open-source-ios-apps | Mobile and desktop, Reference and curation | Mobile and desktop=7(ios:3,swift:2,flutter:2); Reference and curation=5(awesome:3,list:2) |
 | dmachard/DNS-collector | Security and privacy, Data and research | Security and privacy=3(security:3); Data and research=2(data:2) |
+| dmtrKovalenko/fframes | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
 | dockur/proxmox | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | dockur/windows | Applications and products, Infrastructure and operations, Mobile and desktop | Applications and products=2(desktop:2); Infrastructure and operations=2(docker:2); Mobile and desktop=2(desktop:2) |
 | docusealco/docuseal | Applications and products | Applications and products=1() |
