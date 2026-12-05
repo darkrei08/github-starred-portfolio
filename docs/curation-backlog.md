@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 550. Assigned to at least one list: 535. Needs review: 15.
+Snapshot repositories: 554. Assigned to at least one list: 539. Needs review: 15.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -28,7 +28,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 176.
+Repositories assigned to more than one list: 177.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ Repositories assigned to more than one list: 176.
 | dmachard/DNS-collector | Security and privacy, Data and research | Security and privacy=3(security); Data and research=2(data) |
 | dockur/windows | Applications and products, Infrastructure and operations, Mobile and desktop | Applications and products=2(desktop); Infrastructure and operations=2(docker); Mobile and desktop=2(desktop) |
 | dondai44423/donsetch | AI agents, Data and research | AI agents=2(mcp); Data and research=2(search) |
-| DP-Hridayan/aShellYou | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
+| drtikov/microbrainsforagents | AI agents, Frameworks and libraries | AI agents=4(mcp,llm); Frameworks and libraries=2(runtime) |
 | elementalsouls/Claude-BugHunter | Infrastructure and operations, Security and privacy, Skills and workflows, Applications and products | Infrastructure and operations=3(infrastructure); Security and privacy=3(security); Skills and workflows=3(skill); Applications and products=2(application) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent,mcp); Security and privacy=3(security) |
@@ -106,6 +106,7 @@ Repositories assigned to more than one list: 176.
 | herdrdev/herdr-app | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android); Infrastructure and operations=2(docker) |
 | IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile); Applications and products=2(dashboard) |
+| Infisical/infisical | Infrastructure and operations, Security and privacy | Infrastructure and operations=3(kubernetes); Security and privacy=3(security) |
 | iOfficeAI/AionUi | AI agents, Applications and products | AI agents=5(agent,llm); Applications and products=3(app,cli) |
 | Jakeschincariol/instagram-agent-skill | AI agents, Data and research, Skills and workflows | AI agents=3(agent); Data and research=3(research); Skills and workflows=3(skill) |
 | jakubkrehel/skills | AI agents, Reference and curation | AI agents=3(agent); Reference and curation=3(collection) |
