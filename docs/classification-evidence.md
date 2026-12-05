@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 548 repositories; assigned: 533; needs review: 15.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 550 repositories; assigned: 535; needs review: 15.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,8 +8,8 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 163 | 609 | agent (342), llm (108), mcp (86), assistant (30), copilot (22), autonomous (10), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 79 | 219 | skill (120), automation (52), prompt (18), workflow (18) |
+| AI agents (ai-agents) | 164 | 612 | agent (345), llm (108), mcp (86), assistant (30), copilot (22), autonomous (10), swarm (2) |
+| Skills and workflows (skills-and-workflows) | 81 | 225 | skill (126), automation (52), prompt (18), workflow (18) |
 | Frameworks and libraries (frameworks-and-libraries) | 65 | 144 | framework (51), plugin (32), library (20), sdk (12), runtime (8), toolkit (6), package (2) |
 | Data and research (data-and-research) | 42 | 96 | search (26), data (24), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 86 | 214 | docker (84), kubernetes (30), proxy (22), infrastructure (21), cloudflare (20), server (11), terraform (3) |
@@ -100,6 +100,7 @@ This is deterministic evidence from repository name, description, language, and 
 | bigskysoftware/htmx | Frameworks and libraries | Frameworks and libraries=1() |
 | biolend83/tubehaus | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=5(skill:3,prompt:2) |
+| blader/napkin | AI agents, Skills and workflows | AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | blendbunjaku/optimaizr | AI agents | AI agents=2(llm:2) |
 | boadij/pi-herdsman | AI agents | AI agents=3(agent:3) |
 | boykopovar/AnyPS5 | Frameworks and libraries | Frameworks and libraries=2(library:2) |
@@ -283,6 +284,7 @@ This is deterministic evidence from repository name, description, language, and 
 | iOfficeAI/AionUi | AI agents, Applications and products | AI agents=5(agent:3,llm:2); Applications and products=3(app:2,cli:1) |
 | ionuttbara/windows-defender-remover | Security and privacy | Security and privacy=3(security:3) |
 | iptv-org/iptv | Reference and curation | Reference and curation=3(collection:3) |
+| Jakeschincariol/founder-skill | Skills and workflows | Skills and workflows=3(skill:3) |
 | Jakeschincariol/instagram-agent-skill | AI agents, Data and research, Skills and workflows | AI agents=3(agent:3); Data and research=3(research:3); Skills and workflows=3(skill:3) |
 | jakubkrehel/skills | AI agents, Reference and curation | AI agents=3(agent:3); Reference and curation=3(collection:3) |
 | JamesTurland/JimsGarage | Infrastructure and operations | Infrastructure and operations=1() |

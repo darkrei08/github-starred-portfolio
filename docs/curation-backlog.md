@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 548. Assigned to at least one list: 533. Needs review: 15.
+Snapshot repositories: 550. Assigned to at least one list: 535. Needs review: 15.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -28,7 +28,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 175.
+Repositories assigned to more than one list: 176.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -57,6 +57,7 @@ Repositories assigned to more than one list: 175.
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research); Mobile and desktop=3(android); Security and privacy=3(security) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
+| blader/napkin | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BRF-Tech/filex | Applications and products, Infrastructure and operations, AI agents, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=3(docker,server); AI agents=2(mcp); Mobile and desktop=2(desktop) |
 | brightbeanxyz/brightbean-studio | Applications and products, Infrastructure and operations | Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
 | Bruce-Hopkins/Leafi | AI agents, Skills and workflows | AI agents=1(); Skills and workflows=1() |
