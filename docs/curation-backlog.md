@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 554. Assigned to at least one list: 539. Needs review: 15.
+Snapshot repositories: 560. Assigned to at least one list: 544. Needs review: 16.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -25,10 +25,11 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | Moonhalf383/pi-taskbus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| upptime/upptime | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 177.
+Repositories assigned to more than one list: 179.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -167,6 +168,7 @@ Repositories assigned to more than one list: 177.
 | rtk-ai/rtk | AI agents, Infrastructure and operations | AI agents=2(llm); Infrastructure and operations=2(proxy) |
 | rustrak/rustrak | AI agents, Applications and products, Infrastructure and operations | AI agents=3(agent); Applications and products=2(application); Infrastructure and operations=2(docker) |
 | seaweedfs/seaweedfs | Infrastructure and operations, Data and research | Infrastructure and operations=3(kubernetes); Data and research=2(search) |
+| seo-skills/seo-audit-skill | Security and privacy, Skills and workflows, Data and research | Security and privacy=3(security); Skills and workflows=3(skill); Data and research=2(data) |
 | sheprd-labs/sheprd | Applications and products, AI agents, Mobile and desktop | Applications and products=4(app,desktop); AI agents=3(agent); Mobile and desktop=2(desktop) |
 | shitan198u/immich-go-gui | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | Shubhamsaboo/awesome-llm-apps | AI agents, Reference and curation | AI agents=5(agent,llm); Reference and curation=3(awesome) |
@@ -209,4 +211,5 @@ Repositories assigned to more than one list: 177.
 | Zackriya-Solutions/meetily | AI agents, Security and privacy | AI agents=5(assistant,llm); Security and privacy=3(privacy) |
 | Zarestia-Dev/rclone-manager | Applications and products, Infrastructure and operations | Applications and products=2(application); Infrastructure and operations=2(docker) |
 | zenhosta/9drive | Applications and products, Infrastructure and operations | Applications and products=4(app,dashboard); Infrastructure and operations=2(proxy) |
+| zubair-trabzada/geo-seo-claude | Skills and workflows, Data and research | Skills and workflows=3(skill); Data and research=2(search) |
 

@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 554 repositories; assigned: 539; needs review: 15.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 560 repositories; assigned: 544; needs review: 16.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,16 +8,16 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 166 | 620 | agent (351), llm (110), mcp (86), assistant (30), copilot (22), autonomous (10), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 81 | 225 | skill (126), automation (52), prompt (18), workflow (18) |
+| AI agents (ai-agents) | 167 | 625 | agent (354), llm (110), mcp (86), assistant (30), copilot (22), autonomous (12), swarm (2) |
+| Skills and workflows (skills-and-workflows) | 84 | 236 | skill (132), automation (54), workflow (21), prompt (18) |
 | Frameworks and libraries (frameworks-and-libraries) | 66 | 146 | framework (51), plugin (32), library (20), sdk (12), runtime (10), toolkit (6), package (2) |
-| Data and research (data-and-research) | 42 | 96 | search (26), data (24), knowledge (16), research (15), analytics (8), dataset (3) |
+| Data and research (data-and-research) | 44 | 100 | search (28), data (26), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 88 | 220 | docker (84), kubernetes (33), cloudflare (22), proxy (22), infrastructure (21), server (12), terraform (3) |
-| Security and privacy (security-and-privacy) | 46 | 148 | security (66), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
+| Security and privacy (security-and-privacy) | 47 | 151 | security (69), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 34 | 136 | awesome (57), list (34), collection (27), resources (12), catalog (3) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
 | Applications and products (applications-and-products) | 128 | 272 | app (96), desktop (48), dashboard (40), application (28), cli (7), utility (6), product (4) |
-| Mobile and desktop (mobile-and-desktop) | 109 | 394 | android (123), ios (114), desktop (50), mobile (39), swift (38), flutter (18) |
+| Mobile and desktop (mobile-and-desktop) | 110 | 397 | android (123), ios (117), desktop (50), mobile (39), swift (38), flutter (18) |
 
 ## List order
 
@@ -209,6 +209,7 @@ This is deterministic evidence from repository name, description, language, and 
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent:3,mcp:2); Security and privacy=3(security:3) |
 | erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile:3,flutter:2); AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | ErugoOSS/Erugo | Data and research | Data and research=2(data:2) |
+| ethanplusai/sellbird | AI agents | AI agents=5(agent:3,autonomous:2) |
 | evolution-foundation/evo-crm-community | Messaging and communication | Messaging and communication=3(whatsapp:3) |
 | evolution-foundation/evo-nexus | AI agents, Applications and products, Skills and workflows | AI agents=3(agent:3); Applications and products=2(dashboard:2); Skills and workflows=2(automation:2) |
 | evolution-foundation/evolution-go | Messaging and communication | Messaging and communication=6(whatsapp:3,whatsmeow:3) |
@@ -276,6 +277,7 @@ This is deterministic evidence from repository name, description, language, and 
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android:3); Infrastructure and operations=2(docker:2) |
 | hritwikjohri/Void-for-jellyfin | Mobile and desktop | Mobile and desktop=1() |
 | hrz6976/cpa-plugin-opencode-go-pool | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
+| hypit-ai/hypit | Skills and workflows | Skills and workflows=5(workflow:3,automation:2) |
 | IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile:3); Applications and products=2(dashboard:2) |
 | IcelandicIcecream/aphex | Frameworks and libraries | Frameworks and libraries=4(framework:3,package:1) |
 | IgorWarzocha/howaboua-agent-stuff | AI agents | AI agents=3(agent:3) |
@@ -445,6 +447,7 @@ This is deterministic evidence from repository name, description, language, and 
 | QL-Win/QuickLook | Mobile and desktop | Mobile and desktop=1() |
 | QwikDev/qwik | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
 | rafatosta/zapzap | Messaging and communication | Messaging and communication=9(whatsapp:3,messaging:3,zapzap:3) |
+| RayrenSX/iPhoneMirror | Mobile and desktop | Mobile and desktop=3(ios:3) |
 | RazgrizHsu/immich-deduper | Applications and products | Applications and products=1() |
 | rclone/rclone-ui | Mobile and desktop | Mobile and desktop=1() |
 | redpangilinan/crikket | Frameworks and libraries | Frameworks and libraries=3(sdk:3) |
@@ -471,6 +474,7 @@ This is deterministic evidence from repository name, description, language, and 
 | sam1am/anyapk | Mobile and desktop | Mobile and desktop=1() |
 | seaweedfs/seaweedfs | Infrastructure and operations, Data and research | Infrastructure and operations=3(kubernetes:3); Data and research=2(search:2) |
 | sebion7125/pi-protokoll | AI agents | AI agents=5(agent:3,llm:2) |
+| seo-skills/seo-audit-skill | Security and privacy, Skills and workflows, Data and research | Security and privacy=3(security:3); Skills and workflows=3(skill:3); Data and research=2(data:2) |
 | seriousm4x/UpSnap | Applications and products | Applications and products=2(app:2) |
 | sheprd-labs/sheprd | Applications and products, AI agents, Mobile and desktop | Applications and products=4(app:2,desktop:2); AI agents=3(agent:3); Mobile and desktop=2(desktop:2) |
 | shishir0x/GoogleUnlimited | Mobile and desktop | Mobile and desktop=1() |
@@ -577,4 +581,5 @@ This is deterministic evidence from repository name, description, language, and 
 | zenhosta/9drive | Applications and products, Infrastructure and operations | Applications and products=4(app:2,dashboard:2); Infrastructure and operations=2(proxy:2) |
 | ZingerLittleBee/Heeler | Mobile and desktop | Mobile and desktop=7(ios:3,desktop:2,swift:2) |
 | zobweyt/obsidian-charts | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
+| zubair-trabzada/geo-seo-claude | Skills and workflows, Data and research | Skills and workflows=3(skill:3); Data and research=2(search:2) |
 
