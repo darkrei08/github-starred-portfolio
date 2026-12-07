@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 560. Assigned to at least one list: 544. Needs review: 16.
+Snapshot repositories: 563. Assigned to at least one list: 547. Needs review: 16.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -29,7 +29,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 179.
+Repositories assigned to more than one list: 182.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -57,6 +57,7 @@ Repositories assigned to more than one list: 179.
 | bangtutorial/bang-motion | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research); Mobile and desktop=3(android); Security and privacy=3(security) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
+| billy-enrizky/openbrowser-ai | AI agents, Frameworks and libraries | AI agents=5(agent,llm); Frameworks and libraries=3(framework) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | blader/napkin | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BRF-Tech/filex | Applications and products, Infrastructure and operations, AI agents, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=3(docker,server); AI agents=2(mcp); Mobile and desktop=2(desktop) |
@@ -73,6 +74,7 @@ Repositories assigned to more than one list: 179.
 | ComposioHQ/awesome-claude-skills | Skills and workflows, Reference and curation | Skills and workflows=8(skill,workflow,automation); Reference and curation=7(awesome,list,resources) |
 | crafter-station/Muelle | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | crest-browser/Crest | Mobile and desktop, Security and privacy | Mobile and desktop=5(ios,swift); Security and privacy=3(privacy) |
+| croffasia/itsaplan | Applications and products, Reference and curation | Applications and products=2(product); Reference and curation=2(roadmap) |
 | D4Vinci/Scrapling | Frameworks and libraries, AI agents, Data and research, Skills and workflows | Frameworks and libraries=3(framework); AI agents=2(mcp); Data and research=2(data); Skills and workflows=2(automation) |
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
 | DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
@@ -154,6 +156,7 @@ Repositories assigned to more than one list: 179.
 | opencloud-eu/desktop | Applications and products, Mobile and desktop | Applications and products=4(application,desktop); Mobile and desktop=2(desktop) |
 | opendatalab/MinerU | AI agents, Data and research | AI agents=2(llm); Data and research=2(data) |
 | paulmrsn/google-takeout-image-parser | Applications and products, Data and research | Applications and products=2(utility); Data and research=2(data) |
+| Paving-Base/APK-Installer | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(application) |
 | pictaria-ai/pictaria-server | Infrastructure and operations, Reference and curation, Applications and products, Frameworks and libraries, Skills and workflows | Infrastructure and operations=3(docker,server); Reference and curation=3(collection); Applications and products=2(dashboard); Frameworks and libraries=2(library); Skills and workflows=2(automation) |
 | piuma/sigillum | Applications and products, Mobile and desktop | Applications and products=4(application,desktop); Mobile and desktop=2(desktop) |
 | plausible/analytics | Security and privacy, Applications and products, Data and research | Security and privacy=3(privacy); Applications and products=2(dashboard); Data and research=2(analytics) |
