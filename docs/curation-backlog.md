@@ -29,7 +29,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 182.
+Repositories assigned to more than one list: 184.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -45,7 +45,9 @@ Repositories assigned to more than one list: 182.
 | aldinokemal/go-whatsapp-web-multidevice | Messaging and communication, AI agents | Messaging and communication=3(whatsapp); AI agents=2(mcp) |
 | AlexsJones/llmfit | Skills and workflows, AI agents | Skills and workflows=3(skill); AI agents=2(llm) |
 | AminBlg/SimpleEnglish | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
+| andreabuttarelli/feega | Applications and products, Frameworks and libraries | Applications and products=2(app); Frameworks and libraries=2(plugin) |
 | andreapollastri/indiestats | Infrastructure and operations, Security and privacy, Data and research | Infrastructure and operations=3(infrastructure); Security and privacy=3(privacy); Data and research=2(analytics) |
+| aniketlab/DriverHub | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
 | anmolkapil/plexo | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | arabcoders/ytptube | Frameworks and libraries, Skills and workflows | Frameworks and libraries=2(library); Skills and workflows=2(automation) |
 | ArjunKheni/autonomous-software-agency | AI agents, Applications and products | AI agents=7(agent,llm,autonomous); Applications and products=6(app,dashboard,desktop) |
