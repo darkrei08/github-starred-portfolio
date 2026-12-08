@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 566 repositories; assigned: 550; needs review: 16.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 567 repositories; assigned: 551; needs review: 16.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 170 | 637 | agent (360), llm (112), mcp (90), assistant (30), copilot (22), autonomous (12), swarm (2) |
+| AI agents (ai-agents) | 171 | 644 | agent (363), llm (114), mcp (92), assistant (30), copilot (22), autonomous (12), swarm (2) |
 | Skills and workflows (skills-and-workflows) | 83 | 236 | skill (135), automation (54), prompt (18), workflow (18) |
 | Frameworks and libraries (frameworks-and-libraries) | 69 | 155 | framework (54), plugin (34), library (22), runtime (12), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 43 | 99 | search (28), data (26), knowledge (16), research (15), analytics (8), dataset (3) |
@@ -532,6 +532,7 @@ This is deterministic evidence from repository name, description, language, and 
 | traefik/mesh | Infrastructure and operations | Infrastructure and operations=1() |
 | traefik/traefik | Infrastructure and operations | Infrastructure and operations=7(docker:2,kubernetes:3,proxy:2) |
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp:2); Frameworks and libraries=2(runtime:2); Security and privacy=2(authentication:2) |
+| trailhq/Trail-Code | AI agents | AI agents=7(agent:3,mcp:2,llm:2) |
 | trungdq88/Awesome-Black-Friday-Cyber-Monday | Reference and curation | Reference and curation=3(awesome:3) |
 | trycompai/crm | Applications and products | Applications and products=1() |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research:3); Infrastructure and operations=2(docker:2) |
