@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 567. Assigned to at least one list: 551. Needs review: 16.
+Snapshot repositories: 569. Assigned to at least one list: 553. Needs review: 16.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -29,7 +29,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 188.
+Repositories assigned to more than one list: 189.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -95,6 +95,7 @@ Repositories assigned to more than one list: 188.
 | elementalsouls/Claude-BugHunter | Infrastructure and operations, Security and privacy, Skills and workflows, Applications and products | Infrastructure and operations=3(infrastructure); Security and privacy=3(security); Skills and workflows=3(skill); Applications and products=2(application) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent,mcp); Security and privacy=3(security) |
+| erkamyaman/sleepytoken | AI agents, Skills and workflows | AI agents=2(llm); Skills and workflows=2(automation) |
 | erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile,flutter); AI agents=3(agent); Skills and workflows=3(skill) |
 | evolution-foundation/evo-nexus | AI agents, Applications and products, Skills and workflows | AI agents=3(agent); Applications and products=2(dashboard); Skills and workflows=2(automation) |
 | Federicokalik/claude-skill-bulma | Frameworks and libraries, Skills and workflows | Frameworks and libraries=3(framework); Skills and workflows=3(skill) |

@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 567 repositories; assigned: 551; needs review: 16.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 569 repositories; assigned: 553; needs review: 16.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,8 +8,8 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 171 | 644 | agent (363), llm (114), mcp (92), assistant (30), copilot (22), autonomous (12), swarm (2) |
-| Skills and workflows (skills-and-workflows) | 83 | 236 | skill (135), automation (54), prompt (18), workflow (18) |
+| AI agents (ai-agents) | 172 | 646 | agent (363), llm (116), mcp (92), assistant (30), copilot (22), autonomous (12), swarm (2) |
+| Skills and workflows (skills-and-workflows) | 85 | 241 | skill (135), automation (56), workflow (21), prompt (18) |
 | Frameworks and libraries (frameworks-and-libraries) | 69 | 155 | framework (54), plugin (34), library (22), runtime (12), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 43 | 99 | search (28), data (26), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 89 | 223 | docker (86), kubernetes (33), cloudflare (22), proxy (22), infrastructure (21), server (13), terraform (3) |
@@ -168,6 +168,7 @@ This is deterministic evidence from repository name, description, language, and 
 | davebcn87/pi-autoresearch | AI agents | AI agents=2(autonomous:2) |
 | dbachelder/pi-btw | Skills and workflows | Skills and workflows=1() |
 | DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows | AI agents=3(agent:3); Skills and workflows=3(skill:3) |
+| debpalash/VoiceStudio | Skills and workflows | Skills and workflows=3(workflow:3) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search:2); Frameworks and libraries=2(plugin:2) |
 | degoog-org/official-extensions | Reference and curation | Reference and curation=1() |
 | deniscerri/ytdlnis | Mobile and desktop | Mobile and desktop=3(android:3) |
@@ -211,6 +212,7 @@ This is deterministic evidence from repository name, description, language, and 
 | erfjab/awesome-freedom | Reference and curation | Reference and curation=3(awesome:3) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1) |
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent:3,mcp:2); Security and privacy=3(security:3) |
+| erkamyaman/sleepytoken | AI agents, Skills and workflows | AI agents=2(llm:2); Skills and workflows=2(automation:2) |
 | erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile:3,flutter:2); AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | ErugoOSS/Erugo | Data and research | Data and research=2(data:2) |
 | ethanplusai/sellbird | AI agents | AI agents=5(agent:3,autonomous:2) |
