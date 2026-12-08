@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 563. Assigned to at least one list: 547. Needs review: 16.
+Snapshot repositories: 566. Assigned to at least one list: 550. Needs review: 16.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -29,7 +29,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 184.
+Repositories assigned to more than one list: 188.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -58,8 +58,9 @@ Repositories assigned to more than one list: 184.
 | ayghri/i-have-adhd | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(plugin) |
 | bangtutorial/bang-motion | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research); Mobile and desktop=3(android); Security and privacy=3(security) |
+| bartan34/yardmaster | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
-| billy-enrizky/openbrowser-ai | AI agents, Frameworks and libraries | AI agents=5(agent,llm); Frameworks and libraries=3(framework) |
+| billy-enrizky/openbrowser-ai | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,automation) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | blader/napkin | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BRF-Tech/filex | Applications and products, Infrastructure and operations, AI agents, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=3(docker,server); AI agents=2(mcp); Mobile and desktop=2(desktop) |
@@ -67,6 +68,7 @@ Repositories assigned to more than one list: 184.
 | Bruce-Hopkins/Leafi | AI agents, Skills and workflows | AI agents=1(); Skills and workflows=1() |
 | byGarcia/technitium-console | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
 | capcom6/android-sms-gateway | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
+| caronc/apprise-api | Frameworks and libraries, Infrastructure and operations | Frameworks and libraries=5(framework,library); Infrastructure and operations=3(docker,server) |
 | chatwoot/chatwoot | Messaging and communication, Applications and products, Infrastructure and operations | Messaging and communication=3(whatsapp); Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
 | cloudflare/computer | AI agents, Infrastructure and operations | AI agents=3(agent); Infrastructure and operations=2(cloudflare) |
 | cloudflare/security-audit-skill | AI agents, Security and privacy, Skills and workflows, Infrastructure and operations | AI agents=3(agent); Security and privacy=3(security); Skills and workflows=3(skill); Infrastructure and operations=2(cloudflare) |
@@ -145,6 +147,7 @@ Repositories assigned to more than one list: 184.
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security,firewall); AI agents=5(agent,copilot) |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app,cli); Frameworks and libraries=3(sdk); Data and research=2(search) |
 | mvanhorn/last30days-skill | Skills and workflows, Data and research, AI agents | Skills and workflows=5(skill,automation); Data and research=4(data,search); AI agents=3(agent) |
+| mxhm11cr/WSM | Applications and products, Frameworks and libraries, Mobile and desktop | Applications and products=4(app,desktop); Frameworks and libraries=2(runtime); Mobile and desktop=2(desktop) |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow,automation); Frameworks and libraries=3(framework) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application,desktop); AI agents=2(llm); Data and research=2(knowledge); Mobile and desktop=2(desktop) |
 | neosubhamoy/neodlp | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
@@ -210,6 +213,7 @@ Repositories assigned to more than one list: 184.
 | wasabeef/awesome-android-ui | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | wazuh/wazuh | Security and privacy, Skills and workflows | Security and privacy=3(security); Skills and workflows=2(automation) |
 | westpoint-io/mimik | Applications and products, Security and privacy, Skills and workflows, Mobile and desktop | Applications and products=4(app,desktop); Security and privacy=3(privacy); Skills and workflows=3(workflow); Mobile and desktop=2(desktop) |
+| wynter-yaxley/atrium-desktop | Applications and products, Mobile and desktop | Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | y0sif/whisrs | AI agents, Applications and products, Mobile and desktop | AI agents=2(llm); Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | yashoncode/meetube | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
 | yvgude/lean-ctx | AI agents, Data and research | AI agents=6(mcp,llm,copilot); Data and research=4(data,knowledge) |
