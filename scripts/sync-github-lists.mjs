@@ -161,7 +161,15 @@ async function loadListItems(listId) {
 async function repositoryId(fullName) {
   const [owner, name] = fullName.split('/');
   if (!owner || !name) return null;
-  const data = await graphql('query($owner:String!,$name:String!){ repository(owner:$owner,name:$name){ id nameWithOwner } }', { owner, name });
+  let data;
+  try {
+    data = await graphql('query($owner:String!,$name:String!){ repository(owner:$owner,name:$name){ id nameWithOwner } }', { owner, name });
+  } catch (error) {
+    // GitHub answers NOT_FOUND for a deleted or renamed repository. The callers already
+    // report a null id as a missing origin, so it must not abort the whole reconciliation.
+    if (/Could not resolve to a Repo/i.test(error?.message ?? '')) return null;
+    throw error;
+  }
   const repository = data.repository;
   if (!repository?.id || repositoryKey(repository.nameWithOwner) !== repositoryKey(fullName)) return null;
   return repository.id;
