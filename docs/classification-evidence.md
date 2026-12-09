@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 569 repositories; assigned: 553; needs review: 16.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 571 repositories; assigned: 553; needs review: 18.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
