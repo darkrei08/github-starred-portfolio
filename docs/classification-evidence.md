@@ -10,14 +10,14 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 172 | 646 | agent (363), llm (116), mcp (92), assistant (30), copilot (22), autonomous (12), swarm (2) |
 | Skills and workflows (skills-and-workflows) | 85 | 241 | skill (135), automation (56), workflow (21), prompt (18) |
-| Frameworks and libraries (frameworks-and-libraries) | 69 | 155 | framework (54), plugin (34), library (22), runtime (12), sdk (12), toolkit (6), package (2) |
+| Frameworks and libraries (frameworks-and-libraries) | 68 | 153 | framework (54), plugin (34), library (22), sdk (12), runtime (10), toolkit (6), package (2) |
 | Data and research (data-and-research) | 43 | 99 | search (28), data (26), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 93 | 242 | docker (90), kubernetes (39), infrastructure (27), cloudflare (22), proxy (22), server (13), terraform (6) |
 | Security and privacy (security-and-privacy) | 47 | 151 | security (69), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 35 | 138 | awesome (57), list (34), collection (27), resources (12), catalog (3), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 134 | 287 | app (102), desktop (52), dashboard (40), application (30), cli (8), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 115 | 410 | android (132), ios (117), desktop (54), mobile (39), swift (38), flutter (18) |
+| Applications and products (applications-and-products) | 133 | 283 | app (100), desktop (50), dashboard (40), application (30), cli (8), product (6), utility (6) |
+| Mobile and desktop (mobile-and-desktop) | 115 | 413 | android (132), ios (120), desktop (54), mobile (39), swift (38), flutter (18) |
 
 ## List order
 
@@ -397,7 +397,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Musixal/HAProxy | Infrastructure and operations | Infrastructure and operations=1() |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app:2,cli:1); Frameworks and libraries=3(sdk:3); Data and research=2(search:2) |
 | mvanhorn/last30days-skill | Skills and workflows, Data and research, AI agents | Skills and workflows=5(skill:3,automation:2); Data and research=4(data:2,search:2); AI agents=3(agent:3) |
-| mxhm11cr/WSM | Applications and products, Frameworks and libraries, Mobile and desktop | Applications and products=4(app:2,desktop:2); Frameworks and libraries=2(runtime:2); Mobile and desktop=2(desktop:2) |
+| mxhm11cr/WSM | Mobile and desktop | Mobile and desktop=5(ios:3,desktop:2) |
 | myat-kyaw-thu/laravel-api-visibility | Frameworks and libraries | Frameworks and libraries=1() |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow:3,automation:2); Frameworks and libraries=3(framework:3) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application:2,desktop:2); AI agents=2(llm:2); Data and research=2(knowledge:2); Mobile and desktop=2(desktop:2) |
