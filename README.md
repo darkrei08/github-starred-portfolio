@@ -11,6 +11,12 @@ An evidence-led GitHub Actions toolkit that turns a starred-repository list into
 | Distribution | native GitHub lists |
 | License | MIT, release `v0.2.2` |
 
+## Architecture
+
+![github-starred-portfolio architecture: GitHub account stars through the refresh pipeline to the snapshot, classifier with human overrides, generated catalog, and native GitHub lists](docs/archify/github-starred-portfolio.svg)
+
+The refresh is reproducible locally and hourly in GitHub Actions; classification is evidence + human overrides, and `--apply` only runs after the JSON plan is reviewed.
+
 ## Quick path
 
 Refresh requires an authenticated GitHub user/account token. The published repository runs the same refresh hourly through [refresh-starred.yml](.github/workflows/refresh-starred.yml) when `STARRED_REPOS_TOKEN` is configured. `GITHUB_TOKEN` cannot replace it because the workflow reads the account owner's stars and native lists.
