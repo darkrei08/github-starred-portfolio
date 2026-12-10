@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 571. Assigned to at least one list: 553. Needs review: 18.
+Snapshot repositories: 578. Assigned to at least one list: 558. Needs review: 20.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -15,6 +15,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | changesets/bot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| ChristianLempa/dotfiles-win | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | emdash-cms/emdash | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | fccview/fccview-degoog-extensions | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -26,6 +27,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | omacom/omarchy | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| realworldtec/Aoostar-WTR | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | storybookjs/storybook | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | upptime/upptime | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 

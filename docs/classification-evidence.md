@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 571 repositories; assigned: 553; needs review: 18.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 578 repositories; assigned: 558; needs review: 20.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -12,12 +12,12 @@ This is deterministic evidence from repository name, description, language, and 
 | Skills and workflows (skills-and-workflows) | 85 | 241 | skill (135), automation (56), workflow (21), prompt (18) |
 | Frameworks and libraries (frameworks-and-libraries) | 69 | 155 | framework (54), plugin (34), library (22), runtime (12), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 43 | 99 | search (28), data (26), knowledge (16), research (15), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 89 | 223 | docker (86), kubernetes (33), cloudflare (22), proxy (22), infrastructure (21), server (13), terraform (3) |
+| Infrastructure and operations (infrastructure-and-operations) | 93 | 242 | docker (90), kubernetes (39), infrastructure (27), cloudflare (22), proxy (22), server (13), terraform (6) |
 | Security and privacy (security-and-privacy) | 47 | 151 | security (69), privacy (51), authentication (8), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 35 | 138 | awesome (57), list (34), collection (27), resources (12), catalog (3), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 17 | 67 | whatsapp (33), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
 | Applications and products (applications-and-products) | 134 | 287 | app (102), desktop (52), dashboard (40), application (30), cli (8), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 114 | 407 | android (129), ios (117), desktop (54), mobile (39), swift (38), flutter (18) |
+| Mobile and desktop (mobile-and-desktop) | 115 | 410 | android (132), ios (117), desktop (54), mobile (39), swift (38), flutter (18) |
 
 ## List order
 
@@ -130,10 +130,13 @@ This is deterministic evidence from repository name, description, language, and 
 | cheaper-inference/OmniRoute | AI agents | AI agents=6(mcp:2,llm:2,copilot:2) |
 | ChiefGyk3D/department-of-internal-arguments | AI agents | AI agents=5(agent:3,copilot:2) |
 | chr0nzz/traefik-manager | Infrastructure and operations | Infrastructure and operations=4(docker:2,proxy:2) |
+| ChristianLempa/boilerplates | Infrastructure and operations | Infrastructure and operations=11(docker:2,kubernetes:3,terraform:3,infrastructure:3) |
 | ChristianLempa/boilerplates-library | Infrastructure and operations | Infrastructure and operations=11(docker:2,kubernetes:3,terraform:3,infrastructure:3) |
 | ChristianLempa/cheat-sheets | Data and research | Data and research=2(knowledge:2) |
 | ChristianLempa/dotfiles | Infrastructure and operations | Infrastructure and operations=1() |
+| ChristianLempa/homelab | Infrastructure and operations | Infrastructure and operations=3(infrastructure:3) |
 | ChristianLempa/obsidian-pi | AI agents | AI agents=1() |
+| ChristianLempa/proxmox-qdevice | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | ChristianLempa/voicebox | Applications and products | Applications and products=1() |
 | ChrisTitusTech/titstack | Skills and workflows | Skills and workflows=1() |
 | ChromeDevTools/chrome-devtools-mcp | AI agents | AI agents=2(mcp:2) |
@@ -449,6 +452,7 @@ This is deterministic evidence from repository name, description, language, and 
 | plausible/analytics | Security and privacy, Applications and products, Data and research | Security and privacy=3(privacy:3); Applications and products=2(dashboard:2); Data and research=2(analytics:2) |
 | pocketbase/pocketbase | Security and privacy | Security and privacy=2(authentication:2) |
 | postmill-ai/postmill-app | Applications and products, Skills and workflows | Applications and products=2(app:2); Skills and workflows=2(automation:2) |
+| project-zot/zot | Infrastructure and operations | Infrastructure and operations=3(kubernetes:3) |
 | public-apis/public-apis | Reference and curation, Data and research | Reference and curation=4(list:2,resources:2); Data and research=3(dataset:3) |
 | QL-Win/QuickLook | Mobile and desktop | Mobile and desktop=1() |
 | QwikDev/qwik | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
@@ -525,6 +529,7 @@ This is deterministic evidence from repository name, description, language, and 
 | theoden8/webspace_app | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | thesysdev/openui | AI agents | AI agents=5(agent:3,llm:2) |
 | thoughtfulllc/careerbot | AI agents, Applications and products | AI agents=1(); Applications and products=1() |
+| thtbee/nectarlink | Mobile and desktop | Mobile and desktop=3(android:3) |
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome:3,list:2); Mobile and desktop=3(android:3) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome:3,list:2); Mobile and desktop=3(android:3) |
 | tinyhumansai/openhuman | AI agents | AI agents=10(agent:3,assistant:3,mcp:2,llm:2) |
