@@ -102,7 +102,7 @@ Repositories assigned to more than one list: 196.
 | croffasia/itsaplan | Applications and products, Reference and curation | Applications and products=2(product); Reference and curation=2(roadmap) |
 | D4Vinci/Scrapling | Frameworks and libraries, AI agents, Data and research, Skills and workflows | Frameworks and libraries=3(framework); AI agents=2(mcp); Data and research=2(data); Skills and workflows=2(automation) |
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
-| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
+| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(library) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp); AI agents=2(mcp); Skills and workflows=2(automation) |

@@ -10,7 +10,7 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 177 | 656 | agent (363), llm (126), mcp (92), assistant (30), copilot (22), autonomous (12), swarm (2) |
 | Skills and workflows (skills-and-workflows) | 91 | 259 | skill (135), automation (64), workflow (27), prompt (22) |
-| Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (16), sdk (12), toolkit (8), package (2) |
+| Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (16), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 48 | 108 | search (32), data (30), knowledge (16), research (15), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 97 | 251 | docker (94), kubernetes (39), infrastructure (30), cloudflare (22), proxy (22), server (13), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 49 | 159 | security (75), privacy (51), authentication (10), vpn (8), crowdsec (6), firewall (6) |
@@ -174,7 +174,7 @@ This is deterministic evidence from repository name, description, language, and 
 | datalab-to/marker | AI agents | AI agents=2(llm:2) |
 | davebcn87/pi-autoresearch | AI agents | AI agents=2(autonomous:2) |
 | dbachelder/pi-btw | Skills and workflows | Skills and workflows=1() |
-| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows | AI agents=3(agent:3); Skills and workflows=3(skill:3) |
+| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent:3); Skills and workflows=3(skill:3); Frameworks and libraries=2(library:2) |
 | debpalash/VoiceStudio | Skills and workflows | Skills and workflows=3(workflow:3) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search:2); Frameworks and libraries=2(plugin:2) |
 | degoog-org/official-extensions | Reference and curation | Reference and curation=1() |
@@ -598,7 +598,7 @@ This is deterministic evidence from repository name, description, language, and 
 | winboat-org/winboat | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | wynter-yaxley/atrium-desktop | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | x18n-dev/x18n | AI agents | AI agents=2(mcp:2) |
-| XicuM/smart-git | AI agents | AI agents=3(agent:3) |
+| XicuM/herdr-smart-git | AI agents | AI agents=3(agent:3) |
 | xiwcx/obsidian-bases-kanban | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
 | xtool-org/xtool | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
 | xxxily/h5player | Applications and products | Applications and products=1() |
