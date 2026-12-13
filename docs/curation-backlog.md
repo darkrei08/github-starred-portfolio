@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 616. Assigned to at least one list: 579. Needs review: 37.
+Snapshot repositories: 626. Assigned to at least one list: 587. Needs review: 39.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -14,6 +14,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | 567-labs/instructor | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | alecvs3/MossDL | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| antirez/macchinazero | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | changesets/bot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | ChristianLempa/dotfiles-win | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -35,6 +36,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | Moonhalf383/pi-taskbus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | NdoleStudio/httpsms-node | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| Niko1221/Strata | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | ocrmypdf/OCRmyPDF | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | omacom/omarchy | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | pyannote/pyannote-audio | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -50,7 +52,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 196.
+Repositories assigned to more than one list: 200.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -72,6 +74,7 @@ Repositories assigned to more than one list: 196.
 | anmolkapil/plexo | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | arabcoders/ytptube | Frameworks and libraries, Skills and workflows | Frameworks and libraries=2(library); Skills and workflows=2(automation) |
 | ArjunKheni/autonomous-software-agency | AI agents, Applications and products | AI agents=7(agent,llm,autonomous); Applications and products=6(app,dashboard,desktop) |
+| ArnasDon/wacrm | Messaging and communication, AI agents | Messaging and communication=3(whatsapp); AI agents=2(mcp) |
 | asgeirtj/system_prompts_leaks | AI agents, Skills and workflows | AI agents=2(llm); Skills and workflows=2(prompt) |
 | Asymptote-Labs/agent-beacon | AI agents, Mobile and desktop, Security and privacy, Data and research | AI agents=3(agent); Mobile and desktop=3(mobile); Security and privacy=3(security); Data and research=2(knowledge) |
 | authelia/authelia | Infrastructure and operations, Security and privacy | Infrastructure and operations=5(docker,kubernetes); Security and privacy=5(security,authentication) |
@@ -82,6 +85,7 @@ Repositories assigned to more than one list: 196.
 | bartan34/yardmaster | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
 | billy-enrizky/openbrowser-ai | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,automation) |
+| blackpaw-studio/appwright | AI agents, Mobile and desktop | AI agents=3(agent); Mobile and desktop=2(swift) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | blader/napkin | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | BRF-Tech/filex | Applications and products, Infrastructure and operations, AI agents, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=3(docker,server); AI agents=2(mcp); Mobile and desktop=2(desktop) |
@@ -129,6 +133,7 @@ Repositories assigned to more than one list: 196.
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(toolkit) |
 | gitroomhq/postiz-app | Applications and products, AI agents | Applications and products=3(app,cli); AI agents=2(mcp) |
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security); Frameworks and libraries=2(library) |
+| goauthentik/authentik | Infrastructure and operations, Security and privacy | Infrastructure and operations=6(kubernetes,server,proxy); Security and privacy=5(security,authentication) |
 | google-labs-code/stitch-skills | AI agents, Skills and workflows | AI agents=5(agent,mcp); Skills and workflows=3(skill) |
 | google/langextract | AI agents, Data and research, Frameworks and libraries | AI agents=2(llm); Data and research=2(data); Frameworks and libraries=2(library) |
 | Graphify-Labs/graphify | AI agents, Data and research, Skills and workflows | AI agents=4(mcp,llm); Data and research=4(search,knowledge); Skills and workflows=3(skill) |
@@ -225,6 +230,7 @@ Repositories assigned to more than one list: 196.
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp); Frameworks and libraries=2(runtime); Security and privacy=2(authentication) |
+| transmute-app/transmute | Applications and products, Infrastructure and operations | Applications and products=2(app); Infrastructure and operations=2(docker) |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research); Infrastructure and operations=2(docker) |
 | tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
 | tuxevil/tuxevil-rotator | AI agents, Infrastructure and operations, Skills and workflows | AI agents=3(agent); Infrastructure and operations=2(proxy); Skills and workflows=2(prompt) |
