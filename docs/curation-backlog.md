@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 626. Assigned to at least one list: 587. Needs review: 39.
+Snapshot repositories: 630. Assigned to at least one list: 591. Needs review: 39.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -52,7 +52,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 200.
+Repositories assigned to more than one list: 203.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -65,6 +65,7 @@ Repositories assigned to more than one list: 200.
 | AgriciDaniel/claude-blog | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(plugin) |
 | AgriciDaniel/claude-seo | Skills and workflows, AI agents | Skills and workflows=5(skill,automation); AI agents=3(agent) |
 | aistuartai/Googich_takeaway | Applications and products, Frameworks and libraries, Infrastructure and operations | Applications and products=2(app); Frameworks and libraries=2(library); Infrastructure and operations=2(docker) |
+| alchaincyf/darwin-skill | AI agents, Skills and workflows | AI agents=7(agent,llm,autonomous); Skills and workflows=5(skill,prompt) |
 | aldinokemal/go-whatsapp-web-multidevice | Messaging and communication, AI agents | Messaging and communication=3(whatsapp); AI agents=2(mcp) |
 | AlexsJones/llmfit | Skills and workflows, AI agents | Skills and workflows=3(skill); AI agents=2(llm) |
 | AminBlg/SimpleEnglish | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
@@ -101,6 +102,7 @@ Repositories assigned to more than one list: 200.
 | Coffey-Labs/ihasmail | Security and privacy, Infrastructure and operations | Security and privacy=3(privacy); Infrastructure and operations=2(docker) |
 | community-scripts/ProxmoxVE | AI agents, Security and privacy, Infrastructure and operations, Skills and workflows | AI agents=3(assistant); Security and privacy=3(security); Infrastructure and operations=2(docker); Skills and workflows=2(automation) |
 | ComposioHQ/awesome-claude-skills | Skills and workflows, Reference and curation | Skills and workflows=8(skill,workflow,automation); Reference and curation=7(awesome,list,resources) |
+| ConardLi/garden-skills | AI agents, Reference and curation, Data and research | AI agents=3(agent); Reference and curation=3(collection); Data and research=2(knowledge) |
 | crafter-station/Muelle | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | crest-browser/Crest | Mobile and desktop, Security and privacy | Mobile and desktop=5(ios,swift); Security and privacy=3(privacy) |
 | croffasia/itsaplan | Applications and products, Reference and curation | Applications and products=2(product); Reference and curation=2(roadmap) |
@@ -201,6 +203,7 @@ Repositories assigned to more than one list: 200.
 | RapidAI/RapidOCR | Reference and curation, Frameworks and libraries | Reference and curation=3(awesome); Frameworks and libraries=2(runtime) |
 | Regncreative/PulseDiagnostics | Applications and products, Mobile and desktop | Applications and products=4(application,desktop); Mobile and desktop=4(desktop,flutter) |
 | rgcsekaraa/brows3 | Applications and products, Infrastructure and operations, Mobile and desktop | Applications and products=4(app,desktop); Infrastructure and operations=2(cloudflare); Mobile and desktop=2(desktop) |
+| RinDig/icm-architect | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | rmyndharis/OpenWA | Messaging and communication, Skills and workflows | Messaging and communication=3(whatsapp); Skills and workflows=2(automation) |
 | rohitg00/agentmemory | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(plugin) |
 | router-for-me/Cli-Proxy-API-Management-Center | Frameworks and libraries, Infrastructure and operations | Frameworks and libraries=2(runtime); Infrastructure and operations=2(proxy) |
