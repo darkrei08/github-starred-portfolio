@@ -165,6 +165,7 @@ This is deterministic evidence from repository name, description, language, and 
 | ComposioHQ/awesome-claude-skills | Skills and workflows, Reference and curation | Skills and workflows=8(skill:3,workflow:3,automation:2); Reference and curation=7(awesome:3,list:2,resources:2) |
 | ConardLi/garden-skills | AI agents, Reference and curation, Data and research | AI agents=3(agent:3); Reference and curation=3(collection:3); Data and research=2(knowledge:2) |
 | congzhangzh/zfs-on-debian | Infrastructure and operations | Infrastructure and operations=1() |
+| coworkinc/mailflare | Infrastructure and operations | Infrastructure and operations=2(cloudflare:2) |
 | crafter-station/Muelle | Applications and products, Mobile and desktop | Applications and products=4(app:2,desktop:2); Mobile and desktop=2(desktop:2) |
 | crest-browser/Crest | Mobile and desktop, Security and privacy | Mobile and desktop=5(ios:3,swift:2); Security and privacy=3(privacy:3) |
 | crmne/zapfast | Messaging and communication | Messaging and communication=9(whatsapp:3,messaging:3,zapfast:3) |
@@ -294,7 +295,6 @@ This is deterministic evidence from repository name, description, language, and 
 | heydamir/unslop | Skills and workflows | Skills and workflows=3(skill:3) |
 | heygen-com/hyperframes | AI agents | AI agents=5(agent:3,mcp:2) |
 | hhftechnology/middleware-manager | Reference and curation | Reference and curation=2(resources:2) |
-| hieunc229/mailflare | Infrastructure and operations | Infrastructure and operations=2(cloudflare:2) |
 | HKUDS/CLI-Anything | AI agents | AI agents=3(agent:3) |
 | HKUDS/RAG-Anything | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
 | HolyHobo-chan/MeshRemote | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
