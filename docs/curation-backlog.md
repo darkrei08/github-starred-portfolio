@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 637. Assigned to at least one list: 596. Needs review: 41.
+Snapshot repositories: 638. Assigned to at least one list: 596. Needs review: 42.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -29,6 +29,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | ggml-org/whisper.cpp | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| Jackpison/RcloneExplorer | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | jetkvm/kvm | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | m-bain/whisperX | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | MatthiasValvekens/pyHanko | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
