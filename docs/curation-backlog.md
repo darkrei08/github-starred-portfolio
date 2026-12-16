@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 630. Assigned to at least one list: 591. Needs review: 39.
+Snapshot repositories: 637. Assigned to at least one list: 596. Needs review: 41.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -16,6 +16,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | antirez/macchinazero | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| bishalr0y/pi-leftovers | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | changesets/bot | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | ChristianLempa/dotfiles-win | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | datalab-to/surya | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -40,6 +41,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | ocrmypdf/OCRmyPDF | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | omacom/omarchy | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | pyannote/pyannote-audio | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| Ray-lea/Argus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | realworldtec/Aoostar-WTR | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | restic/restic | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | run-llama/liteparse | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -52,7 +54,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 203.
+Repositories assigned to more than one list: 207.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -132,6 +134,7 @@ Repositories assigned to more than one list: 203.
 | framix-team/skill-email-html-mjml | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
 | freelensapp/freelens | Infrastructure and operations, Applications and products | Infrastructure and operations=3(kubernetes); Applications and products=2(dashboard) |
 | Gathin23/cleanyourtv | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
+| gelenmedya/rustyfiles | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(toolkit) |
 | gitroomhq/postiz-app | Applications and products, AI agents | Applications and products=3(app,cli); AI agents=2(mcp) |
 | go-acme/lego | Security and privacy, Frameworks and libraries | Security and privacy=3(security); Frameworks and libraries=2(library) |
@@ -163,6 +166,8 @@ Repositories assigned to more than one list: 203.
 | LemonFace0309/charles-skills | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | leonardo-mais/Spark | Frameworks and libraries, Skills and workflows | Frameworks and libraries=1(); Skills and workflows=1() |
 | Leonxlnx/taste-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
+| Leonxlnx/unlazy | Skills and workflows, Data and research | Skills and workflows=5(skill,prompt); Data and research=3(research) |
+| LewisOrton/tailremote | Applications and products, Mobile and desktop | Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | lfnovo/open-notebook | AI agents, Applications and products | AI agents=3(assistant); Applications and products=2(app) |
 | libimobiledevice/libimobiledevice | Mobile and desktop, Frameworks and libraries | Mobile and desktop=3(ios); Frameworks and libraries=2(library) |
 | lordnordic-debug/StradaOS | Applications and products, Mobile and desktop, Skills and workflows | Applications and products=4(application,app); Mobile and desktop=3(android); Skills and workflows=2(automation) |
@@ -232,6 +237,7 @@ Repositories assigned to more than one list: 203.
 | thoughtfulllc/careerbot | AI agents, Applications and products | AI agents=1(); Applications and products=1() |
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
+| TraceApps/fathom | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=4(desktop,flutter) |
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp); Frameworks and libraries=2(runtime); Security and privacy=2(authentication) |
 | transmute-app/transmute | Applications and products, Infrastructure and operations | Applications and products=2(app); Infrastructure and operations=2(docker) |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research); Infrastructure and operations=2(docker) |
