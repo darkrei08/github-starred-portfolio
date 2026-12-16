@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 638 repositories; assigned: 596; needs review: 42.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 638 repositories; assigned: 595; needs review: 43.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -16,8 +16,8 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 52 | 172 | security (81), privacy (54), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 39 | 154 | awesome (66), list (34), collection (30), resources (14), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 18 | 70 | whatsapp (36), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 137 | 295 | app (106), desktop (56), dashboard (40), application (30), cli (8), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 120 | 438 | android (135), ios (123), desktop (62), mobile (42), swift (42), flutter (22) |
+| Applications and products (applications-and-products) | 136 | 293 | app (106), desktop (56), dashboard (38), application (30), cli (8), product (6), utility (6) |
+| Mobile and desktop (mobile-and-desktop) | 119 | 435 | android (135), ios (123), desktop (62), swift (42), mobile (39), flutter (22) |
 
 ## List order
 
@@ -303,7 +303,6 @@ This is deterministic evidence from repository name, description, language, and 
 | hritwikjohri/Void-for-jellyfin | Mobile and desktop | Mobile and desktop=1() |
 | hrz6976/cpa-plugin-opencode-go-pool | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
 | hypit-ai/hypit | Skills and workflows | Skills and workflows=5(workflow:3,automation:2) |
-| IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile:3); Applications and products=2(dashboard:2) |
 | IcelandicIcecream/aphex | Frameworks and libraries | Frameworks and libraries=4(framework:3,package:1) |
 | icereed/paperless-gpt | AI agents | AI agents=2(llm:2) |
 | IgorWarzocha/howaboua-agent-stuff | AI agents | AI agents=3(agent:3) |

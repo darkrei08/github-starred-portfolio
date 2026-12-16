@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 638. Assigned to at least one list: 596. Needs review: 42.
+Snapshot repositories: 638. Assigned to at least one list: 595. Needs review: 43.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -28,6 +28,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | flobernd/paperless-paddleocr | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | ggml-org/whisper.cpp | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| IAI-00-IAI/gentle-companion | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Frameworks and libraries (1: package) | package@topics |
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Jackpison/RcloneExplorer | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | jetkvm/kvm | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -55,7 +56,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 207.
+Repositories assigned to more than one list: 206.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -147,7 +148,6 @@ Repositories assigned to more than one list: 207.
 | herdrdev/herdr | AI agents, Frameworks and libraries | AI agents=3(agent); Frameworks and libraries=2(runtime) |
 | herdrdev/herdr-app | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android); Infrastructure and operations=2(docker) |
-| IAI-00-IAI/gentle-companion | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile); Applications and products=2(dashboard) |
 | Infisical/infisical | Infrastructure and operations, Security and privacy | Infrastructure and operations=3(kubernetes); Security and privacy=3(security) |
 | iOfficeAI/AionUi | AI agents, Applications and products | AI agents=5(agent,llm); Applications and products=3(app,cli) |
 | Jakeschincariol/instagram-agent-skill | AI agents, Data and research, Skills and workflows | AI agents=3(agent); Data and research=3(research); Skills and workflows=3(skill) |
