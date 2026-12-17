@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 640 repositories; assigned: 596; needs review: 44.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 641 repositories; assigned: 597; needs review: 44.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -10,7 +10,7 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 184 | 686 | agent (381), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 94 | 272 | skill (144), automation (64), workflow (27), prompt (26) |
-| Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (16), sdk (12), toolkit (8), package (2) |
+| Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 50 | 113 | search (32), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 100 | 264 | docker (96), kubernetes (45), infrastructure (30), cloudflare (24), proxy (24), server (14), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 52 | 172 | security (81), privacy (54), authentication (14), vpn (8), crowdsec (6), firewall (6) |
@@ -503,6 +503,7 @@ This is deterministic evidence from repository name, description, language, and 
 | router-for-me/CLIProxyAPI | AI agents | AI agents=1() |
 | router-for-me/cpa-plugin-jshandler | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
 | router-for-me/EasyCLIProxyAPI | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
+| router-for-me/Home-Management-Center | Frameworks and libraries | Frameworks and libraries=2(runtime:2) |
 | router-for-me/pi-cliproxyapi-provider | AI agents | AI agents=1() |
 | RoutineMiku/apkstart | Mobile and desktop | Mobile and desktop=3(android:3) |
 | rtk-ai/rtk | AI agents, Infrastructure and operations | AI agents=2(llm:2); Infrastructure and operations=2(proxy:2) |
