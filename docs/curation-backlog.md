@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 638. Assigned to at least one list: 595. Needs review: 43.
+Snapshot repositories: 640. Assigned to at least one list: 596. Needs review: 44.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -46,6 +46,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | Ray-lea/Argus | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | realworldtec/Aoostar-WTR | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | restic/restic | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| router-for-me/CLIProxyAPIHome | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | run-llama/liteparse | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | storybookjs/storybook | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | SYSTRAN/faster-whisper | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |

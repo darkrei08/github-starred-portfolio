@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 638 repositories; assigned: 595; needs review: 43.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 640 repositories; assigned: 596; needs review: 44.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -12,7 +12,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Skills and workflows (skills-and-workflows) | 94 | 272 | skill (144), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (16), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 50 | 113 | search (32), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 99 | 259 | docker (96), kubernetes (42), infrastructure (30), proxy (24), cloudflare (22), server (14), terraform (6), deploy (2) |
+| Infrastructure and operations (infrastructure-and-operations) | 100 | 264 | docker (96), kubernetes (45), infrastructure (30), cloudflare (24), proxy (24), server (14), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 52 | 172 | security (81), privacy (54), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 39 | 154 | awesome (66), list (34), collection (30), resources (14), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 18 | 70 | whatsapp (36), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
@@ -478,6 +478,7 @@ This is deterministic evidence from repository name, description, language, and 
 | pocket-id/pocket-id | Security and privacy | Security and privacy=5(security:3,authentication:2) |
 | pocketbase/pocketbase | Security and privacy | Security and privacy=2(authentication:2) |
 | postmill-ai/postmill-app | Applications and products, Skills and workflows | Applications and products=2(app:2); Skills and workflows=2(automation:2) |
+| prateekjaindev/homelab | Infrastructure and operations | Infrastructure and operations=5(kubernetes:3,cloudflare:2) |
 | project-zot/zot | Infrastructure and operations | Infrastructure and operations=3(kubernetes:3) |
 | public-apis/public-apis | Reference and curation, Data and research | Reference and curation=4(list:2,resources:2); Data and research=3(dataset:3) |
 | qdrant/qdrant | Data and research | Data and research=2(search:2) |
