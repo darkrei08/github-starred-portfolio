@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 642. Assigned to at least one list: 598. Needs review: 44.
+Snapshot repositories: 644. Assigned to at least one list: 600. Needs review: 44.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -57,7 +57,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 206.
+Repositories assigned to more than one list: 207.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -205,6 +205,7 @@ Repositories assigned to more than one list: 206.
 | pictaria-ai/pictaria-server | Infrastructure and operations, Reference and curation, Applications and products, Frameworks and libraries, Skills and workflows | Infrastructure and operations=3(docker,server); Reference and curation=3(collection); Applications and products=2(dashboard); Frameworks and libraries=2(library); Skills and workflows=2(automation) |
 | piuma/sigillum | Applications and products, Mobile and desktop | Applications and products=4(application,desktop); Mobile and desktop=2(desktop) |
 | plausible/analytics | Security and privacy, Applications and products, Data and research | Security and privacy=3(privacy); Applications and products=2(dashboard); Data and research=2(analytics) |
+| Portabase/agent | AI agents, Infrastructure and operations | AI agents=3(agent); Infrastructure and operations=3(docker,server) |
 | postmill-ai/postmill-app | Applications and products, Skills and workflows | Applications and products=2(app); Skills and workflows=2(automation) |
 | public-apis/public-apis | Reference and curation, Data and research | Reference and curation=4(list,resources); Data and research=3(dataset) |
 | RapidAI/RapidOCR | Reference and curation, Frameworks and libraries | Reference and curation=3(awesome); Frameworks and libraries=2(runtime) |
