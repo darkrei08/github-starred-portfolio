@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 641. Assigned to at least one list: 597. Needs review: 44.
+Snapshot repositories: 642. Assigned to at least one list: 598. Needs review: 44.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -176,7 +176,7 @@ Repositories assigned to more than one list: 206.
 | lucaperl/paperless-local-ai | AI agents, Infrastructure and operations, Skills and workflows | AI agents=2(llm); Infrastructure and operations=2(docker); Skills and workflows=2(automation) |
 | lucasastorian/llmwiki | AI agents, Data and research | AI agents=4(mcp,llm); Data and research=2(knowledge) |
 | MacRimi/ProxMenux | Applications and products, Frameworks and libraries | Applications and products=2(dashboard); Frameworks and libraries=2(toolkit) |
-| man15h/tellyscope | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
+| man15h/tellyscope | Mobile and desktop, Security and privacy, Applications and products | Mobile and desktop=3(android); Security and privacy=3(privacy); Applications and products=2(app) |
 | Mark02-2012/MaxMusic | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | Mark02-2012/MaxTube | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
 | micio86dev/jobshell | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |

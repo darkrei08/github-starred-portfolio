@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 641 repositories; assigned: 597; needs review: 44.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 642 repositories; assigned: 598; needs review: 44.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 184 | 686 | agent (381), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 185 | 689 | agent (384), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 94 | 272 | skill (144), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 50 | 113 | search (32), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
@@ -16,7 +16,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 52 | 172 | security (81), privacy (54), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 39 | 154 | awesome (66), list (34), collection (30), resources (14), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 18 | 70 | whatsapp (36), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 136 | 293 | app (106), desktop (56), dashboard (38), application (30), cli (8), product (6), utility (6) |
+| Applications and products (applications-and-products) | 137 | 295 | app (108), desktop (56), dashboard (38), application (30), cli (8), product (6), utility (6) |
 | Mobile and desktop (mobile-and-desktop) | 119 | 435 | android (135), ios (123), desktop (62), swift (42), mobile (39), flutter (22) |
 
 ## List order
@@ -368,7 +368,7 @@ This is deterministic evidence from repository name, description, language, and 
 | luizbizzio/local-https | Skills and workflows | Skills and workflows=2(automation:2) |
 | lz4/lz4 | Frameworks and libraries | Frameworks and libraries=1() |
 | MacRimi/ProxMenux | Applications and products, Frameworks and libraries | Applications and products=2(dashboard:2); Frameworks and libraries=2(toolkit:2) |
-| man15h/tellyscope | Mobile and desktop, Security and privacy | Mobile and desktop=3(android:3); Security and privacy=3(privacy:3) |
+| man15h/tellyscope | Mobile and desktop, Security and privacy, Applications and products | Mobile and desktop=3(android:3); Security and privacy=3(privacy:3); Applications and products=2(app:2) |
 | Mark02-2012/MaxMusic | Mobile and desktop, Applications and products | Mobile and desktop=3(ios:3); Applications and products=2(app:2) |
 | Mark02-2012/MaxTube | Mobile and desktop, Applications and products | Mobile and desktop=3(ios:3); Applications and products=2(app:2) |
 | marvinvr/docktail | Infrastructure and operations | Infrastructure and operations=4(docker:2,proxy:2) |
@@ -480,6 +480,7 @@ This is deterministic evidence from repository name, description, language, and 
 | postmill-ai/postmill-app | Applications and products, Skills and workflows | Applications and products=2(app:2); Skills and workflows=2(automation:2) |
 | prateekjaindev/homelab | Infrastructure and operations | Infrastructure and operations=5(kubernetes:3,cloudflare:2) |
 | project-zot/zot | Infrastructure and operations | Infrastructure and operations=3(kubernetes:3) |
+| psychobarge/pi-sessions | AI agents | AI agents=3(agent:3) |
 | public-apis/public-apis | Reference and curation, Data and research | Reference and curation=4(list:2,resources:2); Data and research=3(dataset:3) |
 | qdrant/qdrant | Data and research | Data and research=2(search:2) |
 | QL-Win/QuickLook | Mobile and desktop | Mobile and desktop=1() |
