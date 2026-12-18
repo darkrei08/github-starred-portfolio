@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 644 repositories; assigned: 600; needs review: 44.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 645 repositories; assigned: 601; needs review: 44.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,10 +8,10 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 186 | 692 | agent (387), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 187 | 695 | agent (390), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 94 | 272 | skill (144), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
-| Data and research (data-and-research) | 50 | 113 | search (32), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
+| Data and research (data-and-research) | 51 | 115 | search (34), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 102 | 269 | docker (100), kubernetes (45), infrastructure (30), cloudflare (24), proxy (24), server (15), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 52 | 172 | security (81), privacy (54), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 39 | 154 | awesome (66), list (34), collection (30), resources (14), catalog (3), papers (2), roadmap (2) |
@@ -184,6 +184,7 @@ This is deterministic evidence from repository name, description, language, and 
 | debpalash/VoiceStudio | Skills and workflows | Skills and workflows=3(workflow:3) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search:2); Frameworks and libraries=2(plugin:2) |
 | degoog-org/official-extensions | Reference and curation | Reference and curation=1() |
+| demigodmode/pi-web-agent | AI agents, Data and research | AI agents=3(agent:3); Data and research=2(search:2) |
 | deniscerri/ytdlnis | Mobile and desktop | Mobile and desktop=3(android:3) |
 | dereknguyen269/awesome-black-friday-cyber-monday-repositories | Reference and curation | Reference and curation=5(awesome:3,list:2) |
 | derekshreds/Snacks | Skills and workflows | Skills and workflows=2(automation:2) |

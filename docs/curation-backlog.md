@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 644. Assigned to at least one list: 600. Needs review: 44.
+Snapshot repositories: 645. Assigned to at least one list: 601. Needs review: 44.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -57,7 +57,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 207.
+Repositories assigned to more than one list: 208.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -115,6 +115,7 @@ Repositories assigned to more than one list: 207.
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
 | DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(library) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
+| demigodmode/pi-web-agent | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp); AI agents=2(mcp); Skills and workflows=2(automation) |
 | dickwu/apple-design-skill | Skills and workflows, Mobile and desktop | Skills and workflows=3(skill); Mobile and desktop=2(flutter) |
