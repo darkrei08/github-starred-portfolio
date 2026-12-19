@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 646. Assigned to at least one list: 602. Needs review: 44.
+Snapshot repositories: 651. Assigned to at least one list: 603. Needs review: 48.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -12,8 +12,10 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | --- | --- | --- | --- |
 | 0xCodez/DuoDesk | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | 567-labs/instructor | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| actions/runner-images | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | alecvs3/MossDL | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | anomalyco/openmono | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| antirez/ds4 | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | antirez/macchinazero | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | benjitaylor/skills | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | bishalr0y/pi-leftovers | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -28,6 +30,8 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 | flobernd/paperless-paddleocr | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | ggml-org/whisper.cpp | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Gimanh/taskview-community | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| golang/go | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
+| healeycodes/astigmo | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | IAI-00-IAI/gentle-companion | No configured signal reached the evidence threshold. Read the repository README before assigning a list. | Frameworks and libraries (1: package) | package@topics |
 | IAM-GROOT1/ctrlz | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
 | Jackpison/RcloneExplorer | No configured signal reached the evidence threshold. Read the repository README before assigning a list. |  |  |
@@ -57,7 +61,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 208.
+Repositories assigned to more than one list: 210.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -114,6 +118,7 @@ Repositories assigned to more than one list: 208.
 | D4Vinci/Scrapling | Frameworks and libraries, AI agents, Data and research, Skills and workflows | Frameworks and libraries=3(framework); AI agents=2(mcp); Data and research=2(data); Skills and workflows=2(automation) |
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
 | DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(library) |
+| deboste/agent-readiness | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
 | demigodmode/pi-web-agent | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
@@ -248,6 +253,7 @@ Repositories assigned to more than one list: 208.
 | tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
 | tuxevil/tuxevil-rotator | AI agents, Infrastructure and operations, Skills and workflows | AI agents=3(agent); Infrastructure and operations=2(proxy); Skills and workflows=2(prompt) |
 | TwiN/gatus | Applications and products, Infrastructure and operations | Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
+| twobirdsfly/Hentai-Park | Security and privacy, Data and research, Reference and curation | Security and privacy=3(privacy); Data and research=2(search); Reference and curation=2(resources) |
 | twostraws/SwiftUI-Agent-Skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | Tymeslot/tymeslot | Applications and products, Infrastructure and operations | Applications and products=2(app); Infrastructure and operations=2(docker) |
 | udhaykumarbala/cleanyourtv-app | AI agents, Mobile and desktop, Applications and products | AI agents=3(agent); Mobile and desktop=3(android); Applications and products=2(app) |
