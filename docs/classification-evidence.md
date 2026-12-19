@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 651 repositories; assigned: 602; needs review: 49.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 651 repositories; assigned: 603; needs review: 48.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -12,7 +12,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 51 | 113 | search (34), data (28), knowledge (18), research (18), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 102 | 269 | docker (100), kubernetes (45), infrastructure (30), cloudflare (24), proxy (24), server (15), terraform (6), deploy (2) |
+| Infrastructure and operations (infrastructure-and-operations) | 103 | 273 | docker (102), kubernetes (45), infrastructure (30), proxy (26), cloudflare (24), server (15), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 18 | 70 | whatsapp (36), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
@@ -558,6 +558,7 @@ This is deterministic evidence from repository name, description, language, and 
 | TechnitiumSoftware/DnsServer | Security and privacy | Security and privacy=3(privacy:3) |
 | TechnitiumSoftware/net.dnsclient | Applications and products | Applications and products=2(app:2) |
 | Technoculture/personal-graph | Data and research, Frameworks and libraries | Data and research=1(); Frameworks and libraries=1() |
+| Tecnativa/docker-socket-proxy | Infrastructure and operations | Infrastructure and operations=4(docker:2,proxy:2) |
 | temporalio/temporal | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow:3,automation:2); Frameworks and libraries=3(framework:3) |
 | Tencent/teamai-cli | Skills and workflows | Skills and workflows=1() |
 | The-PR-Agent/pr-agent | AI agents | AI agents=6(agent:3,assistant:3) |
