@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 645 repositories; assigned: 601; needs review: 44.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 646 repositories; assigned: 602; needs review: 44.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 187 | 695 | agent (390), llm (132), mcp (94), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 188 | 705 | agent (393), llm (134), mcp (96), assistant (33), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 94 | 272 | skill (144), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
 | Data and research (data-and-research) | 51 | 115 | search (34), data (30), knowledge (18), research (18), analytics (8), dataset (3) |
@@ -611,6 +611,7 @@ This is deterministic evidence from repository name, description, language, and 
 | vsouza/awesome-ios | Frameworks and libraries, Mobile and desktop, Reference and curation | Frameworks and libraries=5(framework:3,library:2); Mobile and desktop=5(ios:3,swift:2); Reference and curation=5(awesome:3,list:2) |
 | vuejs/core | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
 | vxcontrol/pentagi | AI agents, Security and privacy | AI agents=5(agent:3,autonomous:2); Security and privacy=3(security:3) |
+| walidboulanouar/freefall | AI agents | AI agents=10(agent:3,assistant:3,mcp:2,llm:2) |
 | wasabeef/awesome-android-ui | Reference and curation, Mobile and desktop | Reference and curation=5(awesome:3,list:2); Mobile and desktop=3(android:3) |
 | wazuh/wazuh | Security and privacy, Skills and workflows | Security and privacy=3(security:3); Skills and workflows=2(automation:2) |
 | webadderall/shot | Applications and products | Applications and products=6(app:2,desktop:2,utility:2) |
