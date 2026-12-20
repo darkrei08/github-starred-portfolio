@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 651 repositories; assigned: 603; needs review: 48.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 652 repositories; assigned: 604; needs review: 48.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -11,7 +11,7 @@ This is deterministic evidence from repository name, description, language, and 
 | AI agents (ai-agents) | 188 | 700 | agent (393), llm (132), mcp (96), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
-| Data and research (data-and-research) | 51 | 113 | search (34), data (28), knowledge (18), research (18), analytics (8), dataset (3) |
+| Data and research (data-and-research) | 52 | 119 | search (36), data (30), knowledge (20), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 103 | 273 | docker (102), kubernetes (45), infrastructure (30), proxy (26), cloudflare (24), server (15), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
@@ -444,6 +444,7 @@ This is deterministic evidence from repository name, description, language, and 
 | ojuschugh1/sqz | AI agents, Skills and workflows | AI agents=4(mcp:2,llm:2); Skills and workflows=2(prompt:2) |
 | olalie/tapmap | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | OLife97/headscale-stack-crowdsec | Security and privacy, Infrastructure and operations | Security and privacy=5(vpn:2,crowdsec:3); Infrastructure and operations=3(docker:2,server:1) |
+| omnesis-dev/Omnesis | Data and research | Data and research=6(data:2,search:2,knowledge:2) |
 | onyx-dot-app/onyx | AI agents, Applications and products, Data and research | AI agents=2(llm:2); Applications and products=2(app:2); Data and research=2(search:2) |
 | open-noodle/gallery | Mobile and desktop, Applications and products | Mobile and desktop=3(mobile:3); Applications and products=2(app:2) |
 | openai/codex | AI agents | AI agents=3(agent:3) |
