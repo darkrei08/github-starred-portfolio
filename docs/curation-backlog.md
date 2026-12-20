@@ -61,7 +61,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 209.
+Repositories assigned to more than one list: 210.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -193,6 +193,7 @@ Repositories assigned to more than one list: 209.
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security,firewall); AI agents=5(agent,copilot) |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app,cli); Frameworks and libraries=3(sdk); Data and research=2(search) |
 | mvanhorn/last30days-skill | AI agents, Skills and workflows | AI agents=5(agent,mcp); Skills and workflows=5(skill,automation) |
+| mxhm11cr/WSM | Applications and products, Mobile and desktop | Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow,automation); Frameworks and libraries=3(framework) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application,desktop); AI agents=2(llm); Data and research=2(knowledge); Mobile and desktop=2(desktop) |
 | neosubhamoy/neodlp | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |

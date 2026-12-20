@@ -10,14 +10,14 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 188 | 700 | agent (393), llm (132), mcp (96), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
-| Frameworks and libraries (frameworks-and-libraries) | 79 | 176 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (8), package (2) |
+| Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 52 | 119 | search (36), data (30), knowledge (20), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 103 | 273 | docker (102), kubernetes (45), infrastructure (30), proxy (26), cloudflare (24), server (15), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 18 | 70 | whatsapp (36), telegram (12), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 135 | 292 | app (108), desktop (54), dashboard (38), application (30), cli (8), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 119 | 438 | android (135), ios (123), desktop (60), mobile (42), swift (42), flutter (24) |
+| Applications and products (applications-and-products) | 136 | 294 | app (108), desktop (56), dashboard (38), application (30), cli (8), product (6), utility (6) |
+| Mobile and desktop (mobile-and-desktop) | 120 | 438 | android (138), ios (120), desktop (60), mobile (42), swift (42), flutter (24) |
 
 ## List order
 
@@ -422,7 +422,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Musixal/HAProxy | Infrastructure and operations | Infrastructure and operations=1() |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app:2,cli:1); Frameworks and libraries=3(sdk:3); Data and research=2(search:2) |
 | mvanhorn/last30days-skill | AI agents, Skills and workflows | AI agents=5(agent:3,mcp:2); Skills and workflows=5(skill:3,automation:2) |
-| mxhm11cr/WSM | Mobile and desktop | Mobile and desktop=5(ios:3,desktop:2) |
+| mxhm11cr/WSM | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | myat-kyaw-thu/laravel-api-visibility | Frameworks and libraries | Frameworks and libraries=1() |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow:3,automation:2); Frameworks and libraries=3(framework:3) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application:2,desktop:2); AI agents=2(llm:2); Data and research=2(knowledge:2); Mobile and desktop=2(desktop:2) |
@@ -545,7 +545,7 @@ This is deterministic evidence from repository name, description, language, and 
 | SteamDeckHomebrew/decky-loader | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
 | stefanoginella/herdr-powertools | Applications and products, Reference and curation, Mobile and desktop | Applications and products=4(app:2,desktop:2); Reference and curation=3(collection:3); Mobile and desktop=2(desktop:2) |
 | steipete/CodexBar | Mobile and desktop | Mobile and desktop=2(swift:2) |
-| SteveTheKiller/KillerPDF | Frameworks and libraries | Frameworks and libraries=2(toolkit:2) |
+| SteveTheKiller/KillerPDF | Mobile and desktop | Mobile and desktop=3(android:3) |
 | stevius10/Proxmox-GitOps | Frameworks and libraries, Skills and workflows | Frameworks and libraries=3(framework:3); Skills and workflows=2(automation:2) |
 | StikDebug/StikDebug | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
 | sting8k/pi-vcc | AI agents | AI agents=2(llm:2) |
