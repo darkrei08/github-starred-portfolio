@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 652 repositories; assigned: 604; needs review: 48.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 653 repositories; assigned: 605; needs review: 48.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 188 | 700 | agent (393), llm (132), mcp (96), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 189 | 702 | agent (393), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 52 | 119 | search (36), data (30), knowledge (20), research (18), analytics (8), dataset (3) |
@@ -491,6 +491,7 @@ This is deterministic evidence from repository name, description, language, and 
 | qdrant/qdrant | Data and research | Data and research=2(search:2) |
 | QL-Win/QuickLook | Mobile and desktop | Mobile and desktop=1() |
 | QwikDev/qwik | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
+| QwinkleTee/fastsh | AI agents | AI agents=2(mcp:2) |
 | rafatosta/zapzap | Messaging and communication | Messaging and communication=9(whatsapp:3,messaging:3,zapzap:3) |
 | RapidAI/RapidOCR | Reference and curation, Frameworks and libraries | Reference and curation=3(awesome:3); Frameworks and libraries=2(runtime:2) |
 | RayrenSX/iPhoneMirror | Mobile and desktop | Mobile and desktop=3(ios:3) |
