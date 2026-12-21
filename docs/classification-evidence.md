@@ -10,8 +10,8 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 189 | 702 | agent (393), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
-| Frameworks and libraries (frameworks-and-libraries) | 78 | 174 | framework (57), plugin (34), library (32), runtime (18), sdk (12), toolkit (6), package (2) |
-| Data and research (data-and-research) | 52 | 119 | search (36), data (30), knowledge (20), research (18), analytics (8), dataset (3) |
+| Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
+| Data and research (data-and-research) | 53 | 121 | search (36), data (32), knowledge (20), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 103 | 273 | docker (102), kubernetes (45), infrastructure (30), proxy (26), cloudflare (24), server (15), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
@@ -538,7 +538,7 @@ This is deterministic evidence from repository name, description, language, and 
 | slzn/ScreenOnAuto-releases | Mobile and desktop | Mobile and desktop=3(android:3) |
 | snakers4/silero-vad | Frameworks and libraries | Frameworks and libraries=2(runtime:2) |
 | Solido/awesome-flutter | Mobile and desktop | Mobile and desktop=11(android:3,ios:3,mobile:3,flutter:2) |
-| SpamScope/mail-parser | Security and privacy, Frameworks and libraries, Infrastructure and operations | Security and privacy=3(security:3); Frameworks and libraries=2(library:2); Infrastructure and operations=2(docker:2) |
+| SpamScope/mail-parser | Security and privacy, Data and research, Infrastructure and operations | Security and privacy=3(security:3); Data and research=2(data:2); Infrastructure and operations=2(docker:2) |
 | SpinaBuilds/agent-discipline | AI agents | AI agents=5(agent:3,llm:2) |
 | SpinaBuilds/goodcode | AI agents, Skills and workflows | AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | stablyai/orca | AI agents, Mobile and desktop, Applications and products | AI agents=5(agent:3,swarm:2); Mobile and desktop=5(mobile:3,desktop:2); Applications and products=4(app:2,desktop:2) |

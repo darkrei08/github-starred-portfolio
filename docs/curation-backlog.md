@@ -233,7 +233,7 @@ Repositories assigned to more than one list: 210.
 | sickn33/agentic-awesome-skills | Reference and curation, AI agents | Reference and curation=6(awesome,catalog); AI agents=5(agent,mcp) |
 | simplex-chat/simplex-chat | Mobile and desktop, Security and privacy | Mobile and desktop=8(android,ios,desktop); Security and privacy=6(security,privacy) |
 | skydashnet/material-design-3-ui-skill | AI agents, Mobile and desktop, Skills and workflows, Applications and products | AI agents=3(agent); Mobile and desktop=3(android); Skills and workflows=3(skill); Applications and products=2(product) |
-| SpamScope/mail-parser | Security and privacy, Frameworks and libraries, Infrastructure and operations | Security and privacy=3(security); Frameworks and libraries=2(library); Infrastructure and operations=2(docker) |
+| SpamScope/mail-parser | Security and privacy, Data and research, Infrastructure and operations | Security and privacy=3(security); Data and research=2(data); Infrastructure and operations=2(docker) |
 | SpinaBuilds/goodcode | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | stablyai/orca | AI agents, Mobile and desktop, Applications and products | AI agents=5(agent,swarm); Mobile and desktop=5(mobile,desktop); Applications and products=4(app,desktop) |
 | StarTrail-org/PixelRAG | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
