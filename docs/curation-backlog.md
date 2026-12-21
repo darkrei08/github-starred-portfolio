@@ -2,7 +2,7 @@
 
 Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Do not edit by hand.
 
-Snapshot repositories: 653. Assigned to at least one list: 605. Needs review: 48.
+Snapshot repositories: 655. Assigned to at least one list: 607. Needs review: 48.
 
 A row stays in review when no configured signal reaches the evidence threshold. Add a human decision to `data/curation-overrides.json` using `list_id` or `list_ids`, or add evidence-backed signals to `data/list-definitions.json`.
 
@@ -61,7 +61,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 210.
+Repositories assigned to more than one list: 211.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -82,6 +82,7 @@ Repositories assigned to more than one list: 210.
 | andreapollastri/indiestats | Infrastructure and operations, Security and privacy, Data and research | Infrastructure and operations=3(infrastructure); Security and privacy=3(privacy); Data and research=2(analytics) |
 | aniketlab/DriverHub | Mobile and desktop, Applications and products | Mobile and desktop=3(android); Applications and products=2(app) |
 | anmolkapil/plexo | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
+| anujj14/homelab | Infrastructure and operations, Messaging and communication | Infrastructure and operations=3(kubernetes); Messaging and communication=3(telegram) |
 | arabcoders/ytptube | Frameworks and libraries, Skills and workflows | Frameworks and libraries=2(library); Skills and workflows=2(automation) |
 | ArjunKheni/autonomous-software-agency | AI agents, Applications and products | AI agents=7(agent,llm,autonomous); Applications and products=6(app,dashboard,desktop) |
 | ArnasDon/wacrm | Messaging and communication, AI agents | Messaging and communication=3(whatsapp); AI agents=2(mcp) |
@@ -129,7 +130,7 @@ Repositories assigned to more than one list: 210.
 | dmachard/DNS-collector | Security and privacy, Data and research | Security and privacy=3(security); Data and research=2(data) |
 | dockur/windows | Applications and products, Infrastructure and operations, Mobile and desktop | Applications and products=2(desktop); Infrastructure and operations=2(docker); Mobile and desktop=2(desktop) |
 | dondai44423/donsetch | AI agents, Data and research | AI agents=2(mcp); Data and research=2(search) |
-| drtikov/microbrainsforagents | AI agents, Frameworks and libraries | AI agents=4(mcp,llm); Frameworks and libraries=2(runtime) |
+| drtikov/microbrainsforagents | AI agents, Frameworks and libraries, Infrastructure and operations | AI agents=4(mcp,llm); Frameworks and libraries=2(runtime); Infrastructure and operations=2(proxy) |
 | elementalsouls/Claude-BugHunter | Infrastructure and operations, Security and privacy, Skills and workflows, Applications and products | Infrastructure and operations=3(infrastructure); Security and privacy=3(security); Skills and workflows=3(skill); Applications and products=2(application) |
 | erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent,mcp); Security and privacy=3(security) |
