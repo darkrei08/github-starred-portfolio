@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 655 repositories; assigned: 607; needs review: 48.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 656 repositories; assigned: 608; needs review: 48.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -9,7 +9,7 @@ This is deterministic evidence from repository name, description, language, and 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 189 | 702 | agent (393), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
-| Skills and workflows (skills-and-workflows) | 95 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
+| Skills and workflows (skills-and-workflows) | 96 | 277 | skill (147), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 53 | 121 | search (36), data (32), knowledge (20), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 105 | 278 | docker (102), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (15), terraform (6), deploy (2) |
@@ -360,6 +360,7 @@ This is deterministic evidence from repository name, description, language, and 
 | lfnovo/open-notebook | AI agents, Applications and products | AI agents=3(assistant:3); Applications and products=2(app:2) |
 | libimobiledevice/libimobiledevice | Mobile and desktop, Frameworks and libraries | Mobile and desktop=3(ios:3); Frameworks and libraries=2(library:2) |
 | libracoder/kiri | Infrastructure and operations | Infrastructure and operations=5(docker:2,kubernetes:3) |
+| lightpanda-io/browser | Skills and workflows | Skills and workflows=2(automation:2) |
 | linkwarden/linkwarden | Applications and products | Applications and products=1() |
 | lissy93/web-check | Security and privacy | Security and privacy=6(security:3,privacy:3) |
 | LK59/lumen | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
