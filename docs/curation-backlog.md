@@ -95,7 +95,6 @@ Repositories assigned to more than one list: 211.
 | BARGHEST-ngo/MESHadb | Data and research, Mobile and desktop, Security and privacy | Data and research=3(research); Mobile and desktop=3(android); Security and privacy=3(security) |
 | bartan34/yardmaster | AI agents, Applications and products | AI agents=5(agent,mcp); Applications and products=3(app,cli) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker,server); Applications and products=2(dashboard) |
-| billy-enrizky/openbrowser-ai | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,automation) |
 | blackpaw-studio/appwright | AI agents, Mobile and desktop | AI agents=3(agent); Mobile and desktop=2(swift) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | blader/napkin | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
@@ -143,6 +142,7 @@ Repositories assigned to more than one list: 211.
 | feloex/GoogleTakeoutFixer | Applications and products, Skills and workflows | Applications and products=3(utility,cli); Skills and workflows=2(automation) |
 | framix-team/skill-email-html-mjml | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
 | freelensapp/freelens | Infrastructure and operations, Applications and products | Infrastructure and operations=3(kubernetes); Applications and products=2(dashboard) |
+| frypan05/philosopher-OKF | AI agents, Data and research, Skills and workflows | AI agents=3(agent); Data and research=3(research); Skills and workflows=3(skill) |
 | Gathin23/cleanyourtv | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
 | gelenmedya/rustyfiles | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(toolkit) |
