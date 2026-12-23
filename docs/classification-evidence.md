@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 656 repositories; assigned: 608; needs review: 48.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 657 repositories; assigned: 609; needs review: 48.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,8 +8,8 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 189 | 700 | agent (393), llm (130), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
-| Skills and workflows (skills-and-workflows) | 96 | 275 | skill (147), automation (64), workflow (27), prompt (26) |
+| AI agents (ai-agents) | 190 | 705 | agent (396), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 105 | 278 | docker (102), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (15), terraform (6), deploy (2) |
@@ -107,6 +107,7 @@ This is deterministic evidence from repository name, description, language, and 
 | baserow/baserow | Applications and products | Applications and products=2(application:2) |
 | bassem-elsodany/resolvr-dns-dashboard | Infrastructure and operations, Applications and products | Infrastructure and operations=3(docker:2,server:1); Applications and products=2(dashboard:2) |
 | bigskysoftware/htmx | Frameworks and libraries | Frameworks and libraries=1() |
+| billy-enrizky/openbrowser-ai | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=5(skill:3,automation:2) |
 | biolend83/tubehaus | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | blackpaw-studio/appwright | AI agents, Mobile and desktop | AI agents=3(agent:3); Mobile and desktop=2(swift:2) |
 | blader/humanizer | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=5(skill:3,prompt:2) |
