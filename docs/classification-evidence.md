@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 190 | 705 | agent (396), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 190 | 708 | agent (399), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
@@ -411,7 +411,7 @@ This is deterministic evidence from repository name, description, language, and 
 | MobAI-App/ios-builder | Mobile and desktop, Applications and products | Mobile and desktop=3(ios:3); Applications and products=2(app:2) |
 | mobile-next/mobile-mcp | Mobile and desktop | Mobile and desktop=9(android:3,ios:3,mobile:3) |
 | mocasus/unprompted | AI agents | AI agents=5(agent:3,mcp:2) |
-| mohitsoni48/TurboLLM | AI agents | AI agents=2(llm:2) |
+| mohitsoni48/TurboLLM | AI agents | AI agents=5(agent:3,llm:2) |
 | morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1); Mobile and desktop=3(android:3); Security and privacy=3(security:3) |
 | mornyeapp/Mornye | Mobile and desktop | Mobile and desktop=11(android:3,ios:3,mobile:3,flutter:2) |
 | mornyeapp/Mornye-Extension | Applications and products | Applications and products=1() |
