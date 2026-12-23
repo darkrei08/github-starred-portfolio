@@ -8,11 +8,11 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 190 | 708 | agent (399), llm (132), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 191 | 710 | agent (399), llm (134), mcp (98), assistant (30), copilot (22), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 105 | 278 | docker (102), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (15), terraform (6), deploy (2) |
+| Infrastructure and operations (infrastructure-and-operations) | 106 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
@@ -197,7 +197,7 @@ This is deterministic evidence from repository name, description, language, and 
 | dgr8akki/nano-ffmpeg | Applications and products | Applications and products=2(dashboard:2) |
 | DhruvParikh1/MarkSnip | Applications and products | Applications and products=1() |
 | dickwu/apple-design-skill | Skills and workflows, Mobile and desktop | Skills and workflows=3(skill:3); Mobile and desktop=2(flutter:2) |
-| DictionLabs/Diction | Mobile and desktop | Mobile and desktop=3(ios:3) |
+| DictionLabs/Diction | Infrastructure and operations, Mobile and desktop, AI agents | Infrastructure and operations=3(docker:2,server:1); Mobile and desktop=3(ios:3); AI agents=2(llm:2) |
 | DietrichGebert/ponytail | AI agents | AI agents=5(agent:3,llm:2) |
 | dimitritholen/pi-promptimize | AI agents | AI agents=3(agent:3) |
 | Dineshkarthik/telegram_media_downloader | Messaging and communication, Applications and products, Mobile and desktop | Messaging and communication=3(telegram:3); Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |

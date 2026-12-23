@@ -61,7 +61,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 212.
+Repositories assigned to more than one list: 213.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -125,6 +125,7 @@ Repositories assigned to more than one list: 212.
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
 | devlikeapro/waha | Messaging and communication, AI agents, Skills and workflows | Messaging and communication=3(whatsapp); AI agents=2(mcp); Skills and workflows=2(automation) |
 | dickwu/apple-design-skill | Skills and workflows, Mobile and desktop | Skills and workflows=3(skill); Mobile and desktop=2(flutter) |
+| DictionLabs/Diction | Infrastructure and operations, Mobile and desktop, AI agents | Infrastructure and operations=3(docker,server); Mobile and desktop=3(ios); AI agents=2(llm) |
 | Dineshkarthik/telegram_media_downloader | Messaging and communication, Applications and products, Mobile and desktop | Messaging and communication=3(telegram); Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | dkhamsing/open-source-ios-apps | Mobile and desktop, Reference and curation | Mobile and desktop=7(ios,swift,flutter); Reference and curation=5(awesome,list) |
 | dmachard/DNS-collector | Security and privacy, Data and research | Security and privacy=3(security); Data and research=2(data) |
