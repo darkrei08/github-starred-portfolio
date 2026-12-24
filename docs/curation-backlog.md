@@ -119,7 +119,7 @@ Repositories assigned to more than one list: 213.
 | D4Vinci/Scrapling | Frameworks and libraries, AI agents, Data and research, Skills and workflows | Frameworks and libraries=3(framework); AI agents=2(mcp); Data and research=2(data); Skills and workflows=2(automation) |
 | DataExpert-io/data-engineer-handbook | Reference and curation, Data and research | Reference and curation=3(awesome); Data and research=2(data) |
 | DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(library) |
-| deboste/agent-readiness | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
+| deboste/agent-readiness | AI agents, Applications and products, Skills and workflows | AI agents=5(agent,copilot); Applications and products=3(app,cli); Skills and workflows=3(skill) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search); Frameworks and libraries=2(plugin) |
 | demigodmode/pi-web-agent | AI agents, Data and research | AI agents=3(agent); Data and research=2(search) |
 | DeusData/codebase-memory-mcp | AI agents, Infrastructure and operations | AI agents=5(agent,mcp); Infrastructure and operations=4(infrastructure,server) |
