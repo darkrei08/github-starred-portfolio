@@ -10,7 +10,7 @@ This is deterministic evidence from repository name, description, language, and 
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 191 | 712 | agent (399), llm (134), mcp (98), assistant (30), copilot (24), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
-| Frameworks and libraries (frameworks-and-libraries) | 77 | 172 | framework (57), plugin (34), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
+| Frameworks and libraries (frameworks-and-libraries) | 77 | 174 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 106 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
@@ -181,7 +181,7 @@ This is deterministic evidence from repository name, description, language, and 
 | datalab-to/marker | AI agents | AI agents=2(llm:2) |
 | davebcn87/pi-autoresearch | AI agents | AI agents=2(autonomous:2) |
 | dbachelder/pi-btw | Skills and workflows | Skills and workflows=1() |
-| DeadInternetStudios/100x-engineer-skill | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent:3); Skills and workflows=3(skill:3); Frameworks and libraries=2(library:2) |
+| DeadInternetStudios/100x-engineer-skill | Frameworks and libraries, AI agents, Skills and workflows | Frameworks and libraries=4(library:2,plugin:2); AI agents=3(agent:3); Skills and workflows=3(skill:3) |
 | deboste/agent-readiness | AI agents, Applications and products, Skills and workflows | AI agents=5(agent:3,copilot:2); Applications and products=3(app:2,cli:1); Skills and workflows=3(skill:3) |
 | debpalash/VoiceStudio | Skills and workflows | Skills and workflows=3(workflow:3) |
 | degoog-org/degoog | Data and research, Frameworks and libraries | Data and research=2(search:2); Frameworks and libraries=2(plugin:2) |
