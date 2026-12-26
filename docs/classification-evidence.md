@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 193 | 721 | agent (399), llm (136), mcp (100), assistant (33), copilot (26), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 193 | 724 | agent (402), llm (136), mcp (100), assistant (33), copilot (26), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 98 | 283 | skill (153), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 174 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
@@ -220,7 +220,7 @@ This is deterministic evidence from repository name, description, language, and 
 | eddified/Immich-UI-Tweak | Applications and products | Applications and products=1() |
 | efibalogh/sparkle-ig | Mobile and desktop | Mobile and desktop=3(ios:3) |
 | EL4CTEO/fast-anything | AI agents | AI agents=5(agent:3,mcp:2) |
-| EL4CTEO/shrink-anything | AI agents | AI agents=2(mcp:2) |
+| EL4CTEO/shrink-anything | AI agents | AI agents=5(agent:3,mcp:2) |
 | elementalsouls/Claude-BugHunter | Infrastructure and operations, Security and privacy, Skills and workflows, Applications and products | Infrastructure and operations=3(infrastructure:3); Security and privacy=3(security:3); Skills and workflows=3(skill:3); Applications and products=2(application:2) |
 | elidickinson/pi-claude-bridge | AI agents | AI agents=1() |
 | elie222/rakazo | AI agents | AI agents=12(agent:3,assistant:3,mcp:2,llm:2,autonomous:2) |
