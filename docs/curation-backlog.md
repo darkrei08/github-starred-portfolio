@@ -88,7 +88,7 @@ Repositories assigned to more than one list: 213.
 | ArnasDon/wacrm | Messaging and communication, AI agents | Messaging and communication=3(whatsapp); AI agents=2(mcp) |
 | asgeirtj/system_prompts_leaks | AI agents, Skills and workflows | AI agents=2(llm); Skills and workflows=2(prompt) |
 | Asymptote-Labs/agent-beacon | AI agents, Mobile and desktop, Security and privacy, Data and research | AI agents=3(agent); Mobile and desktop=3(mobile); Security and privacy=3(security); Data and research=2(knowledge) |
-| authelia/authelia | Infrastructure and operations, Security and privacy | Infrastructure and operations=5(docker,kubernetes); Security and privacy=5(security,authentication) |
+| authelia/authelia | Security and privacy, Infrastructure and operations | Security and privacy=5(security,authentication); Infrastructure and operations=3(kubernetes) |
 | awesome-selfhosted/awesome-selfhosted | Reference and curation, Security and privacy | Reference and curation=5(awesome,list); Security and privacy=3(privacy) |
 | ayghri/i-have-adhd | AI agents, Skills and workflows, Frameworks and libraries | AI agents=3(agent); Skills and workflows=3(skill); Frameworks and libraries=2(plugin) |
 | bangtutorial/bang-motion | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |

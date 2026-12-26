@@ -12,7 +12,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 174 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 106 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
+| Infrastructure and operations (infrastructure-and-operations) | 106 | 279 | docker (102), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
@@ -95,7 +95,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Athou/commafeed | Applications and products | Applications and products=2(application:2) |
 | auanasgheps/whatsapp-backup-tools | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | augelloantonio/skill-italian-gdpr-website-audit | Skills and workflows | Skills and workflows=3(skill:3) |
-| authelia/authelia | Infrastructure and operations, Security and privacy | Infrastructure and operations=5(docker:2,kubernetes:3); Security and privacy=5(security:3,authentication:2) |
+| authelia/authelia | Security and privacy, Infrastructure and operations | Security and privacy=5(security:3,authentication:2); Infrastructure and operations=3(kubernetes:3) |
 | aveigavazquez/dns-bypass-check | Security and privacy | Security and privacy=6(security:3,privacy:3) |
 | awesome-selfhosted/awesome-selfhosted | Reference and curation, Security and privacy | Reference and curation=5(awesome:3,list:2); Security and privacy=3(privacy:3) |
 | Ayan4k/Ram-Checker | Mobile and desktop | Mobile and desktop=1() |
