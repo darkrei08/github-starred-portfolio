@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 657 repositories; assigned: 609; needs review: 48.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 660 repositories; assigned: 611; needs review: 49.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -8,16 +8,16 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 191 | 712 | agent (399), llm (134), mcp (98), assistant (30), copilot (24), autonomous (14), swarm (4) |
-| Skills and workflows (skills-and-workflows) | 97 | 280 | skill (150), automation (66), workflow (27), prompt (26) |
+| AI agents (ai-agents) | 193 | 721 | agent (399), llm (136), mcp (100), assistant (33), copilot (26), autonomous (14), swarm (4) |
+| Skills and workflows (skills-and-workflows) | 98 | 283 | skill (153), automation (66), workflow (27), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 174 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
-| Infrastructure and operations (infrastructure-and-operations) | 106 | 279 | docker (102), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
+| Infrastructure and operations (infrastructure-and-operations) | 107 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
 | Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
 | Applications and products (applications-and-products) | 137 | 297 | app (110), desktop (56), dashboard (38), application (30), cli (9), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 121 | 441 | android (138), ios (123), desktop (60), mobile (42), swift (42), flutter (24) |
+| Mobile and desktop (mobile-and-desktop) | 122 | 444 | android (138), ios (123), desktop (60), mobile (45), swift (42), flutter (24) |
 
 ## List order
 
@@ -315,7 +315,7 @@ This is deterministic evidence from repository name, description, language, and 
 | inlet/herdr-sessions | AI agents | AI agents=3(agent:3) |
 | INSANE0777/Awwwards-mcp | AI agents | AI agents=5(agent:3,mcp:2) |
 | Intervention/image | Frameworks and libraries | Frameworks and libraries=1() |
-| invoicerr-app/invoicerr | Applications and products | Applications and products=2(app:2) |
+| invoicerr-app/invoicerr | Applications and products, Infrastructure and operations | Applications and products=2(app:2); Infrastructure and operations=2(docker:2) |
 | iOfficeAI/AionUi | AI agents, Applications and products | AI agents=5(agent:3,llm:2); Applications and products=3(app:2,cli:1) |
 | ionuttbara/windows-defender-remover | Security and privacy | Security and privacy=3(security:3) |
 | iptv-org/iptv | Reference and curation | Reference and curation=3(collection:3) |
@@ -330,6 +330,7 @@ This is deterministic evidence from repository name, description, language, and 
 | jo-inc/camofox-browser | AI agents, Infrastructure and operations, Skills and workflows | AI agents=3(agent:3); Infrastructure and operations=2(cloudflare:2); Skills and workflows=2(automation:2) |
 | johnlindquist/pi-emphasis | AI agents | AI agents=3(assistant:3) |
 | JuliusBrussee/caveman | Skills and workflows | Skills and workflows=5(skill:3,prompt:2) |
+| junginho0901/Kubeast | AI agents | AI agents=7(assistant:3,mcp:2,llm:2) |
 | junhoyeo/tokscale | Data and research | Data and research=1() |
 | K0lin/loglynx | Infrastructure and operations, Applications and products, Data and research | Infrastructure and operations=3(server:1,proxy:2); Applications and products=2(dashboard:2); Data and research=2(analytics:2) |
 | k0valik/pi-blackhole | AI agents | AI agents=3(agent:3) |
@@ -434,6 +435,7 @@ This is deterministic evidence from repository name, description, language, and 
 | nesszer/Win-CodexBar | Mobile and desktop | Mobile and desktop=1() |
 | net-merge/net-merge | Mobile and desktop | Mobile and desktop=6(android:3,mobile:3) |
 | neuron-core/neuron-ai | AI agents, Frameworks and libraries | AI agents=5(agent:3,llm:2); Frameworks and libraries=3(framework:3) |
+| nextlevelbuilder/ui-ux-pro-max-skill | Mobile and desktop, Skills and workflows, AI agents | Mobile and desktop=3(mobile:3); Skills and workflows=3(skill:3); AI agents=2(copilot:2) |
 | nicolargo/glances | Infrastructure and operations | Infrastructure and operations=1() |
 | NousResearch/hermes-agent | AI agents, Data and research | AI agents=5(agent:3,llm:2); Data and research=3(research:3) |
 | Novabird-Addons/NovaBird | Data and research | Data and research=2(search:2) |
