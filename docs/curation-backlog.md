@@ -194,7 +194,7 @@ Repositories assigned to more than one list: 215.
 | microsoft/SkillOpt | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=5(skill,prompt) |
 | miratcan/ux-monster-skill | AI agents, Skills and workflows | AI agents=3(agent); Skills and workflows=3(skill) |
 | MobAI-App/ios-builder | Mobile and desktop, Applications and products | Mobile and desktop=3(ios); Applications and products=2(app) |
-| morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent,mcp); Applications and products=3(app,cli); Mobile and desktop=3(android); Security and privacy=3(security) |
+| morluto/rea | AI agents, Applications and products, Mobile and desktop | AI agents=5(agent,mcp); Applications and products=3(app,cli); Mobile and desktop=3(android) |
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security,firewall); AI agents=5(agent,copilot) |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app,cli); Frameworks and libraries=3(sdk); Data and research=2(search) |
 | mvanhorn/last30days-skill | AI agents, Skills and workflows | AI agents=5(agent,mcp); Skills and workflows=5(skill,automation) |

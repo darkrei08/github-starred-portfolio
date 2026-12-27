@@ -13,7 +13,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 174 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (2) |
 | Data and research (data-and-research) | 54 | 124 | search (36), data (32), research (21), knowledge (20), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 107 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
-| Security and privacy (security-and-privacy) | 53 | 175 | security (81), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
+| Security and privacy (security-and-privacy) | 52 | 172 | security (78), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
 | Applications and products (applications-and-products) | 137 | 297 | app (110), desktop (56), dashboard (38), application (30), cli (9), product (6), utility (6) |
@@ -413,7 +413,7 @@ This is deterministic evidence from repository name, description, language, and 
 | mobile-next/mobile-mcp | Mobile and desktop | Mobile and desktop=9(android:3,ios:3,mobile:3) |
 | mocasus/unprompted | AI agents | AI agents=5(agent:3,mcp:2) |
 | mohitsoni48/TurboLLM | AI agents | AI agents=5(agent:3,llm:2) |
-| morluto/rea | AI agents, Applications and products, Mobile and desktop, Security and privacy | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1); Mobile and desktop=3(android:3); Security and privacy=3(security:3) |
+| morluto/rea | AI agents, Applications and products, Mobile and desktop | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1); Mobile and desktop=3(android:3) |
 | mornyeapp/Mornye | Mobile and desktop | Mobile and desktop=11(android:3,ios:3,mobile:3,flutter:2) |
 | mornyeapp/Mornye-Extension | Applications and products | Applications and products=1() |
 | mountain-beaver/vps-forge | Security and privacy, AI agents | Security and privacy=6(security:3,firewall:3); AI agents=5(agent:3,copilot:2) |
