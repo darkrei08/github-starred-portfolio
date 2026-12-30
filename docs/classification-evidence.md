@@ -302,7 +302,6 @@ This is deterministic evidence from repository name, description, language, and 
 | hhftechnology/middleware-manager | Reference and curation | Reference and curation=2(resources:2) |
 | HKUDS/CLI-Anything | AI agents | AI agents=3(agent:3) |
 | HKUDS/RAG-Anything | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
-| HolyHobo-chan/MeshRemote | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
 | HQarroum/docker-android | Mobile and desktop, Infrastructure and operations | Mobile and desktop=3(android:3); Infrastructure and operations=2(docker:2) |
 | hritwikjohri/Void-for-jellyfin | Mobile and desktop | Mobile and desktop=1() |
 | hrz6976/cpa-plugin-opencode-go-pool | Frameworks and libraries | Frameworks and libraries=2(plugin:2) |
@@ -389,6 +388,7 @@ This is deterministic evidence from repository name, description, language, and 
 | maximilionus/lucidglyph | Frameworks and libraries | Frameworks and libraries=1() |
 | MengTo/Skills | AI agents | AI agents=3(agent:3) |
 | mermaid-js/mermaid-cli | Frameworks and libraries | Frameworks and libraries=2(library:2) |
+| MeshCentral-org/MeshRemote | Mobile and desktop | Mobile and desktop=5(ios:3,swift:2) |
 | meta/astryx | AI agents | AI agents=3(agent:3) |
 | mex-memory/mex | AI agents | AI agents=7(agent:3,mcp:2,llm:2) |
 | michaelmjhhhh/pi-atelier | AI agents | AI agents=3(agent:3) |
