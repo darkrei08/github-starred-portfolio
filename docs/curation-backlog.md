@@ -62,7 +62,7 @@ A row stays in review when no configured signal reaches the evidence threshold. 
 
 ## Multi-list assignments
 
-Repositories assigned to more than one list: 215.
+Repositories assigned to more than one list: 213.
 
 | Repository | Lists | Scoring evidence |
 | --- | --- | --- |
@@ -145,7 +145,6 @@ Repositories assigned to more than one list: 215.
 | feloex/GoogleTakeoutFixer | Applications and products, Skills and workflows | Applications and products=3(utility,cli); Skills and workflows=2(automation) |
 | framix-team/skill-email-html-mjml | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
 | freelensapp/freelens | Infrastructure and operations, Applications and products | Infrastructure and operations=3(kubernetes); Applications and products=2(dashboard) |
-| frypan05/philosopher-OKF | AI agents, Data and research, Skills and workflows | AI agents=3(agent); Data and research=3(research); Skills and workflows=3(skill) |
 | Gathin23/cleanyourtv | Mobile and desktop, Security and privacy | Mobile and desktop=3(android); Security and privacy=3(privacy) |
 | gelenmedya/rustyfiles | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
 | github/spec-kit | AI agents, Frameworks and libraries | AI agents=2(copilot); Frameworks and libraries=2(toolkit) |
@@ -253,7 +252,6 @@ Repositories assigned to more than one list: 215.
 | thoughtfulllc/careerbot | AI agents, Applications and products | AI agents=1(); Applications and products=1() |
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome,list); Mobile and desktop=3(android) |
-| TraceApps/fathom | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=4(desktop,flutter) |
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp); Frameworks and libraries=2(runtime); Security and privacy=2(authentication) |
 | transmute-app/transmute | Applications and products, Infrastructure and operations | Applications and products=2(app); Infrastructure and operations=2(docker) |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research); Infrastructure and operations=2(docker) |
