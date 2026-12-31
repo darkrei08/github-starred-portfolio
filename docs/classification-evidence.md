@@ -1,6 +1,6 @@
 # Classification evidence
 
-Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 660 repositories; assigned: 611; needs review: 49.
+Generated from `data/starred-repositories.json` by `node scripts/generate-review-backlog.mjs`. Snapshot: 660 repositories; assigned: 610; needs review: 50.
 
 This is deterministic evidence from repository name, description, language, and topics. It is not a claim about README content or runtime behavior.
 
@@ -16,8 +16,8 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 52 | 172 | security (78), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 136 | 293 | app (108), desktop (54), dashboard (38), application (30), cli (9), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 122 | 447 | android (141), ios (123), desktop (60), mobile (45), swift (42), flutter (24) |
+| Applications and products (applications-and-products) | 135 | 291 | app (108), desktop (52), dashboard (38), application (30), cli (9), product (6), utility (6) |
+| Mobile and desktop (mobile-and-desktop) | 121 | 445 | android (141), ios (123), desktop (58), mobile (45), swift (42), flutter (24) |
 
 ## List order
 
@@ -426,7 +426,6 @@ This is deterministic evidence from repository name, description, language, and 
 | Musixal/HAProxy | Infrastructure and operations | Infrastructure and operations=1() |
 | mvanhorn/cli-printing-press | Applications and products, Frameworks and libraries, Data and research | Applications and products=3(app:2,cli:1); Frameworks and libraries=3(sdk:3); Data and research=2(search:2) |
 | mvanhorn/last30days-skill | AI agents, Skills and workflows | AI agents=5(agent:3,mcp:2); Skills and workflows=5(skill:3,automation:2) |
-| mxhm11cr/WSM | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | myat-kyaw-thu/laravel-api-visibility | Frameworks and libraries | Frameworks and libraries=1() |
 | n8n-io/n8n | Skills and workflows, Frameworks and libraries | Skills and workflows=5(workflow:3,automation:2); Frameworks and libraries=3(framework:3) |
 | nashsu/llm_wiki | Applications and products, AI agents, Data and research, Mobile and desktop | Applications and products=4(application:2,desktop:2); AI agents=2(llm:2); Data and research=2(knowledge:2); Mobile and desktop=2(desktop:2) |
