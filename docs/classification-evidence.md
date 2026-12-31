@@ -9,7 +9,7 @@ This is deterministic evidence from repository name, description, language, and 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
 | AI agents (ai-agents) | 192 | 721 | agent (399), llm (136), mcp (100), assistant (33), copilot (26), autonomous (14), swarm (4) |
-| Skills and workflows (skills-and-workflows) | 98 | 286 | skill (153), automation (66), workflow (30), prompt (26) |
+| Skills and workflows (skills-and-workflows) | 99 | 289 | skill (156), automation (66), workflow (30), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 175 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (3) |
 | Data and research (data-and-research) | 53 | 121 | search (36), data (32), knowledge (20), research (18), analytics (8), dataset (3) |
 | Infrastructure and operations (infrastructure-and-operations) | 107 | 281 | docker (104), kubernetes (48), infrastructure (30), proxy (28), cloudflare (24), server (16), terraform (6), deploy (2) |
@@ -229,7 +229,7 @@ This is deterministic evidence from repository name, description, language, and 
 | erfjab/awesome-freedom | Reference and curation | Reference and curation=3(awesome:3) |
 | erkamyaman/Awesome-REA | Reference and curation | Reference and curation=5(awesome:3,papers:2) |
 | erkamyaman/awesome-reverse-engineering | Reference and curation | Reference and curation=5(awesome:3,resources:2) |
-| erkamyaman/rust-anything | AI agents, Applications and products | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1) |
+| erkamyaman/rust-anything | AI agents, Applications and products, Skills and workflows | AI agents=5(agent:3,mcp:2); Applications and products=3(app:2,cli:1); Skills and workflows=3(skill:3) |
 | erkamyaman/safe-anything | AI agents, Security and privacy | AI agents=5(agent:3,mcp:2); Security and privacy=3(security:3) |
 | erkamyaman/sleepytoken | AI agents, Skills and workflows | AI agents=2(llm:2); Skills and workflows=2(automation:2) |
 | erkamyaman/unslop-anything | Mobile and desktop, AI agents, Skills and workflows | Mobile and desktop=5(mobile:3,flutter:2); AI agents=3(agent:3); Skills and workflows=3(skill:3) |
