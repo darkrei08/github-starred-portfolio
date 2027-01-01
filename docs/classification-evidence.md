@@ -8,7 +8,7 @@ This is deterministic evidence from repository name, description, language, and 
 
 | List | Repositories | Signal score | Strongest signals |
 | --- | ---: | ---: | --- |
-| AI agents (ai-agents) | 192 | 721 | agent (399), llm (136), mcp (100), assistant (33), copilot (26), autonomous (14), swarm (4) |
+| AI agents (ai-agents) | 192 | 721 | agent (399), llm (134), mcp (102), assistant (33), copilot (26), autonomous (14), swarm (4) |
 | Skills and workflows (skills-and-workflows) | 99 | 289 | skill (156), automation (66), workflow (30), prompt (26) |
 | Frameworks and libraries (frameworks-and-libraries) | 77 | 175 | framework (57), plugin (36), library (30), runtime (18), sdk (12), toolkit (6), package (3) |
 | Data and research (data-and-research) | 53 | 121 | search (36), data (32), knowledge (20), research (18), analytics (8), dataset (3) |
@@ -16,8 +16,8 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 52 | 172 | security (78), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 135 | 291 | app (108), desktop (52), dashboard (38), application (30), cli (9), product (6), utility (6) |
-| Mobile and desktop (mobile-and-desktop) | 121 | 445 | android (141), ios (123), desktop (58), mobile (45), swift (42), flutter (24) |
+| Applications and products (applications-and-products) | 134 | 289 | app (106), desktop (52), dashboard (38), application (30), cli (9), product (6), utility (6) |
+| Mobile and desktop (mobile-and-desktop) | 122 | 451 | android (144), ios (126), desktop (58), mobile (45), swift (42), flutter (24) |
 
 ## List order
 
@@ -255,7 +255,7 @@ This is deterministic evidence from repository name, description, language, and 
 | floci-io/floci | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | Flow-Tube/Flow | Mobile and desktop | Mobile and desktop=3(android:3) |
 | fmhy/FMHY | Reference and curation | Reference and curation=1() |
-| FortoGraphy/prism-download-manager | Applications and products | Applications and products=2(app:2) |
+| FortoGraphy/prism-download-manager | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | Forward-Future/loopy | Skills and workflows | Skills and workflows=7(skill:3,prompt:2,automation:2) |
 | framix-team/skill-email-html-mjml | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=3(skill:3) |
 | freelensapp/freelens | Infrastructure and operations, Applications and products | Infrastructure and operations=3(kubernetes:3); Applications and products=2(dashboard:2) |
@@ -445,6 +445,7 @@ This is deterministic evidence from repository name, description, language, and 
 | obra/superpowers | Frameworks and libraries | Frameworks and libraries=3(framework:3) |
 | octelium/octelium | Infrastructure and operations | Infrastructure and operations=6(kubernetes:3,infrastructure:3) |
 | odysseus-dev/odysseus | Applications and products | Applications and products=1() |
+| offhive/nectarlink | Mobile and desktop | Mobile and desktop=3(android:3) |
 | ojuschugh1/sqz | AI agents, Skills and workflows | AI agents=4(mcp:2,llm:2); Skills and workflows=2(prompt:2) |
 | olalie/tapmap | Infrastructure and operations | Infrastructure and operations=2(docker:2) |
 | OLife97/headscale-stack-crowdsec | Security and privacy, Infrastructure and operations | Security and privacy=5(vpn:2,crowdsec:3); Infrastructure and operations=3(docker:2,server:1) |
@@ -576,7 +577,6 @@ This is deterministic evidence from repository name, description, language, and 
 | theoden8/webspace_app | Mobile and desktop | Mobile and desktop=6(android:3,ios:3) |
 | thesysdev/openui | AI agents | AI agents=5(agent:3,llm:2) |
 | thoughtfulllc/careerbot | AI agents, Applications and products | AI agents=1(); Applications and products=1() |
-| thtbee/nectarlink | Mobile and desktop | Mobile and desktop=3(android:3) |
 | timschneeb/awesome-shizuku | Reference and curation, Mobile and desktop | Reference and curation=5(awesome:3,list:2); Mobile and desktop=3(android:3) |
 | timschneeb/ShizuStore | Reference and curation, Mobile and desktop | Reference and curation=5(awesome:3,list:2); Mobile and desktop=3(android:3) |
 | tinyauthapp/tinyauth | Security and privacy | Security and privacy=2(authentication:2) |
@@ -593,7 +593,7 @@ This is deterministic evidence from repository name, description, language, and 
 | trungdq88/Awesome-Black-Friday-Cyber-Monday | Reference and curation | Reference and curation=3(awesome:3) |
 | trycompai/crm | Applications and products | Applications and products=1() |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research:3); Infrastructure and operations=2(docker:2) |
-| tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent:3,llm:2); Skills and workflows=3(skill:3) |
+| tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent:3,mcp:2); Skills and workflows=3(skill:3) |
 | tuxevil/tuxevil-rotator | AI agents, Infrastructure and operations, Skills and workflows | AI agents=3(agent:3); Infrastructure and operations=2(proxy:2); Skills and workflows=2(prompt:2) |
 | tw93/Pake | Applications and products | Applications and products=5(app:2,desktop:2,cli:1) |
 | TwiN/gatus | Applications and products, Infrastructure and operations | Applications and products=2(dashboard:2); Infrastructure and operations=2(docker:2) |

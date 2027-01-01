@@ -255,7 +255,7 @@ Repositories assigned to more than one list: 212.
 | trailbaseio/trailbase | AI agents, Frameworks and libraries, Security and privacy | AI agents=2(mcp); Frameworks and libraries=2(runtime); Security and privacy=2(authentication) |
 | transmute-app/transmute | Applications and products, Infrastructure and operations | Applications and products=2(app); Infrastructure and operations=2(docker) |
 | tsensei/OpenReels | Data and research, Infrastructure and operations | Data and research=3(research); Infrastructure and operations=2(docker) |
-| tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent,llm); Skills and workflows=3(skill) |
+| tt-a1i/archify | AI agents, Skills and workflows | AI agents=5(agent,mcp); Skills and workflows=3(skill) |
 | tuxevil/tuxevil-rotator | AI agents, Infrastructure and operations, Skills and workflows | AI agents=3(agent); Infrastructure and operations=2(proxy); Skills and workflows=2(prompt) |
 | TwiN/gatus | Applications and products, Infrastructure and operations | Applications and products=2(dashboard); Infrastructure and operations=2(docker) |
 | twobirdsfly/Hentai-Park | Security and privacy, Data and research, Reference and curation | Security and privacy=3(privacy); Data and research=2(search); Reference and curation=2(resources) |
