@@ -16,7 +16,7 @@ This is deterministic evidence from repository name, description, language, and 
 | Security and privacy (security-and-privacy) | 52 | 172 | security (78), privacy (57), authentication (14), vpn (8), crowdsec (6), firewall (6) |
 | Reference and curation (reference-and-curation) | 40 | 156 | awesome (66), list (34), collection (30), resources (16), catalog (3), papers (2), roadmap (2) |
 | Messaging and communication (messaging-and-communication) | 19 | 73 | whatsapp (36), telegram (15), messaging (6), whatsmeow (6), zapfast (3), zapzap (3), multi device (2) |
-| Applications and products (applications-and-products) | 134 | 289 | app (106), desktop (52), dashboard (38), application (30), cli (9), product (6), utility (6) |
+| Applications and products (applications-and-products) | 134 | 287 | app (104), desktop (52), dashboard (38), application (30), cli (9), product (6), utility (6) |
 | Mobile and desktop (mobile-and-desktop) | 122 | 451 | android (144), ios (126), desktop (58), mobile (45), swift (42), flutter (24) |
 
 ## List order
@@ -532,7 +532,7 @@ This is deterministic evidence from repository name, description, language, and 
 | seriousm4x/UpSnap | Applications and products | Applications and products=2(app:2) |
 | sheprd-labs/sheprd | Applications and products, AI agents, Mobile and desktop | Applications and products=4(app:2,desktop:2); AI agents=3(agent:3); Mobile and desktop=2(desktop:2) |
 | shishir0x/GoogleUnlimited | Mobile and desktop | Mobile and desktop=1() |
-| shitan198u/immich-go-gui | Applications and products, Mobile and desktop | Applications and products=4(app:2,desktop:2); Mobile and desktop=2(desktop:2) |
+| shitan198u/immich-go-gui | Applications and products, Mobile and desktop | Applications and products=2(desktop:2); Mobile and desktop=2(desktop:2) |
 | shotnine/quietkeys | Mobile and desktop | Mobile and desktop=3(ios:3) |
 | Shubhamsaboo/awesome-llm-apps | AI agents, Reference and curation | AI agents=5(agent:3,llm:2); Reference and curation=3(awesome:3) |
 | sickn33/agentic-awesome-skills | Reference and curation, AI agents | Reference and curation=6(awesome:3,catalog:3); AI agents=5(agent:3,mcp:2) |

@@ -233,7 +233,7 @@ Repositories assigned to more than one list: 212.
 | seaweedfs/seaweedfs | Infrastructure and operations, Data and research | Infrastructure and operations=3(kubernetes); Data and research=2(search) |
 | seo-skills/seo-audit-skill | Security and privacy, Skills and workflows, Data and research | Security and privacy=3(security); Skills and workflows=3(skill); Data and research=2(data) |
 | sheprd-labs/sheprd | Applications and products, AI agents, Mobile and desktop | Applications and products=4(app,desktop); AI agents=3(agent); Mobile and desktop=2(desktop) |
-| shitan198u/immich-go-gui | Applications and products, Mobile and desktop | Applications and products=4(app,desktop); Mobile and desktop=2(desktop) |
+| shitan198u/immich-go-gui | Applications and products, Mobile and desktop | Applications and products=2(desktop); Mobile and desktop=2(desktop) |
 | Shubhamsaboo/awesome-llm-apps | AI agents, Reference and curation | AI agents=5(agent,llm); Reference and curation=3(awesome) |
 | sickn33/agentic-awesome-skills | Reference and curation, AI agents | Reference and curation=6(awesome,catalog); AI agents=5(agent,mcp) |
 | simplex-chat/simplex-chat | Mobile and desktop, Security and privacy | Mobile and desktop=8(android,ios,desktop); Security and privacy=6(security,privacy) |
